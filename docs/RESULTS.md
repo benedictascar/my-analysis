@@ -37,7 +37,7 @@ All six pipelines score the same essays against the [same rubric](../rubric.md).
 | C2 (Haiku + Sonnet + Opus, median) | 0.487 (0.374–0.587) | 0.283 | 0.683 |
 | D (C1, Opus if spread ≥ 2) | 0.504 (0.397–0.595) | 0.267 | 0.683 |
 
-Source: `metrics.csv`. All six pipelines reach moderate agreement (QWK about 0.5), and their intervals overlap almost completely. The single judge reading the full essay (A) has the highest observed QWK but the lowest exact agreement; the Opus judge reading the evidence (B-large) has the highest exact agreement (33.3%). None of these differences is statistically clear.
+All six pipelines have QWK values around 0.5 (`metrics.csv`). Pipeline A (Sonnet reading the full essay) has the highest observed QWK at 0.543. B-large (Opus reading the evidence) has the highest observed exact agreement at 33.3%. The paired comparisons below show how much uncertainty surrounds differences between pipelines.
 
 ## The comparisons
 
@@ -104,8 +104,8 @@ Because D never escalated on real scores, its live orchestration was tested sepa
 
 ## Limitations
 
-- **Sample size.** With 60 essays the QWK intervals are about ±0.1 wide, so differences smaller than that cannot be detected.
-- **Balanced sample.** Each human score has 10 essays, while in the full dataset scores 1, 5 and 6 are rare (7.2%, 5.6% and 0.9% of 17,307 essays, `results/01_data_report.txt`). The balanced design makes the extremes, where the judges fail, weigh much more than in real use. Agreement on a sample drawn in the dataset's proportions would probably be higher; I have not estimated it.
+- **Sample size.** With 60 essays, most paired comparisons are inconclusive. The intervals for the paired differences quantify that uncertainty directly.
+- **Balanced sample.** The evaluation gives each human score equal representation, with 10 essays per level. In the full dataset, scores 1, 5 and 6 account for 7.2%, 5.6% and 0.9% of 17,307 essays, respectively (`results/01_data_report.txt`). The reported agreement describes the balanced sample. Agreement under the original score distribution remains unmeasured.
 - **One human score per essay.** I cannot compare the judges with the agreement between two human raters.
 - **One model family.** All judges are Claude models, so their errors are correlated; a panel of different model families might disagree more.
 - **C1 vs C2 confound.** C1 and C2 differ in both the models and the prompts (focused vs general), so their difference cannot be attributed to the models alone.
@@ -116,7 +116,7 @@ Because D never escalated on real scores, its live orchestration was tested sepa
 
 ## Conclusions
 
-1. On 60 essays, no architecture agreed better with human scores than a single Sonnet judge reading the essay (QWK 0.543), and the more complex ones cost 2 to 4.6 times as much.
+1. On the 60-essay sample, pipeline A had the highest observed QWK (0.543) and the lowest estimated cost per essay. B-large had the highest exact agreement (33.3%). The prespecified QWK comparison between A and B was inconclusive.
 2. The main source of error is shared by every pipeline: the final scores are compressed into 2–4 and strong essays are underrated. Because the judges make this error together, medians and escalation cannot correct it; this is the course point that pooling similar closed models does not cancel their bias.
 3. For reuse on new essays, the evaluation supports running only pipeline A. Before trusting its scores, the system should be checked on a few human-scored essays from the new setting, looking specifically at the top of the scale.
 4. The next improvement to test is calibration (anchor essays in the rubric, or a mapping from AI to human scores learned on held-out essays), not more judges.

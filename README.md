@@ -2,7 +2,7 @@
 
 Individual AI Project, 20595 Business Analytics (Bocconi, Fall 2026). Benedicta Scarongella.
 
-A reusable system of AI agents, built with Claude Code, that grades **any essays against any rubric**: everything specific to a dataset (essays file, rubric, score scale, criteria, judges) lives in one configuration file. Here it is evaluated on student essays with human scores (Kaggle *Learning Agency Lab – Automated Essay Scoring 2.0*), to answer one question: **which architecture reproduces human holistic scores best, and what does each added component buy in agreement and cost?**
+This Claude Code system grades essays against a configurable rubric with a single overall score. One configuration file specifies the essay file, rubric, scoring scale, criteria and judges. The main experiment uses student essays with human scores from Kaggle’s *Learning Agency Lab – Automated Essay Scoring 2.0* to ask **which architecture best matches human holistic scores and what each added component contributes to agreement and cost**.
 
 ## Main result
 
@@ -70,7 +70,7 @@ The demo needs no Kaggle data: three short model-written essays ([`data/demo/`](
 3. Open Claude Code in the repository root, run `/mcp` and reconnect `grader`, then ask: *"Follow the grade-essays skill for run my_demo and grade all essays."*
 4. Close, check and aggregate as shown in "Grade your own essays" below.
 
-Both demos were run on 2 Dec 2026 in a fresh Claude Code session using only this README and the skill: all essays completed, every run check passed, and the A-only run used about 9 times fewer tokens. There are no reference scores for these essays, so the demo shows that the system runs on new essays and a new rubric, not how accurately it grades them.
+On 2 Dec 2026, both demo configurations completed grading for all three new essays with the separately configured 0–4 rubric. All end-of-run checks passed. Pipeline A alone used 27,685 tokens, compared with 241,908 for all pipelines. The demo verifies that grading runs end to end on these new inputs. Accuracy on the demo essays remains unmeasured because they have no human reference scores.
 
 ## Which pipeline to use on new essays
 
