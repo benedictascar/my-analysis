@@ -1,0 +1,35 @@
+# Grading-system config: "use mode" check (README, "Which pipeline to use on new essays").
+# Demo essays (model-written, see data/demo/SOURCE.md), demo rubric, pipeline A only.
+# Copy to config.yaml (the only config the MCP server reads) to activate.
+run_id: demo_use
+
+essays:
+  file: data/demo/essays.csv
+  id_column: essay_id
+  text_column: full_text
+
+rubric_file: data/demo/rubric.md
+
+score_scale: {min: 0, max: 4}
+
+criteria:                      # the rubric's criteria (only the extractor uses them as evidence sections)
+  - id: thesis
+    label: Thesis
+    description: a clear position on the question, kept throughout
+  - id: reasoning_evidence
+    label: Reasoning and evidence
+    description: relevant reasons, examples or facts, explained; other views answered
+  - id: clarity_conventions
+    label: Clarity and conventions
+    description: organisation, clear sentences, spelling, grammar and punctuation
+
+judges:                        # agent name -> model; unchanged registry (must match .claude/agents/*.md)
+  extractor: sonnet
+  judge-a-sonnet: sonnet
+  judge-b-sonnet: sonnet
+  judge-b-opus: opus
+  judge-c1-sonnet: sonnet
+  judge-c2-haiku: haiku
+
+pipelines:                     # use mode: zero-shot judge only, no extractor
+  A: {type: single, judge: judge-a-sonnet}

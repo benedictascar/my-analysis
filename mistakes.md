@@ -158,3 +158,10 @@
 - "C2 identical to B" is not a bug: I recomputed the median_low of (B, B-large, Haiku) and it equals the aggregated C2 on all 60. B and B-large differ on only 4 essays, and in all 4 Haiku agreed with Sonnet B; Haiku equals B on 46 of 60.
 - D identical to C1: the largest C1 spread was 1 (38 essays spread 0, 22 spread 1), so the threshold of 2 was never reached.
 - Compression: on a sample with 10 essays per human score, the evidence-based pipelines used only 2, 3 and 4; the zero-shot judge A gave one 1 and one 5.
+
+## 2 Dec 2026 – live D escalation test (test_d_escalation)
+- Before calling any subagent, the agent checked that config.yaml was the test config (cmp) and that the server listed the 12 pilot essays, not the 60 of main_v1.
+- Injected C1 scores (labelled synthetic): essay 1 = 2,3,4 -> 10_decide_escalation said yes (spread 2) -> extractor then judge-b-opus with pipeline D, both saved first time; essay 2 = 3,3,4 -> no (spread 1) -> nothing launched. 13_test_d_escalation.py --verify: 9/9 (two decisions, both marked injected; exactly one D row, by Opus, on essay 1; nothing for essay 2; injected scores never in scores.csv). 2 subagent calls, 35,641 tokens. main_v1 untouched.
+- So the live orchestration works; in the main run D never escalated only because the real panels never disagreed by 2.
+- Also done: src/15_rejected_saves.py, configs/demo_use.yaml (pipeline A only) and data/demo/rubric.md (0-4, three criteria).
+- Side effect to keep in mind: every 99_checks.py --static run rewrites results/runs/static_check/, so those committed files show as modified in git after each check.

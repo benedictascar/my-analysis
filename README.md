@@ -55,6 +55,14 @@ uv run python src/06_evaluate.py main_v1 --sample data/derived/final_sample_main
 
 Continue to the next command only after the previous one succeeds. The evaluation writes `report.md`, `metrics.csv`, `differences.csv` and the confusion tables under `results/evaluation/main_v1__final_sample_main_v1/`. The report identifies the sample and its SHA-256. Check that the essay count in `metrics.csv` matches the sample size for every pipeline. The report and aggregate tables can also be inspected on their own when you only have the shared results.
 
+## Main result in one paragraph
+
+On 60 essays with human scores (10 per score from 1 to 6), no architecture agreed better with the human scores than a single Sonnet judge reading the full essay (pipeline A, QWK 0.543), and the panels cost about 4.6 times as much. All judges compressed the 1–6 scale into 2–4 and underrated strong essays, and because they made this error together, medians and escalation could not correct it. Details: [results](docs/RESULTS.md), [error analysis](docs/ERROR_ANALYSIS.md).
+
+## Which pipeline to use on new essays
+
+The experiment runs every pipeline so that they can be compared; grading new essays does not need that. Based on the evaluation, the recommended setup is **pipeline A only**: in your config, keep only `A` in the `pipelines` section and only `judge-a-sonnet` (no extractor) is run, at about 15,000 tokens per essay instead of about 136,000 for all pipelines. Because the judges underrate strong essays, grade a handful of essays that already have trusted scores first and compare, especially at the top of the scale, before relying on the scores. The other pipelines stay available in the same code for anyone who wants to repeat the comparison on a different dataset or rubric.
+
 ## Grade your own essays with a different rubric
 
 Use a separate copy of the repository for a new grading run. Install the locked dependencies with `uv sync --locked` and prepare a CSV with a unique ID and the full text for each essay. Use at least two essays for the setup checks. IDs can contain letters, numbers, underscores and hyphens, with a maximum length of 64 characters. Save your rubric as a Markdown file that describes the criteria and what earns each overall score.

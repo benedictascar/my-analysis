@@ -1,0 +1,2 @@
+essay_id,pipeline,judge,model,score,reason,tokens,time_s,timestamp,config_sha
+3496a0a,D,judge-b-opus,opus,3,"Clear stance, counterclaim; thin source use, weak vocabulary, accumulation of mechanical errors.",,3.8,2026-12-02T20:08:34+00:00,2b8525fb7cf39e981401323be911815303fb890ffdd4dcb63298fd2786ccaaad

@@ -58,7 +58,7 @@ The checks themselves had a weakness. Before the A/B pilot, the agent ran `--run
 
 ## 4. The grading agents: scoring errors
 
-*Observations from the pilots and the first seven rounds of the main run. The final evaluation is pending.*
+*Observations from the pilots and the main run (60 essays). Result tables are in [RESULTS.md](RESULTS.md).*
 
 **Format errors.** In the A/B pilot no subagent failed, but the server rejected three pieces of evidence because they did not follow the required format (the schema). For example, a summary can be at most 80 words, and every criterion must be present. Each time, the server returned the error, and the extractor fixed its output and saved it within the same run. This is the server working as a check before a malformed evidence file can reach a judge.
 
@@ -80,6 +80,18 @@ In this pilot the extractor's quotes were less exact than in the first: 6 of 363
 
 **Checks while the sample is open.** The grading instructions called for a full run check after each block, but the checker requires a closed sample for runs organised into rounds. During scoring, `src/11_progress.py` was used to match each saved output with its usage record and to report unresolved work. The full run and quotation checks are due after sample closure. [Grading procedure](../.claude/skills/grade-essays/SKILL.md) · [Progress summary](../outputs/main_v1/progress.md)
 
-### Final evaluation (pending)
+### Final evaluation: systematic scoring errors
 
-After the sample is closed, this section will report agreement with human scores, errors at the bottom and top of the scale, the main-run quotation check, and how often D escalates.
+The run itself finished cleanly: 480 of 480 subagent runs saved their output, none failed, and over the whole run the server rejected 26 saves (14 from Haiku and 3 from the focused Sonnet judges, all reasons over 15 words; 9 evidence files from the extractor), each followed by a valid save. The interesting errors are not in how the agents ran, but in the scores they gave.
+
+**The judges compress the scale and underrate strong essays.** The final sample has ten essays at each human score from 1 to 6. The evidence-based judges used only 2, 3 and 4, and the zero-shot judge added a single 1 and a single 5. The error is not random. On essays humans scored 2 or 3, the judges were usually exactly right (for B, 16 of 20); on essays humans scored 4, they were right once in ten; on essays scored 5 or 6, never, and they gave them on average between 3.3 and 3.9. The judges were also slightly generous with the weakest essays (human 1 became 2). In other words, the judges partly rank the essays correctly but pull everything towards the middle, and the pull grows towards the top of the scale. Since the pilot showed the same pattern and I chose not to tune the prompts to it, this is the behaviour of the untuned system, not a fluke of the main run.
+
+**Correlated judges, so the panels cannot help.** A panel can only correct an error if its members make different errors. Here they almost never did: the three focused C1 judges gave the same score on 38 of 60 essays and never differed by more than one point; Sonnet and Opus reading the same evidence disagreed on only 4 essays, and on each of those Haiku sided with Sonnet, which is why C2 ended up identical to B on all 60. When every judge underrates the same strong essay, the median underrates it too. This is the clearest instance in the project of the course point that pooling closed models from the same family does not cancel their bias.
+
+**An orchestration rule that never fires.** Pipeline D asks Opus to decide when the panel disagrees by two points. Because the panel never did, D escalated 0 of 60 essays and was identical to C1. The rule was not wrong in itself (the synthetic tests show it escalates when it should), but it was designed around a kind of disagreement these judges do not produce. A condition for escalation has to be checked against how often it actually occurs before the design relies on it.
+
+**The evidence summary may remove information.** The zero-shot judge, which reads the whole essay, is the only one that ever left the 2–4 range, and it has the highest QWK (0.543 against 0.487 for the same model reading the evidence). The difference is not statistically clear, so this is a hypothesis, not a finding: a summary limited to short quotes and counts may flatten exactly the qualities (development, voice, sophistication) that separate a 5 or 6 from a 4.
+
+**A possible source of error I could not check.** The rubric asks the judge to choose between the source-based and the independent rubric depending on the essay. One Haiku judge said it applied the source-based rubric because the evidence mentioned cited sources. Choosing the wrong variant could explain some of the errors, but checking it would require reading the judges' choices essay by essay, which I have not done.
+
+*Implication.* Every check in the system confirmed that the agents did what they were told, and the scores were still systematically wrong at the top of the scale. Process checks and accuracy checks answer different questions; only the comparison with human scores, done once and after the sample was closed, could reveal the second kind of error.

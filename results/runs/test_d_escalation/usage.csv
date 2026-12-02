@@ -1,0 +1,3 @@
+essay_id,pipeline,agent,outcome,recovered,total_tokens,duration_ms,tool_uses,timestamp,config_sha
+3496a0a,evidence,extractor,saved,,18036,19386,4,2026-12-02T20:08:30+00:00,2b8525fb7cf39e981401323be911815303fb890ffdd4dcb63298fd2786ccaaad
+3496a0a,D,judge-b-opus,saved,,17605,7752,4,2026-12-02T20:09:58+00:00,2b8525fb7cf39e981401323be911815303fb890ffdd4dcb63298fd2786ccaaad

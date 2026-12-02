@@ -923,3 +923,181 @@
 - NOTE: quotes strict: 1768 checked, 1763 found, 5 not found (hallucination rate 0.3%)
 - NOTE: usage per subagent type: extractor: 60 saved runs; tokens mean 18,195 over 60 runs with a count (sum 1,091,728); seconds mean 24.0 over 60 runs with a duration | judge-a-sonnet: 60 saved runs; tokens mean 15,173 over 60 runs with a count (sum 910,354); seconds mean 9.1 over 60 runs with a duration | judge-b-opus: 60 saved runs; tokens mean 17,047 over 60 runs with a count (sum 1,022,819); seconds mean 7.8 over 60 runs with a duration | judge-b-sonnet: 60 saved runs; tokens mean 16,993 over 60 runs with a count (sum 1,019,566); seconds mean 7.8 over 60 runs with a duration | judge-c1-sonnet: 180 saved runs; tokens mean 17,127 over 180 runs with a count (sum 3,082,925); seconds mean 7.9 over 180 runs with a duration | judge-c2-haiku: 60 saved runs; tokens mean 17,415 over 60 runs with a count (sum 1,044,912); seconds mean 8.0 over 60 runs with a duration
 - NOTE: total tokens recorded (essays used): 8,172,304 from 480 of 480 saved runs with a count
+
+## static checks: 2026-12-02T20:00:36+00:00 (src/99_checks.py --static)
+85 passed, 0 failed
+
+- [PASS] server config has no 'evaluation' section
+- [PASS] MCP tools are exactly the expected 8 (got ['get_config', 'get_essay', 'get_evidence', 'get_rubric', 'list_essays', 'record_usage', 'save_evidence', 'save_score'])
+- [PASS] get_config output has no evaluation/reference keys ([])
+- [PASS] get_config output contains no file paths ([])
+- [PASS] reference path not in get_config output (None)
+- [PASS] server source uses the 'evaluation' literal only to delete it (['evaluation'])
+- [PASS] server source has no dataset-specific names ([])
+- [PASS] evidence sections == config criteria ids (['thesis', 'reasoning_evidence', 'clarity_conventions'])
+- [PASS] evidence schema has no score field ([])
+- [PASS] agent files are exactly the expected agents (['extractor', 'judge-a-sonnet', 'judge-b-opus', 'judge-b-sonnet', 'judge-c1-sonnet', 'judge-c2-haiku'])
+- [PASS] extractor: name matches file
+- [PASS] extractor: tools exactly ['get_config', 'get_essay', 'get_rubric', 'save_evidence'] (extra [], missing [])
+- [PASS] extractor: model sonnet == config judges map
+- [PASS] extractor: prompt has no dataset-specific wording ([])
+- [PASS] judge-a-sonnet: name matches file
+- [PASS] judge-a-sonnet: tools exactly ['get_config', 'get_essay', 'get_rubric', 'save_score'] (extra [], missing [])
+- [PASS] judge-a-sonnet: model sonnet == config judges map
+- [PASS] judge-a-sonnet: prompt has no dataset-specific wording ([])
+- [PASS] judge-b-opus: name matches file
+- [PASS] judge-b-opus: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [PASS] judge-b-opus: model opus == config judges map
+- [PASS] judge-b-opus: prompt has no dataset-specific wording ([])
+- [PASS] judge-b-sonnet: name matches file
+- [PASS] judge-b-sonnet: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [PASS] judge-b-sonnet: model sonnet == config judges map
+- [PASS] judge-b-sonnet: prompt has no dataset-specific wording ([])
+- [PASS] judge-c1-sonnet: name matches file
+- [PASS] judge-c1-sonnet: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [PASS] judge-c1-sonnet: model sonnet == config judges map
+- [PASS] judge-c1-sonnet: prompt has no dataset-specific wording ([])
+- [PASS] judge-c2-haiku: name matches file
+- [PASS] judge-c2-haiku: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [PASS] judge-c2-haiku: model haiku == config judges map
+- [PASS] judge-c2-haiku: prompt has no dataset-specific wording ([])
+- [PASS] judge-b-opus: prompt body == judge-b-sonnet's (agent name swapped)
+- [PASS] judge-c2-haiku: prompt body == judge-b-sonnet's (agent name swapped)
+- [PASS] pipelines section valid (types, judges, focus groups, escalation)
+- [PASS] every pipeline judge has an agent file ([])
+- [PASS] settings deny Read on reference, sampling and results files (missing [])
+- [PASS] .mcp.json registers 'grader' -> src/03_mcp_server.py
+- [PASS] list_essays returns ids only (n=3)
+- [PASS] get_essay returns text for a valid id
+- [PASS] get_essay rejects 6 path-like/unknown ids
+- [PASS] get_evidence rejects 6 path-like/unknown ids
+- [PASS] get_evidence before save is rejected
+- [PASS] save_evidence rejects top-level score key
+- [PASS] save_evidence rejects criterion score key
+- [PASS] save_evidence rejects summary > 80 words
+- [PASS] save_evidence rejects mismatched essay_id
+- [PASS] save_evidence rejects missing criterion
+- [PASS] save_evidence rejects invalid JSON string
+- [PASS] save_evidence accepts valid evidence
+- [PASS] save_evidence refuses overwrite
+- [PASS] get_evidence returns saved evidence
+- [PASS] save_score rejects score below min
+- [PASS] save_score rejects score above max
+- [PASS] save_score rejects boolean score
+- [PASS] save_score rejects reason > 15 words
+- [PASS] save_score rejects empty reason
+- [PASS] save_score rejects extractor as caller
+- [PASS] save_score rejects unknown caller
+- [PASS] save_score rejects unknown essay_id
+- [PASS] save_score accepts a valid score
+- [PASS] save_score rejects duplicate
+- [PASS] record_usage accepts usage
+- [PASS] record_usage rejects an outcome other than saved/failed
+- [PASS] record_usage accepts a recovered row with unknown tokens/duration
+- [PASS] escalation rule: synthetic configs are valid
+- [PASS] escalation rule: reuse: C1 = 2,3,4 (spread 2) -> escalated, takes reuse score 5
+- [PASS] escalation rule: reuse: C1 = 3,3,4 (spread 1) -> not escalated, keeps median 3
+- [PASS] escalation rule: run: decision yes + D row -> escalated score used; no -> median kept
+- [PASS] escalation rule: run: required rows include D only for the 'yes' essay
+- [PASS] escalation rule: run: missing D row on an escalated essay -> error
+- [PASS] escalation rule: run: D row on a non-escalated essay -> error
+- [PASS] escalation rule: run: missing decision -> error
+- [PASS] escalation rule: run: decision contradicting the spread -> error (unless test_injected)
+- [PASS] escalation rule: median_low of an even count is an integer on the scale (2, 3 -> 2)
+- [PASS] scores.csv has the expected columns (['essay_id', 'pipeline', 'judge', 'model', 'score', 'reason', 'tokens', 'time_s', 'timestamp', 'config_sha'])
+- [PASS] scores.csv: 1 row, config_sha set, model from judges map
+- [PASS] usage.csv: 2 rows with config_sha, the second recovered with blank tokens
+- [PASS] every log line has run_id and config_sha (38 lines)
+- [PASS] log has no essay text
+- [PASS] log has no reason text
+- [PASS] log has no evidence text
+- [PASS] scores.csv has no essay text
+
+## static checks: 2026-12-02T20:00:46+00:00 (src/99_checks.py --static)
+80 passed, 5 failed
+
+- [PASS] server config has no 'evaluation' section
+- [PASS] MCP tools are exactly the expected 8 (got ['get_config', 'get_essay', 'get_evidence', 'get_rubric', 'list_essays', 'record_usage', 'save_evidence', 'save_score'])
+- [PASS] get_config output has no evaluation/reference keys ([])
+- [PASS] get_config output contains no file paths ([])
+- [PASS] reference path not in get_config output (None)
+- [PASS] server source uses the 'evaluation' literal only to delete it (['evaluation'])
+- [PASS] server source has no dataset-specific names ([])
+- [PASS] evidence sections == config criteria ids (['thesis', 'reasoning_evidence', 'clarity_conventions'])
+- [PASS] evidence schema has no score field ([])
+- [PASS] agent files are exactly the expected agents (['extractor', 'judge-a-sonnet', 'judge-b-opus', 'judge-b-sonnet', 'judge-c1-sonnet', 'judge-c2-haiku'])
+- [PASS] extractor: name matches file
+- [PASS] extractor: tools exactly ['get_config', 'get_essay', 'get_rubric', 'save_evidence'] (extra [], missing [])
+- [FAIL] extractor: model sonnet == config judges map
+- [PASS] extractor: prompt has no dataset-specific wording ([])
+- [PASS] judge-a-sonnet: name matches file
+- [PASS] judge-a-sonnet: tools exactly ['get_config', 'get_essay', 'get_rubric', 'save_score'] (extra [], missing [])
+- [PASS] judge-a-sonnet: model sonnet == config judges map
+- [PASS] judge-a-sonnet: prompt has no dataset-specific wording ([])
+- [PASS] judge-b-opus: name matches file
+- [PASS] judge-b-opus: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [FAIL] judge-b-opus: model opus == config judges map
+- [PASS] judge-b-opus: prompt has no dataset-specific wording ([])
+- [PASS] judge-b-sonnet: name matches file
+- [PASS] judge-b-sonnet: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [FAIL] judge-b-sonnet: model sonnet == config judges map
+- [PASS] judge-b-sonnet: prompt has no dataset-specific wording ([])
+- [PASS] judge-c1-sonnet: name matches file
+- [PASS] judge-c1-sonnet: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [FAIL] judge-c1-sonnet: model sonnet == config judges map
+- [PASS] judge-c1-sonnet: prompt has no dataset-specific wording ([])
+- [PASS] judge-c2-haiku: name matches file
+- [PASS] judge-c2-haiku: tools exactly ['get_config', 'get_evidence', 'get_rubric', 'save_score'] (extra [], missing [])
+- [FAIL] judge-c2-haiku: model haiku == config judges map
+- [PASS] judge-c2-haiku: prompt has no dataset-specific wording ([])
+- [PASS] judge-b-opus: prompt body == judge-b-sonnet's (agent name swapped)
+- [PASS] judge-c2-haiku: prompt body == judge-b-sonnet's (agent name swapped)
+- [PASS] pipelines section valid (types, judges, focus groups, escalation)
+- [PASS] every pipeline judge has an agent file ([])
+- [PASS] settings deny Read on reference, sampling and results files (missing [])
+- [PASS] .mcp.json registers 'grader' -> src/03_mcp_server.py
+- [PASS] list_essays returns ids only (n=3)
+- [PASS] get_essay returns text for a valid id
+- [PASS] get_essay rejects 6 path-like/unknown ids
+- [PASS] get_evidence rejects 6 path-like/unknown ids
+- [PASS] get_evidence before save is rejected
+- [PASS] save_evidence rejects top-level score key
+- [PASS] save_evidence rejects criterion score key
+- [PASS] save_evidence rejects summary > 80 words
+- [PASS] save_evidence rejects mismatched essay_id
+- [PASS] save_evidence rejects missing criterion
+- [PASS] save_evidence rejects invalid JSON string
+- [PASS] save_evidence accepts valid evidence
+- [PASS] save_evidence refuses overwrite
+- [PASS] get_evidence returns saved evidence
+- [PASS] save_score rejects score below min
+- [PASS] save_score rejects score above max
+- [PASS] save_score rejects boolean score
+- [PASS] save_score rejects reason > 15 words
+- [PASS] save_score rejects empty reason
+- [PASS] save_score rejects extractor as caller
+- [PASS] save_score rejects unknown caller
+- [PASS] save_score rejects unknown essay_id
+- [PASS] save_score accepts a valid score
+- [PASS] save_score rejects duplicate
+- [PASS] record_usage accepts usage
+- [PASS] record_usage rejects an outcome other than saved/failed
+- [PASS] record_usage accepts a recovered row with unknown tokens/duration
+- [PASS] escalation rule: synthetic configs are valid
+- [PASS] escalation rule: reuse: C1 = 2,3,4 (spread 2) -> escalated, takes reuse score 5
+- [PASS] escalation rule: reuse: C1 = 3,3,4 (spread 1) -> not escalated, keeps median 3
+- [PASS] escalation rule: run: decision yes + D row -> escalated score used; no -> median kept
+- [PASS] escalation rule: run: required rows include D only for the 'yes' essay
+- [PASS] escalation rule: run: missing D row on an escalated essay -> error
+- [PASS] escalation rule: run: D row on a non-escalated essay -> error
+- [PASS] escalation rule: run: missing decision -> error
+- [PASS] escalation rule: run: decision contradicting the spread -> error (unless test_injected)
+- [PASS] escalation rule: median_low of an even count is an integer on the scale (2, 3 -> 2)
+- [PASS] scores.csv has the expected columns (['essay_id', 'pipeline', 'judge', 'model', 'score', 'reason', 'tokens', 'time_s', 'timestamp', 'config_sha'])
+- [PASS] scores.csv: 1 row, config_sha set, model from judges map
+- [PASS] usage.csv: 2 rows with config_sha, the second recovered with blank tokens
+- [PASS] every log line has run_id and config_sha (38 lines)
+- [PASS] log has no essay text
+- [PASS] log has no reason text
+- [PASS] log has no evidence text
+- [PASS] scores.csv has no essay text

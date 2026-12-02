@@ -1,2 +1,2 @@
 essay_id,pipeline,judge,model,score,reason,tokens,time_s,timestamp,config_sha
-0079938,static,judge-a-sonnet,sonnet,1,static check reason with few words,,,2026-12-01T16:09:08+00:00,9c53f19eba5a95e26024cccaa67d60c4fa592ea4202a05e3233b4f05b7017fac
+demo_01,static,judge-a-sonnet,sonnet,0,static check reason with few words,,,2026-12-02T20:00:46+00:00,8718f60714b30260804db0a72a0c4bac31baaefec435185001cd3b4b5cf7d973
