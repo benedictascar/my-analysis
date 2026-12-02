@@ -1,0 +1,168 @@
+{
+  "essay_id": "022d72e",
+  "context": "No explicit reference to a source text; essay is a first-person narrative persuading readers to become Seagoing Cowboys, so the Independent rubric applies. Essay is three paragraphs plus an opening hook.",
+  "criteria": {
+    "position": {
+      "summary": "Adopts the persona of a former Seagoing Cowboy and encourages the reader to take the job. Position is that the experience is worthwhile and rewarding. Reasoning is mostly assertion of personal benefits (pride, travel, cultural learning); no opposing view is weighed.",
+      "quotes": [
+        {
+          "text": "Well I know the job just for you! A Seagoing Cowboy.",
+          "note": "states the position in the introduction"
+        },
+        {
+          "text": "Although it takes a lot of time, it is definitly worth the trip.",
+          "note": "brief acknowledgement of a cost, then asserts value"
+        },
+        {
+          "text": "So go ahead, see what new adventure is waiting for you as a Seagoing Cowboy.",
+          "note": "closing call to action"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is cited. Support is the narrator's invented personal experience plus a few historical details (1945, WWII, UNRRA, animals shipped). Reasons given are general: seeing countries, learning cultures, feeling proud, becoming more aware of others. Few concrete specific examples.",
+      "quotes": [
+        {
+          "text": "It was 1945 and World War II was all over Europe leaving cities in ruins.",
+          "note": "historical context"
+        },
+        {
+          "text": "The UNRRA hired \"Seagoing Cowboys\" to take care of horses, young cows, and mules that were being shipped overseas.",
+          "note": "factual detail resembling source content"
+        },
+        {
+          "text": "My family hosted a number of people from all over the world.",
+          "note": "personal example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Opens with a hook and narrative setup, followed by a body paragraph of reasons for joining and benefits, then a reflective paragraph and a call to action. Ideas progress roughly chronologically from joining to lasting impact. No counterclaim section.",
+      "quotes": [
+        {
+          "text": "We joined the group because we knew it would be an experience of a lifetime.",
+          "note": "start of body paragraph"
+        },
+        {
+          "text": "Becoming a Seagoing Cowboy opened up a whole new world for me.",
+          "note": "start of final paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with rhetorical questions, announces the job, introduces narrator and historical setting.",
+          "quotes": [
+            {
+              "text": "Have you ever wanted to become a hero? Have you wanted to help people through tough times?",
+              "note": "hook questions"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims in the second paragraph: the job gives pride, travel, cultural learning, and helps people and animals; third paragraph claims increased awareness and humility.",
+          "quotes": [
+            {
+              "text": "You learn so much from the cultures and the different people who live there.",
+              "note": "benefit claim"
+            },
+            {
+              "text": "We learned that we need to stay humble no matter how much we have.",
+              "note": "lesson claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No real counterclaim; only brief mentions of time and work required, immediately dismissed.",
+          "quotes": [
+            {
+              "text": "There is a lot of work involved and you have to be willing to do it. In the end though, it pays off.",
+              "note": "nearest to a counterpoint"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph reflects on personal impact and ends with a direct invitation to the reader.",
+          "quotes": [
+            {
+              "text": "So go ahead, see what new adventure is waiting for you as a Seagoing Cowboy.",
+              "note": "closing"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, conversational vocabulary with some repetition of words like hero, people, adventure. Second-person address and first-person narration mix. Sentences are mostly short and simple, with a few complex ones.",
+      "quotes": [
+        {
+          "text": "It brought a new light into our eyes.",
+          "note": "figurative phrasing"
+        },
+        {
+          "text": "It felt so good to be able to be called a hero.",
+          "note": "simple phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday vocabulary, with occasional phrases like 'experience of a lifetime' and 'stay humble'; repeated 'people' and 'help'.",
+          "quotes": [
+            {
+              "text": "We learned that we need to stay humble no matter how much we have.",
+              "note": "typical vocabulary"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of rhetorical questions, short declaratives, and a few longer sentences with subordinate clauses; many sentences begin with I, It, You or We.",
+          "quotes": [
+            {
+              "text": "Although it takes a lot of time, it is definitly worth the trip.",
+              "note": "complex sentence"
+            },
+            {
+              "text": "You are so proud of yourself for helping people and animals.",
+              "note": "simple declarative"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Spelling errors (definitly twice, freetime), a missing comma after Well, and a sentence fragment. Otherwise punctuation and grammar are largely correct; trailing whitespace at end.",
+      "quotes": [
+        {
+          "text": "it is definitly worth the trip",
+          "note": "misspelling"
+        },
+        {
+          "text": "A Seagoing Cowboy.",
+          "note": "fragment"
+        }
+      ],
+      "count": 5,
+      "examples": [
+        {
+          "text": "definitly",
+          "note": "misspelling, paragraph 2"
+        },
+        {
+          "text": "It was definitly an adventure",
+          "note": "same misspelling, paragraph 3"
+        },
+        {
+          "text": "freetime",
+          "note": "should be two words"
+        },
+        {
+          "text": "Well I know the job just for you!",
+          "note": "missing comma after Well; awkward phrasing"
+        },
+        {
+          "text": "A Seagoing Cowboy.",
+          "note": "sentence fragment"
+        }
+      ]
+    }
+  }
+}

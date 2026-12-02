@@ -1,0 +1,216 @@
+{
+  "essay_id": "0aae146",
+  "context": "Source-based rubric applies: the essay explicitly cites Bradford Plumer's article, Richard A. Posner's article and the Office of the Federal Register, with page numbers. The essay argues for abolishing the Electoral College.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear position that the Electoral College must be abolished, restated in the introduction, in body paragraphs and in the conclusion. Reasons: unreliability and failure to reflect national views. Includes rhetorical questions and rebuts supporters' arguments about large states and swing-state voter information.",
+      "quotes": [
+        {
+          "text": "The Electoral College must be abolished.",
+          "note": "thesis in introduction"
+        },
+        {
+          "text": "While it might seem reasonable for larger states to have a larger impact than smaller states, it simply isn't a fair way to go about having an election.",
+          "note": "response to a counterargument"
+        },
+        {
+          "text": "This notion is simply a fabrication in order to make the Electoral College seem as if it causes America to be more informed",
+          "note": "dismisses opposing claim with limited support"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses named sources with page numbers: a direct quote from Plumer on the 1960 Louisiana attempt, Plumer's data on near-tie in 1968 and 1976, the Office of the Federal Register on winner-take-all, and a Posner quote presenting the opposing view. Also uses the 2000 election, 538 electoral votes, Texas, and the seventeen unvisited states as examples.",
+      "quotes": [
+        {
+          "text": "according to Bradford Plumer's article, \"Back in 1960, segregationists in the Lousiana legislature nearly succeeded in replacing the Democratic electors with new electors who would oppose John F. Kennedy\" (11)",
+          "note": "direct source quotation"
+        },
+        {
+          "text": "an electoral tie would have occured in 1968 if only 41,971 more votes were for the losing candidate",
+          "note": "statistical evidence attributed to Plumer"
+        },
+        {
+          "text": "According to the Office of the Federal Register, all but two states use this system.",
+          "note": "second source"
+        },
+        {
+          "text": "According to Richard A. Posner's article in favor of this corrupt system",
+          "note": "opposing source quoted"
+        },
+        {
+          "text": "in the 2000 election, seventeen states were not visited by either candidate",
+          "note": "example without citation"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction explaining the system and stating thesis; two body paragraphs, each opening with a transition and a claim; a short conclusion. Body paragraphs end by restating the claim. The second body paragraph is long and contains the counterargument.",
+      "quotes": [
+        {
+          "text": "To commence, the Electoral College should be eradicated because it is simply unreliable.",
+          "note": "opens first body paragraph"
+        },
+        {
+          "text": "Furthermore, the Electoral College must be abolished because it does not properly refelct the views of the nation.",
+          "note": "opens second body paragraph"
+        },
+        {
+          "text": "The Electoral College does not properly reflect the desire of the nation's population, and thus should be replaced.",
+          "note": "closes second body paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Explains how electors are allocated and pledged, calls the system unneeded and complicated, and ends with the thesis statement.",
+          "quotes": [
+            {
+              "text": "This system is simply unneeded in modern times and is unneccesarily complicated. The Electoral College must be abolished.",
+              "note": "evaluation and thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Two main claims: the system is unreliable (faithless electors, tie possibility, House voting skew) and does not reflect national views (winner-take-all, 2000 election, campaigning focused on swing states).",
+          "quotes": [
+            {
+              "text": "Another way in which the Electoral College is unreliable is that it allows for a tied vote.",
+              "note": "sub-claim in first body paragraph"
+            },
+            {
+              "text": "The winner-take-all system also results in political campaigns to focus their efforts in only certain regions.",
+              "note": "sub-claim in second body paragraph"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Presents two views of supporters (large-state weight per Posner; swing-state voters being better informed) and responds to each, in the second body paragraph.",
+          "quotes": [
+            {
+              "text": "Supporters of the Electoral College view the disproportional focus of campaigns as a positive.",
+              "note": "introduces counterclaim"
+            },
+            {
+              "text": "Supporters also claim the focus on swing states is beneficial because residents of swing states should be more politically informed",
+              "note": "second counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Two-sentence conclusion restating that the Electoral College must be abolished and that it is unfair and does not reflect voters' views. No new points.",
+          "quotes": [
+            {
+              "text": "In retrospect, the Electoral College must be abolished. It is an inherently unfair system and it does not reflect the views of American voters.",
+              "note": "entire conclusion"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Formal, mostly precise vocabulary with some elevated choices and repeated use of 'simply'. Sentences vary between simple, compound and complex, with rhetorical questions and an imperative-style 'Take Texas'. Some wordy or awkward phrasing.",
+      "quotes": [
+        {
+          "text": "With so much unreliability, why is the outdated system of the Electoral College still in use?",
+          "note": "rhetorical question"
+        },
+        {
+          "text": "Take Texas, for instance, which has traditionally always voted red.",
+          "note": "varied sentence form; some redundancy"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Uses terms such as 'commence', 'eradicated', 'transparent', 'defiant', 'disproportional', 'mal-apportionment'. 'Simply' recurs often. A few imprecise or awkward word choices.",
+          "quotes": [
+            {
+              "text": "To commence, the Electoral College should be eradicated",
+              "note": "elevated vocabulary"
+            },
+            {
+              "text": "This system is simply unneeded in modern times",
+              "note": "repeated 'simply'"
+            },
+            {
+              "text": "but some attempt to be defiant",
+              "note": "somewhat vague word choice"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short declaratives, long complex sentences with subordinate clauses, rhetorical questions and transitional openers (For instance, Additionally, As a result). Some repeated 'This ... ' sentence patterns.",
+          "quotes": [
+            {
+              "text": "This happens because each state only votes once, so the few representatives of a small state such as Nebraska can decide who to vote for rather easily",
+              "note": "complex sentence"
+            },
+            {
+              "text": "It simply doesn't make sense.",
+              "note": "short sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, several repeated, plus a few grammar and usage errors. Meaning is not obscured. Count is approximate (13).",
+      "quotes": [
+        {
+          "text": "unneccesarily complicated",
+          "note": "spelling"
+        },
+        {
+          "text": "the Lousiana legislature",
+          "note": "spelling, repeated"
+        },
+        {
+          "text": "This occurance happened",
+          "note": "spelling"
+        },
+        {
+          "text": "must colloborate to cast a single vote",
+          "note": "spelling"
+        },
+        {
+          "text": "The Constituion",
+          "note": "spelling"
+        }
+      ],
+      "count": 13,
+      "examples": [
+        {
+          "text": "unneccesarily",
+          "note": "spelling"
+        },
+        {
+          "text": "Lousiana",
+          "note": "spelling, twice outside the quote"
+        },
+        {
+          "text": "would have occured",
+          "note": "spelling, twice"
+        },
+        {
+          "text": "occurance",
+          "note": "spelling"
+        },
+        {
+          "text": "colloborate",
+          "note": "spelling"
+        },
+        {
+          "text": "refelct",
+          "note": "spelling"
+        },
+        {
+          "text": "Constituion",
+          "note": "spelling in quoted text"
+        },
+        {
+          "text": "the House of Representative plus the two senators",
+          "note": "number agreement"
+        }
+      ]
+    }
+  }
+}

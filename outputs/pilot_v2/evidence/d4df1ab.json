@@ -1,0 +1,211 @@
+{
+  "essay_id": "d4df1ab",
+  "context": "Essay explicitly refers to the article \"Making Mona Lisa Smile\" by Nick D'Alto and cites page numbers, so the Source-Based rubric applies.",
+  "criteria": {
+    "position": {
+      "summary": "Argues that emotion-reading technology should be put in all schools, stated in the introduction with three reasons (identifies mixed emotions, proven to work, helps in school). Reasoning is mostly assertion; some links are loose, such as the ad example moving to student safety. No counterargument is considered.",
+      "quotes": [
+        {
+          "text": "Technology that is able to, identify mixed emotions, scietificly proven and tested to work, and helps in school, Should be put in all schools.",
+          "note": "thesis with three reasons"
+        },
+        {
+          "text": "This will help kids stay safe.",
+          "note": "claim following the ad example"
+        },
+        {
+          "text": "If you have a problem and the computer could read your face it could modify that problem.",
+          "note": "unclear reasoning"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on the D'Alto article with direct quotes and page citations: the Mona Lisa emotion percentages, the 3-D face model and FACS with six emotions, and the web ad example. Quotes are tied to the claims only partly; the ad example is applied to school loosely. Some examples (court rooms, officer) are not from the source.",
+      "quotes": [
+        {
+          "text": "It said that the Mona Lisa \"... 83 percent happy, 9 percent, disgusted, 6 percent fearful, and 2 percent angry.\" (Pg.1)",
+          "note": "source quote with citation"
+        },
+        {
+          "text": "They created \"FACS\" this classifies six basic emotions.",
+          "note": "source detail"
+        },
+        {
+          "text": "Nick D'Alto stated \" for example, if you smile when a Web ad appears on your screen, a similar ad might follow. But if you frown, the next ad will be different.\"",
+          "note": "source quote applied to school"
+        },
+        {
+          "text": "Kids could see a problem on the computer and give a confused look at it and it could pop up a screan with a help page or it could inform the teacher that you are haveing truble.",
+          "note": "the essay's own school example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction with thesis, three body paragraphs signposted First off, Secondly, Lastly, and a short conclusion restating the three reasons. Body paragraphs follow the thesis order. A single-sentence line is split off in paragraph two. Some sentences within paragraphs drift off focus.",
+      "quotes": [
+        {
+          "text": "First off, technology that can identify mixed emotions",
+          "note": "transition"
+        },
+        {
+          "text": "Secondly, It has been scientificly proven to work",
+          "note": "transition"
+        },
+        {
+          "text": "Lastly, it would help with school.",
+          "note": "transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a rhetorical question, gives context about technology reading emotions, names the article and author, then states the thesis.",
+          "quotes": [
+            {
+              "text": "Would you like to have help at school with out even having to ask for it.",
+              "note": "opening hook"
+            },
+            {
+              "text": "In the artical \"Making Mona Lisa Smile.'' Nick D'Alto talks about how computer solfware can help people with problems",
+              "note": "source introduced"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims, one per body paragraph: it identifies mixed emotions, it is proven to work, and it helps in school. Each is followed by support from the article or an example.",
+          "quotes": [
+            {
+              "text": "First off, technology that can identify mixed emotions is a great tool in school and every ware.",
+              "note": "claim 1"
+            },
+            {
+              "text": "Secondly, It has been scientificly proven to work because Thomas Huang,and Nicu Sebe both from high colloges",
+              "note": "claim 2"
+            },
+            {
+              "text": "Lastly, it would help with school.",
+              "note": "claim 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is stated or answered.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Final paragraph calls the technology a fantastic improvement, adds benefits for teachers, and restates the three reasons in one sentence.",
+          "quotes": [
+            {
+              "text": "This would be a fantastic improvment in schools.",
+              "note": "opening of conclusion"
+            },
+            {
+              "text": "Computers in schools and all over the world should have face software because it knows unknow emotions, sceintest Thomas Huang and Nicu are proving it works, and it will help make kids life easyer in school.",
+              "note": "restates reasons"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly basic and repetitive (help, school, kids, emotions) with a few more advanced words such as identify, classifies, modify, fantastic, though several are misspelled. Sentences are mostly simple and declarative, with some compound and complex ones and a long thesis sentence.",
+      "quotes": [
+        {
+          "text": "A resorce that could read emotions would and is voluable in school today so kids can get the best out of learning.",
+          "note": "attempted longer sentence, with errors"
+        },
+        {
+          "text": "it could give teachers a break",
+          "note": "informal wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Common words repeated; a few topic terms (mixed emotions, classifies, software) from the source; some word choice errors and many misspellings.",
+          "quotes": [
+            {
+              "text": "This classifies six basic emotions.",
+              "note": "source-derived term"
+            },
+            {
+              "text": "it knows unknow emotions",
+              "note": "incorrect word choice"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short simple sentences and some longer compound or complex ones; many sentences begin with This or It. Some fragments and run-ons.",
+          "quotes": [
+            {
+              "text": "This would help with identifying mixed emotions.",
+              "note": "short simple sentence"
+            },
+            {
+              "text": "Kids could see a problem on the computer and give a confused look at it and it could pop up a screan with a help page",
+              "note": "long compound sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors throughout, plus missing punctuation (question mark missing, stray commas, mismatched quotation marks), capitalisation slips, wrong homophones, and agreement/word-form errors. Meaning is mostly understandable.",
+      "quotes": [
+        {
+          "text": "with out even having to ask for it.",
+          "note": "split word, missing question mark"
+        },
+        {
+          "text": "sencing there face emotions",
+          "note": "spelling and wrong homophone"
+        },
+        {
+          "text": "They stared of with a \"cumputer constructs",
+          "note": "spelling errors"
+        },
+        {
+          "text": "it knows unknow emotions, sceintest Thomas Huang",
+          "note": "word form and spelling"
+        },
+        {
+          "text": "Technology that is able to, identify mixed emotions",
+          "note": "misplaced comma"
+        }
+      ],
+      "count": 35,
+      "examples": [
+        {
+          "text": "resorce",
+          "note": "spelling"
+        },
+        {
+          "text": "voluable",
+          "note": "spelling"
+        },
+        {
+          "text": "artical",
+          "note": "spelling"
+        },
+        {
+          "text": "solfware",
+          "note": "spelling"
+        },
+        {
+          "text": "scietificly",
+          "note": "spelling"
+        },
+        {
+          "text": "peolpe in court rooms or when you are talking to a offeser",
+          "note": "spelling, a/an"
+        },
+        {
+          "text": "haveing truble",
+          "note": "spelling"
+        },
+        {
+          "text": "easyer",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

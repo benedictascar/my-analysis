@@ -1,0 +1,204 @@
+{
+  "essay_id": "3a2b8f0",
+  "context": "Essay refers once to a source text (\"As the passage says\"), so the Source-Based rubric applies. Source use is a single closing reference; most evidence is stated facts without attribution.",
+  "criteria": {
+    "position": {
+      "summary": "Argues the electoral college should be abolished in favour of the popular vote, stated at the start and repeated at the end. Reasoning relies on fairness, population disparity and past elections. One paragraph concedes run-off elections as a point for the electoral college, then rebuts it briefly. Some claims are asserted or inaccurate (California as a swing state).",
+      "quotes": [
+        {
+          "text": "The electoral college must go down!",
+          "note": "opening position"
+        },
+        {
+          "text": "Using popular vote is more precise and accurate than the electoral college.",
+          "note": "core claim"
+        },
+        {
+          "text": "For example, they only focus on the \"swing states\" like California.",
+          "note": "questionable example"
+        },
+        {
+          "text": "Abolish the electoral system college once and for all!",
+          "note": "final position"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses examples: 2000 campaign with seventeen states not visited, Wyoming 500,000 voters versus California 55 electors and 35 million voters, 1960 Nixon, and 2000 Gore/Bush vote counts (271 to 266). One closing reference to the passage. Source use is not otherwise attributed or explained.",
+      "quotes": [
+        {
+          "text": "in the year of the 2000 campaign, seventeen states didn't see any canidates at all",
+          "note": "example"
+        },
+        {
+          "text": "Al Gorereceived more individual votes that George W. Bush nation wide, but Bush wonthe election, receiving 271 electoral votes to Gore's 266",
+          "note": "example with figures"
+        },
+        {
+          "text": "Vice President Richard Nixon, who was presiding over the senate, validated only his opponent electors, but he made sure to do so \"without establishing a precedent\"",
+          "note": "quoted material from apparent source"
+        },
+        {
+          "text": "As the passage says, the argument against direct elections are spuriors at the best.",
+          "note": "only explicit source reference"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Six paragraphs: introduction with thesis, paragraphs on unfairness, population disparity, past crises, a counterpoint paragraph on run-offs, and a conclusion. Ideas repeat across paragraphs (Wyoming figure, unfairness). Transitions such as Not only that and Therefore are used.",
+      "quotes": [
+        {
+          "text": "Not only that using this system is unfair to all, but this system of electoral votes don't compare to the population.",
+          "note": "transition between paragraphs"
+        },
+        {
+          "text": "Remember it is still one representative for the 500,000 people in Wyoming.",
+          "note": "repetition of earlier point"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with the position, then restates it several times in the paragraph with similar wording.",
+          "quotes": [
+            {
+              "text": "Therefore, the electoral college must go down and replaced by a system called the popular vote to determine the president of this great country.",
+              "note": "end of introduction"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: system is unfair via winner-take-all, electoral votes do not match population, and popular vote would have avoided past crises. Supported by examples.",
+          "quotes": [
+            {
+              "text": "It is highly unfair because of the winner-take-all system in each state.",
+              "note": "claim"
+            },
+            {
+              "text": "Using the popular vote will indeed avoid many crisis that happened using the electoral system.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One counterpoint: electoral college avoids run-off elections. It is rebutted in two sentences, saying eliminating electoral votes fixes the problem.",
+          "quotes": [
+            {
+              "text": "having electoral colleges will avoid run-off elections.",
+              "note": "counterclaim"
+            },
+            {
+              "text": "However, they can fix this problem by eliminating the electoral votes process.",
+              "note": "rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates unfairness, winner-take-all, population mismatch and the Wyoming figure, cites the passage, and ends with a call to abolish.",
+          "quotes": [
+            {
+              "text": "Popular votes should be used in every political system no matter what situation it is.",
+              "note": "broad closing claim"
+            },
+            {
+              "text": "Abolish the electoral system college once and for all!",
+              "note": "final line"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and repetitive (unfair, precise, system, popular vote), with some stronger words (arguably, spurious attempted, designated). Some word choice is awkward. Sentences are mostly simple and compound with some subordinate clauses and imperative/exclamatory lines; many begin with Using or Having.",
+      "quotes": [
+        {
+          "text": "Having popular votes system will be arguably the best system to use for the election and towards the voting process.",
+          "note": "wordy phrasing"
+        },
+        {
+          "text": "Imagine having each and everyone's vote count instead of having someone to do it for you.",
+          "note": "varied sentence type"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Repeated use of the same words and phrases; occasional imprecise choices.",
+          "quotes": [
+            {
+              "text": "causing horrific crisis in the United States",
+              "note": "imprecise word use"
+            },
+            {
+              "text": "dramatic chaos across the nation",
+              "note": "stronger word choice"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and complex sentences, plus an imperative and a fragment-like closing; repeated openings with Using/Having; some run-on or garbled sentences.",
+          "quotes": [
+            {
+              "text": "Popular vote is voted by citizens in which many people not including me should change the electoral system for the popular vote system.",
+              "note": "garbled structure"
+            },
+            {
+              "text": "Now that is when people should start voting.",
+              "note": "short sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: subject-verb agreement, misspellings, missing spaces, apostrophe misuse and article errors. Meaning is mostly retained, with some sentences hard to parse. Count is an approximate tally of distinct instances.",
+      "quotes": [
+        {
+          "text": "The electoral college have messed up the voting system",
+          "note": "agreement"
+        },
+        {
+          "text": "couldv'e",
+          "note": "spelling/apostrophe"
+        },
+        {
+          "text": "Gorereceived",
+          "note": "missing space"
+        }
+      ],
+      "count": 24,
+      "examples": [
+        {
+          "text": "the amounts of electoral votes doesn't compare",
+          "note": "agreement"
+        },
+        {
+          "text": "The founding father have established",
+          "note": "agreement/plural"
+        },
+        {
+          "text": "canidates",
+          "note": "misspelling, recurs"
+        },
+        {
+          "text": "oppurtunity",
+          "note": "misspelling"
+        },
+        {
+          "text": "sytem",
+          "note": "misspelling"
+        },
+        {
+          "text": "wonthe",
+          "note": "missing space"
+        },
+        {
+          "text": "citezens",
+          "note": "misspelling"
+        },
+        {
+          "text": "spuriors",
+          "note": "misspelling"
+        }
+      ]
+    }
+  }
+}

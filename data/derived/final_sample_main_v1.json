@@ -1,0 +1,86 @@
+{
+  "run_id": "main_v1",
+  "config": "configs/aes2_main.yaml",
+  "config_sha": "9c53f19eba5a95e26024cccaa67d60c4fa592ea4202a05e3233b4f05b7017fac",
+  "mode": "rounds",
+  "K": 10,
+  "cutoff": "2026-12-03T19:00:00Z",
+  "csv_sha256": "bf309b7632496b1525397a3c9f6820dacb020701a2ee1e526f6c17195e209c25",
+  "n_included": 60,
+  "n_excluded_started": 0,
+  "n_not_started": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T16:16:17+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 2,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T22:01:42+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 3,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T22:10:49+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 4,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-02T16:16:26+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 5,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-02T16:20:03+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 6,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-02T16:23:36+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 7,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-02T16:28:13+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 8,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-02T19:03:50+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 9,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-02T19:07:07+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 10,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-02T19:15:47+00:00",
+      "by_cutoff": true
+    }
+  ],
+  "created": "2026-12-02T19:31:12+00:00",
+  "made_by": "src/12_close_sample.py"
+}

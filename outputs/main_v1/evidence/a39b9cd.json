@@ -1,0 +1,184 @@
+{
+  "essay_id": "a39b9cd",
+  "context": "Essay argues for driverless cars. It names no source text, author or article; the only outside reference is the Google car mileage. Which rubric applies (Source-Based or Independent) is left to the scorer; no explicit source reference found.",
+  "criteria": {
+    "position": {
+      "summary": "Clear pro-driverless-car position stated in the introduction and restated in the conclusion. Reasoning offers three benefits: safety, enjoyment, and fuel and pollution reduction. Reasoning is mostly assertion and overgeneralises, e.g. virtually no violations and nothing but benefits.",
+      "quotes": [
+        {
+          "text": "These \"Driverless Cars\" could prevent dangerous accidents, allow the driver to enjoy a safe and easy trip, as well as save precious fuel while cutting down polution.",
+          "note": "thesis"
+        },
+        {
+          "text": "there will be virtually no violations that could result in a fatal or harmful accident",
+          "note": "strong claim"
+        },
+        {
+          "text": "Providing us with nothing but benefits if allowed on the roads of The united states and roads across the world.",
+          "note": "absolute claim in conclusion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Support is general claims plus one specific fact, the Google car driving 500,000 miles accident free, with no attribution to a source text. Briefly concedes cars may ask for driver help. Other support is hypothetical scenarios and unsourced statements about fatalities and fuel supplies.",
+      "quotes": [
+        {
+          "text": "the Google car drove 500,000 miles accident free, Remarkable.",
+          "note": "only specific fact"
+        },
+        {
+          "text": "which leads to several hundreds of innocent lives lost every year",
+          "note": "unsourced claim"
+        },
+        {
+          "text": "They also could be powered by electricity which would remove the fuel factor as a whole",
+          "note": "unsupported claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: anecdotal introduction with thesis, safety paragraph, enjoyment paragraph, fuel and pollution paragraph, and conclusion. Transitions are limited to 'Finally' and 'In conclusion'. Focus stays on benefits of driverless cars. Conclusion repeats a sentence from earlier.",
+      "quotes": [
+        {
+          "text": "Finally they would allow us to save and cut down on fuel use",
+          "note": "transition to third benefit"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a short narrative of a man in a self-driving car, then states the thesis listing three benefits.",
+          "quotes": [
+            {
+              "text": "A man approaches a sleek new vehicle, he enters and the car starts",
+              "note": "narrative hook"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims in body paragraphs: safety through law-abiding cars, more enjoyable travel, and fuel saving and less pollution. Each is supported by general statements.",
+          "quotes": [
+            {
+              "text": "Crash and acident rates would be at an all time low and travel would be so much more enjoyable.",
+              "note": "claim"
+            },
+            {
+              "text": "What better way to repay it then to save it from the harmful polution cars produce everyday.",
+              "note": "claim ending"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One brief concession that current cars may need driver help, answered at once with the Google mileage. No other opposing views are addressed.",
+          "quotes": [
+            {
+              "text": "Yes these vehicles in there current state may ask for the drivers help every once in awhile",
+              "note": "only concession"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Begins with 'In conclusion', restates benefits, and repeats the sentence that driverless cars are the cars of the future.",
+          "quotes": [
+            {
+              "text": "Driverless cars are the cars of the future and could provide peoplke with much better lives if allowed.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Mostly plain vocabulary with some descriptive choices. Sentences are mostly simple or compound, with a few sentence-structure problems and some fragments. Includes some rhetorical devices such as an imperative opening and a rhetorical question.",
+      "quotes": [
+        {
+          "text": "Imagine sitting back relaxing listening to a great song that just came on",
+          "note": "imperative, descriptive"
+        },
+        {
+          "text": "Earth provides the human population with everything we need and have today.",
+          "note": "plain statement"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Some apt words alongside repeated plain terms and a few awkward word choices.",
+          "quotes": [
+            {
+              "text": "If these new revolutionary vehicles are allowed to take the streets constant worry of unsafe drivers will be deminished.",
+              "note": "descriptive word, misspelling"
+            },
+            {
+              "text": "may no longer be a fictional things seen in a cartoon or popular film",
+              "note": "awkward usage"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and complex sentences, plus lists. Some sentences are fragments or run-ons.",
+          "quotes": [
+            {
+              "text": "Driverless cars programmed to obey and follow the rules of the road all while keeping its passengers safe.",
+              "note": "fragment"
+            },
+            {
+              "text": "Where as drivers today panic, drink and drive, as well as text and drive which leads to several hundreds of innocent lives lost every year.",
+              "note": "fragment, list structure"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Recurring spelling errors (polution several times and others), wrong word forms, capitalisation errors, comma splice, run-on and fragments. Meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "The average licenesed individual",
+          "note": "spelling"
+        },
+        {
+          "text": "beacuse the one your in can handle itself",
+          "note": "spelling, your/you're"
+        },
+        {
+          "text": "That can be stopped the new technology being developed can allow the cars",
+          "note": "run-on"
+        }
+      ],
+      "count": 21,
+      "examples": [
+        {
+          "text": "polution",
+          "note": "spelling, 4 occurrences"
+        },
+        {
+          "text": "licenesed",
+          "note": "spelling"
+        },
+        {
+          "text": "beacuse",
+          "note": "spelling"
+        },
+        {
+          "text": "deminished",
+          "note": "spelling"
+        },
+        {
+          "text": "acident",
+          "note": "spelling"
+        },
+        {
+          "text": "peoplke",
+          "note": "spelling"
+        },
+        {
+          "text": "in there current state",
+          "note": "wrong word"
+        },
+        {
+          "text": "he enters and the car starts still with his hands at his sides",
+          "note": "comma splice/run-on"
+        }
+      ]
+    }
+  }
+}

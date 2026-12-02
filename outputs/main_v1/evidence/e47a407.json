@@ -1,0 +1,163 @@
+{
+  "essay_id": "e47a407",
+  "context": "Essay never explicitly names or cites a source text, though it mentions Venus facts (rover, heat, travel time) that may come from one. Under the rubric's rule (explicit reference to a source), the Independent rubric applies. Single paragraph; no capitalisation.",
+  "criteria": {
+    "position": {
+      "summary": "No clear thesis. Opening suggests going to Venus would be good, then says it is too hot, then says the experience is worth it. Ideas are loosely stated and sometimes contradictory; no real reasoning or evaluation.",
+      "quotes": [
+        {
+          "text": "going to venas would be good so most people would want to take a trip there",
+          "note": "nearest thing to a position"
+        },
+        {
+          "text": "it is way to hot to be up there by your self as well",
+          "note": "conflicts with earlier favourable view"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No explicit source reference. Offers a few loosely stated facts about Venus (rover, temperature, rocks and metals, travel time, planet alignment) without explanation or link to a claim.",
+      "quotes": [
+        {
+          "text": "the had sent a rovor up there to see how things are going to work out",
+          "note": "vague fact"
+        },
+        {
+          "text": "it is 300 times more hot then earth its self",
+          "note": "specific figure, unattributed"
+        },
+        {
+          "text": "it takes up to 6 years as well",
+          "note": "travel time claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "One block of text with no paragraphing. Ideas are listed with additive connectors ('as well', 'also') and shift topic abruptly. No clear introduction, conclusion or developed progression.",
+      "quotes": [
+        {
+          "text": "and last but not least yes to get to venus is a long space traval",
+          "note": "attempted list-ending marker"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "No distinct introduction; essay begins mid-thought with an unclear statement.",
+          "quotes": [
+            {
+              "text": "he had did good about ut he did good going to venas",
+              "note": "opening"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Several loosely connected statements about Venus, joined with 'also' and 'as well'; not developed.",
+          "quotes": [
+            {
+              "text": "also venus is a very rockey place also you can find metels there as well",
+              "note": "claim listed without development"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or rebuttals present; the heat comment is not framed as opposing view.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "No conclusion; essay ends with an additional fact about planets lining up.",
+          "quotes": [
+            {
+              "text": "and mars earth venus are all lined up right next to each other as well.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive, with 'as well' and 'also' recurring many times. Some word choice is incorrect. Sentences are mostly long run-ons joined by 'also', 'as well', 'but'; little structural variety.",
+      "quotes": [
+        {
+          "text": "it would not be good to miss out",
+          "note": "repeated 'good'"
+        },
+        {
+          "text": "also people are want to go there but yet it is 300 times more hot",
+          "note": "awkward construction"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Limited, repetitive words ('good', 'as well', 'also'); misused words.",
+          "quotes": [
+            {
+              "text": "you can have an exsperance to do somthing like you better do it",
+              "note": "unclear word choice and misspellings"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly run-on sentences strung together with 'also' and 'as well'; little variation.",
+          "quotes": [
+            {
+              "text": "there it is way to hot to be up there by your self as well as if your with ah group of people as well",
+              "note": "run-on with repeated 'as well'"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Pervasive errors: no capitalisation, missing and irregular punctuation, run-ons, misspellings, homophone and verb errors. Meaning is unclear in places.",
+      "quotes": [
+        {
+          "text": "he had did good about ut he did good",
+          "note": "verb form error and typo"
+        },
+        {
+          "text": "if your with ah group",
+          "note": "your/you're and 'ah'"
+        },
+        {
+          "text": "more hot then earth its self",
+          "note": "then/than, 'its self'"
+        }
+      ],
+      "count": 22,
+      "examples": [
+        {
+          "text": "venas",
+          "note": "spelling"
+        },
+        {
+          "text": "exsperance",
+          "note": "spelling"
+        },
+        {
+          "text": "somthing",
+          "note": "spelling"
+        },
+        {
+          "text": "rovor",
+          "note": "spelling"
+        },
+        {
+          "text": "metels",
+          "note": "spelling"
+        },
+        {
+          "text": "traval",
+          "note": "spelling"
+        },
+        {
+          "text": "rockey",
+          "note": "spelling"
+        },
+        {
+          "text": "people are want to go",
+          "note": "grammar"
+        }
+      ]
+    }
+  }
+}

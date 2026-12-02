@@ -1,0 +1,184 @@
+{
+  "essay_id": "3496a0a",
+  "context": "Essay refers to 'the article' and its details (three photos, shadow explanation), so the source-based rubric applies. Writer adopts a NASA scientist persona. Mechanics count is an approximate tally of spelling, agreement, tense, word-form and punctuation errors.",
+  "criteria": {
+    "position": {
+      "summary": "States the position that there is no face on Mars and it is a natural landform. Reasoning uses an absence-of-ruins comparison with Earth civilizations, a rebuttal of a cover-up claim, and photo-quality differences. Some reasoning is assertion-based, e.g. scientists love sharing facts.",
+      "quotes": [
+        {
+          "text": "The truth is there is no face on Mars.",
+          "note": "thesis statement"
+        },
+        {
+          "text": "If there were face on Mars there would be many more sign of life and ancient artifact or buildings from ages ago.",
+          "note": "inference from absent evidence"
+        },
+        {
+          "text": "Scientist love to share facts or truth, it is their second nature.",
+          "note": "reasoning against cover-up claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to 'the article' for the three photos (1976, 1998, 2001) and the shadow explanation for the dark features. Also uses comparison to Earth civilizations and general claims about camera technology. Source details are paraphrased, with no direct quotation.",
+      "quotes": [
+        {
+          "text": "The article state that there were three perfect shot of the picture taken one from 1976, 1998, and 2001.",
+          "note": "source reference to photos"
+        },
+        {
+          "text": "as state in the article that the dark color for the eys and nose plus mouth of the face image was cause by shadow from an angle in Mars",
+          "note": "source reference to shadow"
+        },
+        {
+          "text": "This civilization had proof such as ruins, artifact, and fossil leading to it",
+          "note": "outside example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Has a title, an introduction, a body paragraph on missing evidence, a counterclaim paragraph, a paragraph on the photos, and a closing paragraph. Paragraphs are focused on separate points, with limited transitions.",
+      "quotes": [
+        {
+          "text": "A person might claim that scientists could be hiding fact from people",
+          "note": "transition to counterclaim"
+        },
+        {
+          "text": "One of the most vauble reason is that the picture was taken in the 1900s.",
+          "note": "introduces next point"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with background on the Viking 1 photo and popular media, says the face is false, and announces the writer will give reasons as a NASA scientist.",
+          "quotes": [
+            {
+              "text": "And I as a scientist at NASA will give you reason and facts on why it is flase.",
+              "note": "end of intro, preview"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: no ruins or artifacts exist as on Earth; photo quality and shadows explain the face; later photos show a landform.",
+          "quotes": [
+            {
+              "text": "At the time the camera qualities and technowlogy weren't as advance as nowdays.",
+              "note": "claim about photo quality"
+            },
+            {
+              "text": "Just like in Earth there were many sign leading to ancient civilization",
+              "note": "claim by comparison"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One counterclaim paragraph raises the idea that scientists hide the truth and rebuts it by saying scientists like to share discoveries.",
+          "quotes": [
+            {
+              "text": "I as a scientist would have already known report or leaked if some scientist were hiding something.",
+              "note": "rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates that an alien or civilization is a dead end, blames media, and repeats that the face is a landform.",
+          "quotes": [
+            {
+              "text": "Thus all these facts and research from scientists leading to that the Face on Mars is FALSE but just a martian landform.",
+              "note": "closing restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and repetitive (fact, false, scientist, truth), with a few attempts at more specific words such as disoriented and landform. Sentences are mostly simple and compound, with some complex ones, and several are malformed.",
+      "quotes": [
+        {
+          "text": "it is their second nature",
+          "note": "idiom use"
+        },
+        {
+          "text": "it show a disoriented face or landform",
+          "note": "more specific wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain and repeated words, several misspelled. Some less common words appear, such as disoriented, artifact and civilization.",
+          "quotes": [
+            {
+              "text": "it show a disoriented face or landform",
+              "note": "example of specific term"
+            },
+            {
+              "text": "Hollywood movies, commercial, comics, and etc commercial things have fill the minds",
+              "note": "repeated word and awkward wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short statements, long run-on sentences, and some conditional and relative constructions. Several sentences are malformed.",
+          "quotes": [
+            {
+              "text": "If there were face on Mars there would be many more sign of life",
+              "note": "conditional"
+            },
+            {
+              "text": "And this proof that is it would be pointless for scientist to hide the truths from people.",
+              "note": "garbled sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, plural and article omission, subject-verb agreement, verb form, run-on and comma splices, and missing spaces.",
+      "quotes": [
+        {
+          "text": "people have been spark with the idea",
+          "note": "verb form"
+        },
+        {
+          "text": "The media is have a great effect on the people minds",
+          "note": "verb error"
+        }
+      ],
+      "count": 45,
+      "examples": [
+        {
+          "text": "acient",
+          "note": "spelling"
+        },
+        {
+          "text": "flase accusation",
+          "note": "spelling"
+        },
+        {
+          "text": "don't always beleive",
+          "note": "spelling"
+        },
+        {
+          "text": "There are many reason why",
+          "note": "plural"
+        },
+        {
+          "text": "technowlogy",
+          "note": "spelling"
+        },
+        {
+          "text": "there is abig difference",
+          "note": "missing space, capitalisation"
+        },
+        {
+          "text": "poiting",
+          "note": "spelling"
+        },
+        {
+          "text": "the face is a very false idea coming from the people minds, Now that the facts has been out",
+          "note": "comma splice, agreement"
+        }
+      ]
+    }
+  }
+}

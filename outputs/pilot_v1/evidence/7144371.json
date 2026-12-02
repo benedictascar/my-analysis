@@ -1,0 +1,184 @@
+{
+  "essay_id": "7144371",
+  "context": "No explicit reference to a named source text (e.g. 'according to the article'), though it uses specific facts about Vauban, Bogota, Paris. Independent-writing rubric appears to apply; the facts are given without attribution.",
+  "criteria": {
+    "position": {
+      "summary": "States a position that banning or reducing car use may be a good thing. Supports it with stress reduction, air pollution and alternative transport. Reasoning is mostly descriptive and loosely linked. The essay briefly notes an opposing view, 'a burden or even a bad idea', without developing it.",
+      "quotes": [
+        {
+          "text": "Many countries are banning the use of motorvehicles for multiple reasons and it may not be such a bad thing.",
+          "note": "thesis"
+        },
+        {
+          "text": "It may seem like a burden or even a bad idea in general but if we cut down the number of motorvehicles",
+          "note": "acknowledges opposing view"
+        },
+        {
+          "text": "All because of a few days without driving.",
+          "note": "causal claim about bike paths and parks"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses specific facts and figures: 70 percent of Vauban families car-free, Bogota's Day Without Cars, particulate matter levels in three cities, 118 miles of bike paths. No source is named or cited. Some claims are vague or unsupported, for example the park and shopping centre improvements.",
+      "quotes": [
+        {
+          "text": "In Vauban, Germany, 70 percent of the families do not own a car",
+          "note": "specific example"
+        },
+        {
+          "text": "In Paris 147 micrograms of particulate matter were found, 114 in Brussels and almost 80 micrograms in London.",
+          "note": "statistics, unattributed"
+        },
+        {
+          "text": "Since the 1990s, Bogota has constructed 118 miles worth of bike paths.",
+          "note": "specific example"
+        },
+        {
+          "text": "With diesel fuel ranking over gasoline, we are not getting anywhere.",
+          "note": "vague claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: intro, car-free living, pollution, alternative transport, short conclusion. Each body paragraph has one topic. Transitions are minimal ('The next thing'). The counterclaim is a single clause in the conclusion.",
+      "quotes": [
+        {
+          "text": "The next thing countries are trying to do is increase the number of alternative transportations.",
+          "note": "transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with the history of automobiles, then turns to the thesis that banning cars may not be bad. The opening rhetorical question is somewhat tangential.",
+          "quotes": [
+            {
+              "text": "Automobiles have been all anyone talks about since the 1950s.",
+              "note": "opening"
+            },
+            {
+              "text": "But shortly after 2005, driving has not been the peak of transportation.",
+              "note": "pivot to thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims: car-free life reduces stress, car reduction cuts air pollution, and it increases walking and biking and improves city amenities. Each is backed by examples.",
+          "quotes": [
+            {
+              "text": "Residents say they do not feel stressed out so often",
+              "note": "claim 1"
+            },
+            {
+              "text": "One of the major priorities right now is air pollution from gas emissions",
+              "note": "claim 2"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "The only counterclaim is one clause in the conclusion, acknowledging the idea may seem a burden or a bad idea. It is not rebutted with evidence.",
+          "quotes": [
+            {
+              "text": "It may seem like a burden or even a bad idea in general",
+              "note": "only counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "A brief final paragraph restates the benefits and calls on everyone to help. It adds a general claim about saving beautiful parts of the world.",
+          "quotes": [
+            {
+              "text": "The fuel is hurting the enviroment and everyone should help out.",
+              "note": "closing call to action"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and generally appropriate, with some imprecise choices. Sentences mix simple, compound and a few complex forms, and include rhetorical questions and a fragment.",
+      "quotes": [
+        {
+          "text": "How long has it been since you rode a bike? Or walked to the nearest grocery store?",
+          "note": "rhetorical questions and fragment"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly everyday words. A few apt terms ('implementing', 'particulate matter'). Some imprecise or awkward choices.",
+          "quotes": [
+            {
+              "text": "the shopping centers are shaped up very nicely now",
+              "note": "informal phrasing"
+            },
+            {
+              "text": "the amount of people riding their bike or going for a walk is exploding upwards",
+              "note": "figurative phrase"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short and longer sentences, questions, and a sentence-initial 'But'. Many sentences begin with similar patterns and some are loosely joined.",
+          "quotes": [
+            {
+              "text": "With the creation of the Model T, songs that were sung of cars like \"Mustang Sally\", and providing transportation to millions across the globe, how could they not be controversial?.",
+              "note": "long, awkward sentence"
+            },
+            {
+              "text": "Sidewalks were made to a higher quality, the parks attendance rates have rapidly increased and the shopping centers are shaped up very nicely now.",
+              "note": "list sentence with comma splices"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several errors are present: punctuation, spelling, a missing word, possessive and plural usage. Meaning stays clear throughout.",
+      "quotes": [
+        {
+          "text": "how could they not be controversial?.",
+          "note": "double punctuation"
+        },
+        {
+          "text": "save a lot of the beautiful parts of in world",
+          "note": "wrong word, 'of in'"
+        },
+        {
+          "text": "the parks attendance rates",
+          "note": "missing apostrophe"
+        }
+      ],
+      "count": 7,
+      "examples": [
+        {
+          "text": "controversial?.",
+          "note": "double punctuation"
+        },
+        {
+          "text": "motorvehicles",
+          "note": "should be two words, repeated"
+        },
+        {
+          "text": "enviroment",
+          "note": "spelling"
+        },
+        {
+          "text": "parts of in world",
+          "note": "wrong word"
+        },
+        {
+          "text": "the parks attendance rates",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "alternative transportations",
+          "note": "plural usage"
+        },
+        {
+          "text": "In Paris 147 micrograms",
+          "note": "missing comma after introductory phrase"
+        }
+      ]
+    }
+  }
+}

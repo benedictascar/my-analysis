@@ -1,0 +1,200 @@
+{
+  "essay_id": "82dd80e",
+  "context": "Essay explicitly refers to an article about technology reading students' facial emotions, so the Source-Based rubric applies. It cites the article twice, once with a direct quotation. Mechanics count is an approximate tally of distinct spelling, grammar and punctuation errors.",
+  "criteria": {
+    "position": {
+      "summary": "States the position that reading students' emotional expressions is valuable and keeps it throughout. Reasons: teacher can notice problems, the computer can modify lessons, it can help with classes. Briefly raises privacy and dismisses it. Reasoning is mostly repeated assertion with little analysis.",
+      "quotes": [
+        {
+          "text": "The use of this technology to read the emotional expressions of students in a classroom is valuable.",
+          "note": "thesis in first sentence"
+        },
+        {
+          "text": "If a student is not feeling well it could impact their school work and potentionally hurt their grades.",
+          "note": "causal reasoning for teacher support"
+        },
+        {
+          "text": "But if some student were to agree on being read if could potentionally help them academically and emotionally.",
+          "note": "response to privacy concern"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to the article generally and paraphrases its claims about face muscles and lesson modification. Includes one direct quotation about a drama coach. Other examples (art, drama, music classes) are largely the writer's own and loosely developed.",
+      "quotes": [
+        {
+          "text": "The artice is saying that the new techonology can determine ones emotions due to their face muscles.",
+          "note": "paraphrase of article"
+        },
+        {
+          "text": "like the article said if the student seems confused or unintrested the computer could modify the lesson",
+          "note": "article reference"
+        },
+        {
+          "text": "In the article it states that a \"renowned drama coach, had his actors carefully reproduce smiling and frowning as a way of creating these emotions on stage.\"",
+          "note": "direct quotation"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Has an introduction, body paragraphs on teacher help, lesson modification and classes, a short privacy paragraph, and a conclusion. Conclusion largely restates the introduction. Some repetition and a self-reference to the introduction. Transitions are basic.",
+      "quotes": [
+        {
+          "text": "As I stated in my introduction i said that this new technology can help the students learn better.",
+          "note": "self-referential, repeats earlier point"
+        },
+        {
+          "text": "With that being said this technology can help improve students in a classroom.",
+          "note": "paragraph closing transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with the thesis, then lists three reasons it is valuable, using 'Also' and 'Another reason'.",
+          "quotes": [
+            {
+              "text": "Another reason why it is valuable is because it could help with classes that you're taking.",
+              "note": "third reason in intro"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Body paragraphs develop teacher support, lesson modification, and help with art, drama, music and speech classes. Support is brief and repetitive.",
+          "quotes": [
+            {
+              "text": "It could help with art, drama, music, speech class.",
+              "note": "claim about classes"
+            },
+            {
+              "text": "Now if the student is showing a confusion facial expression it could modify the lesson as if the teacher was to do so.",
+              "note": "claim about lesson modification"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One short paragraph acknowledges privacy concerns, then dismisses them in one sentence. No extended rebuttal.",
+          "quotes": [
+            {
+              "text": "Keeping in mind that some student would not want their emotional expressions being read due to their privacy.",
+              "note": "counterclaim, sentence fragment"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Begins with 'In conclusion' and restates the thesis and the three reasons almost word for word from the introduction.",
+          "quotes": [
+            {
+              "text": "In conclusion, the use of this technology to read the emotional expressions of students in a classroom is valuable.",
+              "note": "restates thesis"
+            },
+            {
+              "text": "With that being said it can be very valuable in a students classroom to help benefit them in many ways.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and repetitive, with 'valuable', 'help' and 'technology' recurring. A few more specific terms appear. Sentences are mostly simple or compound with repeated 'it could' patterns, and a few longer, tangled sentences.",
+      "quotes": [
+        {
+          "text": "The way this software works is that the computer that the student is using in the classroom wil can have complex algorithms to determine the students feelings.",
+          "note": "longer sentence with error"
+        },
+        {
+          "text": "being able to determine emotions can benefit how the artist protrays what they are making",
+          "note": "more specific phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly basic, repeated words ('valuable', 'help', 'new technology'). Some word-choice problems and a few terms such as 'complex algorithms'.",
+          "quotes": [
+            {
+              "text": "complex algorithms",
+              "note": "more specific term"
+            },
+            {
+              "text": "it can benefits also by helping with facial expressions",
+              "note": "word form error"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Many sentences start with 'This', 'It' or 'If' and use similar 'could' structures. Some subordinate clauses and a fragment appear. Some run-on or tangled constructions.",
+          "quotes": [
+            {
+              "text": "if the computr determines that the student is confued or bored and it modifys the lesson it could help the student by actually teaching/ presenting something that is going to be able to teach them more effectively.",
+              "note": "long run-on sentence"
+            },
+            {
+              "text": "With this new technology it can possibly prevent the student emotions hurt their school work and grades.",
+              "note": "garbled structure"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors (repeated 'techonology'), missing capitalisation, missing words, wrong word forms, apostrophe and homophone errors, and a sentence fragment. Meaning stays mostly clear.",
+      "quotes": [
+        {
+          "text": "The artice is saying that the new techonology can determine ones emotions",
+          "note": "spelling, missing apostrophe"
+        },
+        {
+          "text": "they could give the student recources to comfort the or even just try to talk to them",
+          "note": "spelling, missing word"
+        },
+        {
+          "text": "This new software can help som student with the classes their taking.",
+          "note": "typo, agreement, their/they're"
+        },
+        {
+          "text": "if the computr determines that the student is confued or bored and it modifys the lesson",
+          "note": "capitalisation and spelling"
+        },
+        {
+          "text": "for drama clas it can benefits also by helping with facial expressions on stage or when ever they are preforming.",
+          "note": "capitalisation, spelling, grammar"
+        }
+      ],
+      "count": 28,
+      "examples": [
+        {
+          "text": "techonology",
+          "note": "spelling, repeated several times"
+        },
+        {
+          "text": "unintrested",
+          "note": "spelling"
+        },
+        {
+          "text": "potentionally",
+          "note": "spelling, repeated"
+        },
+        {
+          "text": "wil can have",
+          "note": "extra/incorrect word"
+        },
+        {
+          "text": "modifys",
+          "note": "spelling"
+        },
+        {
+          "text": "their taking",
+          "note": "homophone"
+        },
+        {
+          "text": "feautures dtermine",
+          "note": "spelling"
+        },
+        {
+          "text": "in a students classroom",
+          "note": "missing apostrophe"
+        }
+      ]
+    }
+  }
+}

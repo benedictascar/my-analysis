@@ -1,0 +1,220 @@
+{
+  "essay_id": "860b60b",
+  "context": "Essay explicitly refers to and quotes the source text \"The Challenge of Exploring Venus\", so the Source-Based rubric applies. Essay analyses how the author supports a claim rather than arguing its own position on Venus.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the stance that the author supports exploring Venus despite dangers, and argues the author's claim is well supported through three reasons. Reasoning is repetitive, restating that the claim is 'well supported' after each quote. Some own inferences are added (e.g. about technology improving, discovery of life forms). Little independent view on the issue itself.",
+      "quotes": [
+        {
+          "text": "supports their idea that studying Venus is a worthy pursuit despite the dangers by explaining how humans have the technology, why exploring Venus is important, and by informing readers on the dangers of exploration.",
+          "note": "thesis"
+        },
+        {
+          "text": "Space exploration has been advancing and improving for years, so eventually humans should be able to explore planets with the worst conditions easily.",
+          "note": "own inference"
+        },
+        {
+          "text": "The author of this text informs readers well and has an open mind while writing since they did explain the dangers.",
+          "note": "evaluation of author"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses three direct quotations from the source text, plus paraphrases (device from the 1800s used in World War II, travel taking years). Each quote is followed by a sentence saying it shows the claim is well supported. One paragraph reference is given. Some paraphrase is vague.",
+      "quotes": [
+        {
+          "text": "For example, some simplified electronics made of silicon carbide have been tested in a chamber simulating the chaos of Venus's surface and have lasted for three weeks.",
+          "note": "quote on technology"
+        },
+        {
+          "text": "Astronomers are fascinated by Venus because it may well have once been the most Earth-like planet in our solar system.",
+          "note": "quote on importance"
+        },
+        {
+          "text": "Each previous mission was unmanned, and for a good reason, since no space craft survived the landing for more than a few hours.",
+          "note": "quote on danger"
+        },
+        {
+          "text": "The text discuss a device that has been around since the 1800s and played a significant role in World War II.",
+          "note": "vague paraphrase"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, three body paragraphs each on one reason, and a conclusion. Transitions are First, Secondly, Finally, Consequently. Each body paragraph opens with a topic sentence and ends with a summing sentence. The conclusion restates the thesis. No separate counterclaim section.",
+      "quotes": [
+        {
+          "text": "First, the author supports their idea that the danger of exploring Venus well by explaining how humans do have the technology to explore Venus.",
+          "note": "body 1 opening"
+        },
+        {
+          "text": "Secondly, the author supports their idea that going to Venus is worth it",
+          "note": "body 2 opening"
+        },
+        {
+          "text": "Finally, the author's idea is well supported because even though they support the exploration of Venus",
+          "note": "body 3 opening"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Introduces the article and Venus as Earth's twin, then states a thesis listing three ways the author supports the idea.",
+          "quotes": [
+            {
+              "text": "In \"The Challenge of Exploring Venus,\" the author gives readers details on how Venus is Earth's \"twin.\"",
+              "note": "opening"
+            },
+            {
+              "text": "supports their idea that studying Venus is a worthy pursuit despite the dangers",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims: humans have the technology, exploring Venus is important, and the author acknowledges dangers. Each is backed by a quote and explanation.",
+          "quotes": [
+            {
+              "text": "explaining how humans do have the technology to explore Venus",
+              "note": "claim 1"
+            },
+            {
+              "text": "they discuss how important it is to explore Venus",
+              "note": "claim 2"
+            },
+            {
+              "text": "they still discuss the possible dangers of Venus",
+              "note": "claim 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No opposing view is argued. The danger of Venus is treated as something the author acknowledges while still supporting exploration, in the third body paragraph.",
+          "quotes": [
+            {
+              "text": "even though they support the exploration of Venus, they still discuss the possible dangers of Venus",
+              "note": "nearest to counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Restates the three reasons from the thesis and adds that the author has an open mind and readers can form their own opinion.",
+          "quotes": [
+            {
+              "text": "Consequently, the author of \"The Challenge of Exploring Venus\" supports their idea that exploring Venus no matter the dangers well",
+              "note": "restatement"
+            },
+            {
+              "text": "The readers can form an opinion on this subject since the author both dicussed how exploring Venus is important and how it may be extremely dangerous to explore.",
+              "note": "closing"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and repetitive; 'well supported', 'author's idea' and 'dangers' recur throughout. A few more specific words appear (advancements, significant, fatal, liquefy in quoted text). Sentences are mostly simple and compound with a repeated structure ('This quote shows that...'), with some subordinate clauses.",
+      "quotes": [
+        {
+          "text": "This shows that the author's idea is well supported because they still acknowledge the fact",
+          "note": "repeated phrasing"
+        },
+        {
+          "text": "Sending humans to Venus can be a fatal misson, so it is a good thing that the author can explain that, while still supporting their claim.",
+          "note": "more complex sentence"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly general words with heavy repetition of 'author's idea is well supported'. Few precise terms; some word-choice problems.",
+          "quotes": [
+            {
+              "text": "the author's claim is well supported",
+              "note": "repeated"
+            },
+            {
+              "text": "significant role",
+              "note": "more specific word"
+            },
+            {
+              "text": "extremely danger",
+              "note": "word form error"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and complex sentences, but many begin with 'The text' or 'The author' or 'This', and follow the same pattern after each quote.",
+          "quotes": [
+            {
+              "text": "Since space travel can take years, Venus is one of Earth's only options for exploration.",
+              "note": "subordinate opening"
+            },
+            {
+              "text": "This quote shows that the author's idea is well supported because it gives an actual example",
+              "note": "repeated pattern"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, plural/agreement slips, wrong word forms and punctuation errors in the quote introductions, though meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "why scientist want to explore Venus",
+          "note": "plural/agreement"
+        },
+        {
+          "text": "froms of life",
+          "note": "spelling"
+        },
+        {
+          "text": "parapgraph three when it reads,\" These conditons",
+          "note": "spelling and punctuation"
+        },
+        {
+          "text": "such an enviroment would crush",
+          "note": "spelling in quote"
+        },
+        {
+          "text": "There could have been different plants and animals on Venus then there is now",
+          "note": "then for than"
+        }
+      ],
+      "count": 17,
+      "examples": [
+        {
+          "text": "why scientist want",
+          "note": "missing plural"
+        },
+        {
+          "text": "The text discuss a device",
+          "note": "subject-verb agreement"
+        },
+        {
+          "text": "froms",
+          "note": "spelling"
+        },
+        {
+          "text": "convinient",
+          "note": "spelling"
+        },
+        {
+          "text": "fatal misson",
+          "note": "spelling"
+        },
+        {
+          "text": "parapgraph",
+          "note": "spelling"
+        },
+        {
+          "text": "conditons",
+          "note": "spelling"
+        },
+        {
+          "text": "dicussed",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

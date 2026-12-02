@@ -1,0 +1,188 @@
+{
+  "essay_id": "b77f90b",
+  "context": "Essay refers to Luke and the Seagoing Cowboys program, apparently from a source text, without naming or citing it. This suggests the Source-Based rubric applies. Mechanics count is my own tally of visible errors.",
+  "criteria": {
+    "position": {
+      "summary": "Essay presents both sides. It first says Luke thinks people should join, then gives an unnamed person who says they should not. It ends by saying it is a great opportunity or the worst, without choosing a side. Reasoning for the against side is thin and includes an unsupported absolute claim.",
+      "quotes": [
+        {
+          "text": "traveling is the worst idea in the world.",
+          "note": "unsupported absolute claim in the against side"
+        },
+        {
+          "text": "It would be a great oppertunity to learn about the country, or it can be the worst.",
+          "note": "conclusion keeps both views open"
+        },
+        {
+          "text": "Parents would want to keep their kids in the state",
+          "note": "reason offered against joining"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Evidence is attributed to Luke and appears to come from the source: seeing Europe and China, and making nine trips, the most of any Seagoing Cowboy. No quotation or citation. The against side offers a few reasons (missing high-pay jobs, staying home) with no source detail. Claims about food and meeting people are general.",
+      "quotes": [
+        {
+          "text": "For an example, Luke had the side benefit of seeing Europe and China.",
+          "note": "detail apparently from the source"
+        },
+        {
+          "text": "For another example, Luke made nine trips-the most of any Seagoing Cowboy.",
+          "note": "second source detail"
+        },
+        {
+          "text": "they could miss out on the high pay jobs.",
+          "note": "against reason, no source support"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs. The first gives Luke's view, the second elaborates with examples, the third gives the opposing view, and the fourth sums up. There is no thesis statement of the writer's own. Few transitions; for and against appear as separate blocks. A stray line break splits a sentence in paragraph three.",
+      "quotes": [
+        {
+          "text": "This is why Luke think's you should join the Seagoing Cowboys program.",
+          "note": "closes the for paragraph"
+        },
+        {
+          "text": "this is the reason that people shouldn't join this program.",
+          "note": "closes the against paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens directly with Luke's view and reasons; no general framing of the issue and no statement of the writer's own position.",
+          "quotes": [
+            {
+              "text": "Luke thinks people should join the Seagoing Cowboys program because people will be able to learn a lot of things from different countries.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims in favour: learning, exploring, food, meeting people, being part of the country. Supported by two examples about Luke. Claims against: missing high-pay jobs, parents wanting kids to stay, staying home so as not to forget origins.",
+          "quotes": [
+            {
+              "text": "They can also do thing like eat food and meet new people.",
+              "note": "general claim"
+            },
+            {
+              "text": "THey should stay home so that they don't forget where they come from.",
+              "note": "claim against"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "The opposing view is given its own paragraph as a separate position, not as a rebuttal of the writer's claim. No response to it is given.",
+          "quotes": [
+            {
+              "text": "This person think that people shouldn't join this program because they could miss out on the high pay jobs.",
+              "note": "opposing view introduced"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Last paragraph restates that some people want participation and some do not, and that there are reasons on both sides. No firm position.",
+          "quotes": [
+            {
+              "text": "But these are reasons people should or shouldn't join this program.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive (program, people, join). Some informal or odd phrasing. Sentences are mostly short and simple, with some because-clauses and a few compound sentences.",
+      "quotes": [
+        {
+          "text": "traveling is the worst idea in the world.",
+          "note": "informal, absolute phrasing"
+        },
+        {
+          "text": "Some people want you to participate in this program, and some people don't .",
+          "note": "compound sentence with parallel structure"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, repeated words; a few less common words such as opportunity (misspelled), side benefit, participate. Some imprecise wording.",
+          "quotes": [
+            {
+              "text": "Luke had the side benefit of seeing Europe and China.",
+              "note": "more specific wording"
+            },
+            {
+              "text": "They can also do thing like eat food and meet new people.",
+              "note": "vague wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short simple sentences starting with They, People, Luke. A few complex sentences with because and so that, and one compound sentence.",
+          "quotes": [
+            {
+              "text": "People like Luke joined the program so they can see different parts of the world and learn more about that country.",
+              "note": "longer complex sentence"
+            },
+            {
+              "text": "They get oppertounity to explore the country.",
+              "note": "typical short simple sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: misspellings, missing spaces after periods, wrong apostrophe and verb agreement, lowercase sentence starts, a missing period, and misplaced spacing before a period. Meaning is mostly clear.",
+      "quotes": [
+        {
+          "text": "Luke think's you should join",
+          "note": "wrong apostrophe and agreement"
+        },
+        {
+          "text": "This person think that",
+          "note": "subject-verb agreement"
+        },
+        {
+          "text": "graguated",
+          "note": "misspelling"
+        }
+      ],
+      "count": 14,
+      "examples": [
+        {
+          "text": "oppertounity",
+          "note": "misspelling"
+        },
+        {
+          "text": "country.They",
+          "note": "missing space after period"
+        },
+        {
+          "text": "do thing like",
+          "note": "missing plural"
+        },
+        {
+          "text": "be apart of that country",
+          "note": "apart for a part"
+        },
+        {
+          "text": "Luke think's",
+          "note": "apostrophe and agreement"
+        },
+        {
+          "text": "graguated",
+          "note": "misspelling"
+        },
+        {
+          "text": "THey",
+          "note": "capitalisation"
+        },
+        {
+          "text": "traveling is the worst",
+          "note": "lowercase sentence start"
+        }
+      ]
+    }
+  }
+}

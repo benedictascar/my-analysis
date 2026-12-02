@@ -1,0 +1,159 @@
+{
+  "essay_id": "5204283",
+  "context": "Essay is written in the voice of NASA denying life on Mars (the Face on Mars). It does not explicitly name or cite a source text, so the Independent rubric appears to apply; one phrase, 'As previously stated', does not point to an identifiable source.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear position that there is no life on Mars and the face-like feature is a mesa. Reasoning relies on assertion, NASA's lack of motive to hide findings, and a natural-formation explanation. Leaves open that life may be found later.",
+      "quotes": [
+        {
+          "text": "I am here to explain to you that, sadly, there is no life on Mars.",
+          "note": "thesis"
+        },
+        {
+          "text": "We have no reason to mislead you.",
+          "note": "reasoning about motive"
+        },
+        {
+          "text": "Now that isn't to say there won't ever be, but as of now, NASA has not found any alien lifeforms on Mars.",
+          "note": "qualification"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Evidence includes a detailed picture of the surface, a claim about pixel resolution, absence of shacks or written words, funding motive, shadows creating an illusion, and similarity to mesas on Earth. No explicit source text is quoted or cited; details are general and unsourced.",
+      "quotes": [
+        {
+          "text": "When taking this high quality of a picture, you can usually discern things 3 times bigger than the pixel size.",
+          "note": "technical detail"
+        },
+        {
+          "text": "It is just shadows playing on the surface, as they usually do.",
+          "note": "explanation"
+        },
+        {
+          "text": "In fact, this is very similar to many mesas on our planet!",
+          "note": "comparison"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Letter format from NASA with a greeting-style opening, paragraphs on the lack of evidence, motive, the mesa explanation, and a closing thanks. Ideas stay on topic; some repetition of the no-life claim across paragraphs.",
+      "quotes": [
+        {
+          "text": "Sincerely, NASA.",
+          "note": "letter sign-off"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by thanking readers for interest and states the position that there is no life on Mars.",
+          "quotes": [
+            {
+              "text": "NASA would like to start by saying thanks you for your interest.",
+              "note": "opening"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: no life seen in the image; NASA would benefit from finding life and has no reason to hide it; the feature is a mesa with shadow illusion.",
+          "quotes": [
+            {
+              "text": "As previously stated, there is no evidence of life on Mars.",
+              "note": "claim 1"
+            },
+            {
+              "text": "This is simply a beautiful mesa on the Red Planet.",
+              "note": "claim 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Addresses the rumour that the feature is a face or alien by rebutting it as an illusion; no separately developed opposing argument.",
+          "quotes": [
+            {
+              "text": "Although shares a striking resemblence to a face, it is just a silly illusion!",
+              "note": "acknowledges face resemblance"
+            },
+            {
+              "text": "I hope that this has debunked any vicious rumors you may have heard.",
+              "note": "refers to rumours"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates it is just a mesa, thanks readers again and encourages continued interest.",
+          "quotes": [
+            {
+              "text": "The simple, naked truth is this, it's just a mesa.",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, conversational vocabulary with some descriptive words (discern, debunked, vicious rumors). Sentences are mostly short and simple with some exclamations, subordinate clauses and varied openings.",
+      "quotes": [
+        {
+          "text": "I hope that this has debunked any vicious rumors you may have heard.",
+          "note": "more advanced word choice"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly everyday words, with a few less common ones such as discern and debunked; some repetition of 'alien lifeforms' and 'sadly'.",
+          "quotes": [
+            {
+              "text": "you can usually discern things 3 times bigger than the pixel size",
+              "note": "less common verb"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short declaratives, exclamations, and complex sentences with although/but; many short sentences starting with 'It' or 'We'.",
+          "quotes": [
+            {
+              "text": "We would have a lot more funding if we found an alien!",
+              "note": "exclamation"
+            },
+            {
+              "text": "It's just a piece of land.",
+              "note": "short sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling errors, a sentence fragment, a stray apostrophe, an extra word, and a comma splice. Meaning remains clear.",
+      "quotes": [],
+      "count": 7,
+      "examples": [
+        {
+          "text": "saying thanks you for your interest",
+          "note": "extra word"
+        },
+        {
+          "text": "As you can blatanly see",
+          "note": "spelling"
+        },
+        {
+          "text": "Having discovered life on Mars' would've helped NASA",
+          "note": "stray apostrophe"
+        },
+        {
+          "text": "Although shares a striking resemblence to a face",
+          "note": "fragment and spelling"
+        },
+        {
+          "text": "The simple, naked truth is this, it's just a mesa.",
+          "note": "comma splice"
+        },
+        {
+          "text": "people out there who are intersted in Mars",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

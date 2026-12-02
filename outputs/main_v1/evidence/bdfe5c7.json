@@ -1,0 +1,204 @@
+{
+  "essay_id": "bdfe5c7",
+  "context": "Essay cites '(Source 1)', '(Source 2)', '(Source 3)' and quotes from them, so it explicitly draws on source texts; the Source-Based rubric applies. Topic is limiting car usage.",
+  "criteria": {
+    "position": {
+      "summary": "Argues that limiting car usage helps the environment, while saying American cities need cars because of how the country was built. Qualified view: fine for smaller towns, harder for America. Reasoning mostly lists examples; the America counterpoint is stated briefly without development.",
+      "quotes": [
+        {
+          "text": "Cars can have a negative affect on the environment and limiting car usage is a good way to cut back on environmental endangerment.",
+          "note": "thesis at end of introduction"
+        },
+        {
+          "text": "However, cities in America, definetly need cars to get around.",
+          "note": "qualification of position"
+        },
+        {
+          "text": "It will be harder to get America to make this shift, because this nation was built off of cars.",
+          "note": "concluding qualification"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses examples from three sources: Vauban Germany car-free with 70% of population not owning cars, France's even/odd plate ban with smog and fines, and Bogota's Day Without Cars with $25 fines and bicycle paths. Includes direct quotations from Goldberg and Plaza and a quoted passage, each cited by source number. Some claims are loosely explained or inaccurate in wording.",
+      "quotes": [
+        {
+          "text": "In Vauban, Germany, the people are already going \"car-free\". 70% of the town's population do not own cars.",
+          "note": "source 1 detail"
+        },
+        {
+          "text": "The government limited the amount of people driving by saying the even numbered license plates are not allowed to be on the road that day, and then the odd the next day.",
+          "note": "source 2 detail"
+        },
+        {
+          "text": "Businessman Carlos Arturo Plaza states \"'It's a good opportunity to take away stress and lower air pollution\"'(Source 3).",
+          "note": "quotation cited to source 3"
+        },
+        {
+          "text": "Diesel fuel was to blame for this because diesels make up about 67% of France.",
+          "note": "imprecise statistic wording"
+        },
+        {
+          "text": "Bogota has about 118 miles of bicycle paths, the most in Latin America.",
+          "note": "detail without explanation of link to claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs: introduction with thesis, a body paragraph of source examples, a short concluding paragraph restating benefits and America's difficulty. Ideas are grouped by topic, with few transition words. The introduction includes some digressions about America and small towns.",
+      "quotes": [
+        {
+          "text": "Limiting car usage is a good way to save the environment.",
+          "note": "opens body paragraph"
+        },
+        {
+          "text": "Limiting car usage in the world can benefit the environment.",
+          "note": "opens final paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a question, mentions European and South American cutbacks, lists countries, contrasts small towns with American cities, and ends with a thesis sentence.",
+          "quotes": [
+            {
+              "text": "Cars are useful tools for getting around, but can they harm the environment?",
+              "note": "opening hook"
+            },
+            {
+              "text": "It's ok for smaller towns to cutback on their car usage.",
+              "note": "qualification in introduction"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Main claim is that limiting cars benefits the environment, supported by three country examples in a single body paragraph. Claims are shown through examples more than explicit reasoning.",
+          "quotes": [
+            {
+              "text": "Limiting car usage is a good way to save the environment.",
+              "note": "main claim"
+            },
+            {
+              "text": "In the capital of Colombia they have A Day Without Cars.",
+              "note": "example"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No separate counterclaim section. A brief acknowledgement that American cities need cars appears in the introduction and conclusion, with no rebuttal.",
+          "quotes": [
+            {
+              "text": "America was built off of cars and long distance transportation.",
+              "note": "opposing consideration"
+            },
+            {
+              "text": "Our entire geography is based off of the automobile.",
+              "note": "restated in conclusion"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates benefits (less smog, stress, pollution), repeats that small towns find change easier, and ends with a statement that America must change severely.",
+          "quotes": [
+            {
+              "text": "In order to limit cars and in turn save the environment, America will need to change severely.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain with some less common words. Sentences are mostly short simple or compound statements, with some starting patterns repeated and a few longer sentences with because or however.",
+      "quotes": [
+        {
+          "text": "it will be a long and treacherous journey to completely rid the world of cars",
+          "note": "more elaborate phrase"
+        },
+        {
+          "text": "They have started doing things like Days Without Cars.",
+          "note": "plain short sentence"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mainly everyday words, repeated phrases such as limiting car usage and built off of cars; occasional more specific terms and one wrong word choice.",
+          "quotes": [
+            {
+              "text": "environmental endangerment",
+              "note": "less common phrase"
+            },
+            {
+              "text": "long and treacherous journey",
+              "note": "descriptive wording"
+            },
+            {
+              "text": "Many countries around the world are starting to limit there car usage.",
+              "note": "wrong word there"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short declarative sentences, several beginning with similar subjects; some complex sentences with because and however, and one opening question.",
+          "quotes": [
+            {
+              "text": "It decrease fuel emmissions and can limit smog. It also decreases stress and air pollution.",
+              "note": "consecutive short sentences"
+            },
+            {
+              "text": "It is easier for people who live in smaller towns and cities to do this, because everything is within walking distance.",
+              "note": "complex sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Contains spelling errors, subject-verb agreement errors, word confusion, missing hyphen and some quotation punctuation problems. Meaning remains clear throughout.",
+      "quotes": [
+        {
+          "text": "Cars can have a negative affect on the environment",
+          "note": "affect for effect"
+        },
+        {
+          "text": "smog from gas emmissions of cars have been abundant",
+          "note": "spelling and agreement"
+        }
+      ],
+      "count": 11,
+      "examples": [
+        {
+          "text": "definetly",
+          "note": "spelling"
+        },
+        {
+          "text": "negative affect",
+          "note": "affect/effect confusion"
+        },
+        {
+          "text": "gas emmissions",
+          "note": "spelling"
+        },
+        {
+          "text": "It decrease fuel emmissions",
+          "note": "verb agreement and spelling"
+        },
+        {
+          "text": "limit there car usage",
+          "note": "there for their"
+        },
+        {
+          "text": "smog from gas emmissions of cars have been abundant",
+          "note": "agreement"
+        },
+        {
+          "text": "non compliance",
+          "note": "missing hyphen"
+        },
+        {
+          "text": "\"'It's a good opportunity to take away stress and lower air pollution\"'(Source 3)",
+          "note": "quotation mark misuse, missing space"
+        }
+      ]
+    }
+  }
+}

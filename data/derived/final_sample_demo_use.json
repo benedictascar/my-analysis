@@ -1,0 +1,15 @@
+{
+  "run_id": "demo_use",
+  "config": "configs/demo_use.yaml",
+  "config_sha": "94e01faadbe1fd87f413e1e9c0a05b55814a5b633adf44a2e3aaaef12fb264d4",
+  "mode": "complete essays (no rounds declared)",
+  "K": null,
+  "cutoff": null,
+  "csv_sha256": "02563ddbb161497eaf5d47d3c85a9cab73f4d600c5426bc354fc1090a5b5d4a0",
+  "n_included": 3,
+  "n_excluded_started": 0,
+  "n_not_started": 0,
+  "rounds": [],
+  "created": "2026-12-02T20:21:06+00:00",
+  "made_by": "src/12_close_sample.py"
+}

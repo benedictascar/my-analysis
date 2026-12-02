@@ -1,0 +1,180 @@
+{
+  "essay_id": "d7038fe",
+  "context": "Essay names the article \"Driverless Cars Are Coming\" in its first sentence and repeats details from it (Google testing, fuel, sensors). So the Source-Based rubric applies. It has no explicit counterclaim section, only a brief mention of opponents.",
+  "criteria": {
+    "position": {
+      "summary": "States clear support for developing driverless cars in the introduction and keeps it throughout. Reasoning is a list of benefits (fuel, pollution, reliability, fewer accidents). It admits the limit that cars will not end global warming. Opponents are mentioned once and not answered directly. Many claims are asserted without explanation.",
+      "quotes": [
+        {
+          "text": "I support the development of these self driven cars.",
+          "note": "explicit position"
+        },
+        {
+          "text": "No computer-driven cars will not get rid of global warming but yes they will cut down on the carbon monoxide pollution",
+          "note": "qualification of a claim"
+        },
+        {
+          "text": "Computer-driven cars will be more reliable than buses and faster than regular cars.",
+          "note": "unsupported assertion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to the article by title and says it covers positives and negatives. Draws on source details: Google testing since 2009, over half a million miles without a crash, half the fuel of taxis, sensor and GPS improvements. These are mostly stated without attribution after the first paragraph. Other support is general reasoning and hypothetical scenarios, such as lateness and intoxicated riders.",
+      "quotes": [
+        {
+          "text": "In the article \"Driverless Cars Are Coming,\" the author included both the negatives and positives that computer-driven cars have to offer.",
+          "note": "explicit source reference"
+        },
+        {
+          "text": "Google has been testing cars that drive themselve independenty since 2009 and they have driven more than half a million miles without a crash.",
+          "note": "source detail"
+        },
+        {
+          "text": "Only half the fuel of todays taxis is what a computer-driven car will be using.",
+          "note": "source detail, unattributed"
+        },
+        {
+          "text": "If one is hurt or intoxicated the computer-driven car is what they will need help from",
+          "note": "own example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs in this order: introduction, a short thesis-like paragraph previewing three benefits, then paragraphs on fuel and pollution, reliability and speed, and accidents, then a conclusion. Paragraphs follow the preview order. Few transitions are used. Counterclaims appear only in one clause of the introduction.",
+      "quotes": [
+        {
+          "text": "these cars will use half the fuel of todays taxis and cut down pollution, will be more reliable than regular cars, and decrease car accidents",
+          "note": "preview of body paragraphs"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Names the article, states support, mentions opponents, and gives the Google testing fact. The last sentence is long and run-on.",
+          "quotes": [
+            {
+              "text": "Many are againts the development of computer-driven cars because they believe that they offer more negatives than positive",
+              "note": "opposing view mentioned"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three body paragraphs each develop one claim: fuel savings and less pollution, reliability and speed, fewer accidents. Each is supported by several sentences of elaboration.",
+          "quotes": [
+            {
+              "text": "The amount of car accidents will drasticly change, decreasing because the self driven vehicle will always be alert and attentive unlike many human drivers.",
+              "note": "claim with reason"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "The only counterclaim is the introduction's statement that many people oppose the cars. It is not developed or rebutted in detail. One concession about global warming appears in the body.",
+          "quotes": [
+            {
+              "text": "Many are againts the development of computer-driven cars",
+              "note": "only opposing view"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates the three benefits and ends with a call that all should support development. It largely repeats earlier wording.",
+          "quotes": [
+            {
+              "text": "The developmen of driverless cars should be supported by all.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is generally plain and repetitive, with 'computer-driven cars' repeated often. Some more advanced words appear (fundamentally, reliable, intoxicated). Many misspellings affect word forms. Sentences are mostly declarative, often starting with 'Computer-driven cars' or 'The'. Some participial phrases and a few long comma-joined sentences give limited variation.",
+      "quotes": [
+        {
+          "text": "having and ecomomical effect on the world",
+          "note": "word choice and spelling"
+        },
+        {
+          "text": "will fundamentally change the world",
+          "note": "more advanced word"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly everyday words with heavy repetition of 'computer-driven cars'. Phrases such as 'more reliable' and 'carbon monoxide pollution' are topic-appropriate. Some misspelled words.",
+          "quotes": [
+            {
+              "text": "Running late to an appointment and any kind of meeting will cease to be a reaccuring thing.",
+              "note": "idiomatic phrasing with misspelling"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Many sentences open with the same subject. Participial endings such as 'decreasing' and 'reducing' recur. A few sentences are long and joined by commas without conjunctions. Short sentences appear occasionally.",
+          "quotes": [
+            {
+              "text": "The amount of money one will save due to driverless cars is major.",
+              "note": "short simple sentence"
+            },
+            {
+              "text": "Computer-driven cars would be able to take anyone anywhere in a safe and fast way, GPS and the advancment of sensors will allow the selfdriven vehicle to find the fastest route to any destination",
+              "note": "comma splice, long sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, missing apostrophe, comma splices, missing terminal punctuation after the second paragraph's sentence, and stray spacing. Meaning stays clear throughout.",
+      "quotes": [
+        {
+          "text": "Computer-driven cars is becoming an idea thats easier to achieve",
+          "note": "agreement and missing apostrophe"
+        },
+        {
+          "text": "Imprvements in sensors , computer hardware",
+          "note": "spelling and spacing"
+        },
+        {
+          "text": "the air that people breath",
+          "note": "breath for breathe"
+        }
+      ],
+      "count": 24,
+      "examples": [
+        {
+          "text": "againts",
+          "note": "spelling"
+        },
+        {
+          "text": "themselve independenty",
+          "note": "spelling"
+        },
+        {
+          "text": "ammount of feul",
+          "note": "spelling x2"
+        },
+        {
+          "text": "benifiting",
+          "note": "spelling"
+        },
+        {
+          "text": "emmited",
+          "note": "spelling"
+        },
+        {
+          "text": "reaccuring",
+          "note": "spelling"
+        },
+        {
+          "text": "advancment",
+          "note": "spelling"
+        },
+        {
+          "text": "drasticly",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "essay_id": "071bcae",
+  "context": "Essay does not explicitly refer to any source text, so the Independent rubric appears to apply. It is a short response arguing Venus is worth studying; it reuses facts about Venus without attribution.",
+  "criteria": {
+    "position": {
+      "summary": "States that studying Venus is a worthwhile pursuit, at the start and again at the end. Reasoning is circular and vague: reasons offered are that humans cannot go there and that one can learn more than others. Some reasoning is confused or contradictory.",
+      "quotes": [
+        {
+          "text": "Studying venus is a amazing purduit because no human could not live in venus",
+          "note": "opening claim with unclear reasoning"
+        },
+        {
+          "text": "Yes i think it is because you could be learning more than others about Venus.",
+          "note": "final stance and reason"
+        },
+        {
+          "text": "these facts support my claim because you can research cool stuff about Venus and that other people didn't know about",
+          "note": "circular justification"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source is named or cited. Facts about Venus (sulfuric acid clouds, temperature, pressure) are given without attribution. The second paragraph asserts the facts support the claim without explaining how.",
+      "quotes": [
+        {
+          "text": "the clouds that are highly corrosive sulfuric acid in Venus",
+          "note": "fact, unattributed"
+        },
+        {
+          "text": "temperatures average over 800 degrees Fahrenheit, and the atmospheric pressure in 90 times greater than what we experience on our own planet",
+          "note": "fact, unattributed"
+        },
+        {
+          "text": "These facts that you can research are very true because you could go up there and find out all theses stuff",
+          "note": "generic assertion about facts"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three short paragraphs: claim with facts, a paragraph saying the facts support the claim, and a closing sentence. Ideas repeat and the second paragraph adds little progression. Few transitions.",
+      "quotes": [
+        {
+          "text": "Another stuff you can be finding for venus is",
+          "note": "transition into facts"
+        },
+        {
+          "text": "And thisw concludes all the stuff in my essay",
+          "note": "closing signal"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opening sentence states the position directly and gives reasons in one long sentence; no background or context.",
+          "quotes": [
+            {
+              "text": "Studying venus is a amazing purduit because no human could not live in venus",
+              "note": "opening"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that Venus is worth studying because it is unreachable and has extreme conditions; the facts are listed, then asserted to support the claim.",
+          "quotes": [
+            {
+              "text": "these facts support my claim because you can research cool stuff about Venus",
+              "note": "claim link"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is presented.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Final paragraph is one sentence restating the question and answering yes with a brief reason.",
+          "quotes": [
+            {
+              "text": "if Venus is a worthy pursuit to study about Yes i think it is",
+              "note": "restatement of position"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive (stuff, cool stuff, facts), with a few word-choice and usage problems. Sentences are mostly long run-ons joined with because/and, with little structural variety.",
+      "quotes": [
+        {
+          "text": "Another stuff you can be finding for venus",
+          "note": "awkward word choice"
+        },
+        {
+          "text": "you can research cool stuff about Venus",
+          "note": "informal"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Limited and repetitive; repeated use of stuff and facts; a misspelling of pursuit; a few content words (corrosive, atmospheric pressure) appear to be reused from elsewhere.",
+          "quotes": [
+            {
+              "text": "all theses stuff",
+              "note": "repetitive vague noun"
+            },
+            {
+              "text": "highly corrosive sulfuric acid",
+              "note": "more specific vocabulary"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly long sentences chained with because and and; repeated because-clauses; little variation in sentence openings or type.",
+          "quotes": [
+            {
+              "text": "because its far away from earth and we haven't made a spaceship that could reach all the way up in venus because it could never make it",
+              "note": "chained because-clauses"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, capitalisation, punctuation, agreement and usage appear throughout the short text, though meaning is mostly recoverable.",
+      "quotes": [
+        {
+          "text": "a amazing purduit",
+          "note": "article and spelling"
+        },
+        {
+          "text": "no human could not live in venus",
+          "note": "double negative, lowercase proper noun"
+        },
+        {
+          "text": "planet;s surface",
+          "note": "wrong punctuation"
+        },
+        {
+          "text": "in 90 times greater",
+          "note": "wrong word, is"
+        },
+        {
+          "text": "And thisw concludes",
+          "note": "typo"
+        }
+      ],
+      "count": 14,
+      "examples": [
+        {
+          "text": "Studying venus",
+          "note": "lowercase proper noun"
+        },
+        {
+          "text": "a amazing purduit",
+          "note": "article and spelling"
+        },
+        {
+          "text": "no human could not live",
+          "note": "double negative"
+        },
+        {
+          "text": "because its far away",
+          "note": "its for it's"
+        },
+        {
+          "text": "Another stuff",
+          "note": "usage/agreement"
+        },
+        {
+          "text": "planet;s",
+          "note": "punctuation"
+        },
+        {
+          "text": "the atmospheric pressure in 90 times",
+          "note": "is typed as in"
+        },
+        {
+          "text": "all theses stuff",
+          "note": "theses for these, agreement"
+        }
+      ]
+    }
+  }
+}

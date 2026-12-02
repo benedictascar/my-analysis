@@ -1,0 +1,224 @@
+{
+  "essay_id": "783f267",
+  "context": "Essay explicitly cites source texts by number and paragraph (source 1-4), naming authors and newspapers, so the Source-Based rubric applies. Topic: reducing car use. Essay has five paragraphs.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the position that reducing car use benefits society, environment, health and traffic. Position is stated in the introduction and restated in the conclusion. Reasoning is mostly assertion tied to cited facts; some claims are loosely connected (e.g. 50 percent as proof Americans are too reliable on roads). Some generalisations and a minor tangent about citizens being smart.",
+      "quotes": [
+        {
+          "text": "These countries offer many different alternatives to using cars, creating a well developed society.",
+          "note": "end of introduction, stance"
+        },
+        {
+          "text": "50 percent is proof that Americans are too reliable on transportation sources like streets, main roads, and highways.",
+          "note": "inference from statistic"
+        },
+        {
+          "text": "Almost anything can be an advantage but when it is used too much, it will always be dangerous.",
+          "note": "general reasoning"
+        },
+        {
+          "text": "Even though cars are important to commerce within society, many alternatives can be taken to help lower the usage of cars.",
+          "note": "concession then claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses several source references with author, publication and source/paragraph numbers, including direct quotes and statistics (emissions 50 vs 12 percent, 118 miles of bicycle paths, 60 percent congestion reduction in France, Paris driving ban). Some unsourced examples (Barcelona, Bill Ford, Beijing masks). Source details are mostly stated rather than analysed.",
+      "quotes": [
+        {
+          "text": "According to Elisabeth Rosenthal, from the\n\nNew York Times\n\nCompany, cars are the \"second largest source of America's emission\" proving how much we rely on cars (source 4 paragraph 34)",
+          "note": "quote with citation"
+        },
+        {
+          "text": "United States is responsible for 50 percent greenhouse gas emissions from tailpipes while Europe is only responsible for 12(source 1 paragraph 5)",
+          "note": "statistic cited"
+        },
+        {
+          "text": "He claims that there has been \"construction of 118 miles of bicycle paths\" in the city of Bogota (source 3 paragraph 27)",
+          "note": "quote with citation"
+        },
+        {
+          "text": "France experienced the same result, reducing traffic congestion by 60 percent, and then lowering the smog that had covered them (source 2 paragraph 14)",
+          "note": "paraphrase with citation"
+        },
+        {
+          "text": "Even Bill Ford, the chairman of Ford Motor Company, admits to the impractical use of cars in excess.",
+          "note": "reference without citation"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, environmental harm, alternatives (bikes, health), traffic reduction, conclusion. Each body paragraph has a topic focus, with some digressions (health remark, Beijing masks). Transitions are limited; progression is by topic.",
+      "quotes": [
+        {
+          "text": "While cars are a huge advantage to modern day society, they take a big toll on our environment.",
+          "note": "body paragraph 1 topic"
+        },
+        {
+          "text": "With the ability of using bikes to arrive at destinations, many places have seen the improvements in reduced traffic jams.",
+          "note": "body paragraph 3 topic"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with general statement about cars and development, notes US awareness of damage and other countries' laws, ends with thesis about alternatives.",
+          "quotes": [
+            {
+              "text": "Cars have been the main focus of developement for many years now.",
+              "note": "opening"
+            },
+            {
+              "text": "Many countries around the world have set fines and laws against using cars and have seemed to produce a positive outcome.",
+              "note": "lead to thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three body claims: cars harm environment, alternatives like bikes help environment and health, reduced car use cuts traffic and smog. Each supported with cited examples.",
+          "quotes": [
+            {
+              "text": "Not only does this allow the citizens to be environmentally friendly, but it gives them a chance to exercise, which leads to better health.",
+              "note": "claim"
+            },
+            {
+              "text": "This leaves the street safer for drivers and pedestrians.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No developed counterclaim or rebuttal; only brief concessions that cars are advantageous and important to commerce.",
+          "quotes": [
+            {
+              "text": "While cars are a huge advantage to modern day society",
+              "note": "concession"
+            },
+            {
+              "text": "Even though cars are important to commerce within society",
+              "note": "concession"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph summarises benefits (air pollution, health, congestion) and adds a statement about future generations.",
+          "quotes": [
+            {
+              "text": "Many nations have improved their societies by reducing the use of cars.",
+              "note": "conclusion opening"
+            },
+            {
+              "text": "Not only can reducing our relience on cars benefit our genertaion, but it can benefit the generations to come.",
+              "note": "closing"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Mostly plain vocabulary with a few ambitious or misapplied words (corpulent, sluggish, lifting, reliable). Sentences are mainly simple and compound, with some complex ones and one direct address to the reader.",
+      "quotes": [
+        {
+          "text": "the sluggish, corpulent citizens",
+          "note": "ambitious vocabulary"
+        },
+        {
+          "text": "more lifting than",
+          "note": "odd word choice"
+        },
+        {
+          "text": "Think about those times when 10 minutes have slipped away in the morning and you are running late then there is a traffic jam.",
+          "note": "reader address, run-on"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally everyday words, some repetition of cars/usage/reduce; a few unusual or misused choices.",
+          "quotes": [
+            {
+              "text": "too reliable on transportation sources",
+              "note": "misused word"
+            },
+            {
+              "text": "sluggish, corpulent",
+              "note": "advanced words"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short declaratives and longer sentences with introductory phrases and subordinate clauses; several sentences begin similarly with citation framing.",
+          "quotes": [
+            {
+              "text": "Not only does this allow the citizens to be environmentally friendly, but it gives them a chance to exercise, which leads to better health.",
+              "note": "complex sentence"
+            },
+            {
+              "text": "What Americans hate the most are traffic jams.",
+              "note": "short sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling, word-omission, usage and punctuation errors, mostly not obscuring meaning. Count is approximate.",
+      "quotes": [
+        {
+          "text": "do no think twice",
+          "note": "missing t"
+        },
+        {
+          "text": "It is noticable the the healthier people tend to be more lifting",
+          "note": "spelling, repeated word"
+        },
+        {
+          "text": "being a vehicle owner is simple undesired",
+          "note": "adverb/adjective"
+        },
+        {
+          "text": "There are some many different ways the we can reduce",
+          "note": "two word errors"
+        },
+        {
+          "text": "(source 4 paragraph 34).She also writes",
+          "note": "missing space"
+        }
+      ],
+      "count": 15,
+      "examples": [
+        {
+          "text": "developement",
+          "note": "spelling"
+        },
+        {
+          "text": "do no think twice",
+          "note": "typo"
+        },
+        {
+          "text": "noticable the the",
+          "note": "spelling, the/that"
+        },
+        {
+          "text": "simple undesired",
+          "note": "simply"
+        },
+        {
+          "text": "bycycling",
+          "note": "spelling"
+        },
+        {
+          "text": "some many different ways the we",
+          "note": "some/so, the/that"
+        },
+        {
+          "text": "In result",
+          "note": "usage"
+        },
+        {
+          "text": "relience on cars benefit our genertaion",
+          "note": "two spellings"
+        }
+      ]
+    }
+  }
+}

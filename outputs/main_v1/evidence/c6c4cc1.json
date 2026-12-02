@@ -1,0 +1,171 @@
+{
+  "essay_id": "c6c4cc1",
+  "context": "Essay is about Venus and appears to draw on a source text (quotes a phrase about the atmosphere, says 'They say', mentions NASA and 1940s devices), so the Source-Based rubric seems applicable. No explicit source title or citation. Essay ends mid-sentence.",
+  "criteria": {
+    "position": {
+      "summary": "No explicit thesis. Essay describes Venus as hard to study and similar to Earth; the closing sentence mentions studying it through imagination and innovation. Reasoning is loose, with some tension (studying is called impossible, yet NASA is described as studying it).",
+      "quotes": [
+        {
+          "text": "Getting close to it is impossible, studying it is impossible",
+          "note": "claim about difficulty of studying Venus"
+        },
+        {
+          "text": "We try to do what best we can to get to the Venus and to study it by using imaginations, and innovations",
+          "note": "final unfinished sentence; closest to a stance"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "One direct quotation about the atmosphere, plus loose paraphrase of source-like details (past water and life, NASA efforts, 1940s devices, heat resistance). Attribution is vague ('They say'). Details are stated with little explanation or link to a claim.",
+      "quotes": [
+        {
+          "text": "It's got \"a thick atmosphere of almost 97% of carbon dioxid\"",
+          "note": "direct quote, 'dioxid' misspelled"
+        },
+        {
+          "text": "They say that Venus is a place that we can't really figure out",
+          "note": "vague attribution"
+        },
+        {
+          "text": "They using some divices that was used bnac in 1940 which was during the World War ll.",
+          "note": "source detail"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs, with the quote set on its own line. Moves from description of Venus to difficulty of study, then Earth similarities, NASA efforts and technology. Ideas are listed with few transitions and the essay stops mid-sentence.",
+      "quotes": [
+        {
+          "text": "which meaning the air around it is very thick and it is not an easy area.",
+          "note": "fragment continuing after the quote"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a general description of Venus; no thesis or statement of the issue.",
+          "quotes": [
+            {
+              "text": "Venus is a planet that is like the second planet Sun.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are scattered: Venus is similar to Earth, hard to study, NASA is testing there. Each gets a sentence or two with little development.",
+          "quotes": [
+            {
+              "text": "Venus is close to the Earth whcih is an easy place to visit",
+              "note": "claim about proximity"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is presented.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Final paragraph is one short sentence about trying to study Venus; it ends mid-sentence with no closing summary.",
+          "quotes": [
+            {
+              "text": "We try to do what best we can to get to the Venus and to study it by using imaginations, and innovations",
+              "note": "last sentence, unfinished"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly simple and general, with some imprecise or odd word choices. Sentences are mostly simple or run-on compounds, with some fragments and awkward constructions.",
+      "quotes": [
+        {
+          "text": "hard to learn lesson",
+          "note": "phrase used for Venus"
+        },
+        {
+          "text": "it all is gonna have to be used in different.",
+          "note": "incomplete, informal"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, repetitive vocabulary ('place', 'thing', 'stuff'); a few topic words (atmosphere, sediment, innovations, resistant); informal wording in places.",
+          "quotes": [
+            {
+              "text": "flying jets and stuff around there",
+              "note": "informal"
+            },
+            {
+              "text": "a sediment surface of rocks",
+              "note": "topic vocabulary"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly simple sentences and long run-ons joined by 'and', 'so', 'which'; one short opening-style sentence ('It is very easy to spot.'); some fragments.",
+          "quotes": [
+            {
+              "text": "It is very easy to spot.",
+              "note": "short simple sentence"
+            },
+            {
+              "text": "We are trying to learn about Venus so the NASA group is trying to discover hoe it works and so they came to the point of flying jets and stuff around there.",
+              "note": "long run-on"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, apostrophe errors, wrong word forms, agreement problems, missing capitalization and a fragment after the quote. Meaning is mostly recoverable but is unclear in places. Count is approximate.",
+      "quotes": [
+        {
+          "text": "Not alot of humans studying Venus can actully be on the planet",
+          "note": "spelling"
+        },
+        {
+          "text": "thats why were are still on about",
+          "note": "apostrophes, wrong word"
+        },
+        {
+          "text": "They using some divices that was used bnac in 1940",
+          "note": "agreement, spelling"
+        }
+      ],
+      "count": 28,
+      "examples": [
+        {
+          "text": "it's own good",
+          "note": "wrong apostrophe (essay has 'has it's own good')"
+        },
+        {
+          "text": "carbon dioxid",
+          "note": "spelling"
+        },
+        {
+          "text": "whcih",
+          "note": "spelling"
+        },
+        {
+          "text": "covere",
+          "note": "spelling"
+        },
+        {
+          "text": "Earch",
+          "note": "spelling"
+        },
+        {
+          "text": "hoe it works",
+          "note": "wrong word"
+        },
+        {
+          "text": "teachnology",
+          "note": "spelling"
+        },
+        {
+          "text": "what venus is",
+          "note": "capitalization"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "essay_id": "c0b28c2",
+  "context": "Essay explicitly cites source 2, source 3, source 4 and 'the first source' with quotations, so the Source-Based rubric applies. Topic is a car-free society and car pollution.",
+  "criteria": {
+    "position": {
+      "summary": "Argues for a car-free world, mainly on environmental grounds. Introduction promises to examine help and drawbacks, but the essay argues one side. One counterclaim (factories pollute more than cars) is raised and rebutted. Reasoning relies on source quotes plus assertions about alternatives and hybrids.",
+      "quotes": [
+        {
+          "text": "Living in a world without cars can be very beneficial on many levels.",
+          "note": "stated position"
+        },
+        {
+          "text": "Many pro-car arguments will contend that factories cause more pollution than cars, but they fail to consider how many countries' economies depend on factory goods",
+          "note": "counterargument and rebuttal"
+        },
+        {
+          "text": "we need to be able to appreciate our Earth and treat it with respect by becoming a car-free world.",
+          "note": "final stance"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses four short quotations attributed to numbered sources (sources 1 to 4), each followed by a brief comment. Also gives unsourced claims about hybrids, public transport and cities such as Paris, New York, San Francisco and Moscow. Some quotes are introduced loosely.",
+      "quotes": [
+        {
+          "text": "\"After days of near-record pollution, Paris enforced a partial driving ban to clear the global city,\" as found in source 2",
+          "note": "source quote"
+        },
+        {
+          "text": "From source 3, \"The goal is to promote alternative transportation.\"",
+          "note": "source quote"
+        },
+        {
+          "text": "As demonstrated in source 4, \"If the pattern [of  the decrease in car purchases] persists...it will have beneficial implications for carbon emissions and the environment.\"",
+          "note": "source quote with bracketed insertion"
+        },
+        {
+          "text": "Hybrids are powered mainly on electricity and batteries, and do not give off harmful carbon monoxide that destroys the ozone layer.",
+          "note": "unsourced factual claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, environmental harm, alternatives, falling car purchases, conclusion. Each body paragraph has a topic sentence and a source quote. Transitions are limited, such as 'Ergo'. The last paragraph repeats earlier points.",
+      "quotes": [
+        {
+          "text": "Many new alternatives to cars have been created.",
+          "note": "topic sentence paragraph 3"
+        },
+        {
+          "text": "The purchasing rate of cars has already decreased.",
+          "note": "topic sentence paragraph 4"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with general background on car pollution, notes two views, states benefits of a car-free world, and says the essay will examine help and drawbacks.",
+          "quotes": [
+            {
+              "text": "The explanations of the help and drawbacks of a car-free society will be examined in this essay.",
+              "note": "thesis or roadmap sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: car-free land helps the environment; alternatives exist; car purchases are falling and governments should provide public transport. Each is backed by a source quote or assertion.",
+          "quotes": [
+            {
+              "text": "Car free land helps the environment to a vast extent.",
+              "note": "claim 1"
+            },
+            {
+              "text": "it is also now up to the government to implement public transportation",
+              "note": "claim in paragraph 4"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One counterclaim, that factories pollute more than cars, is mentioned in paragraph 2 and answered within the same sentence. No other opposing views appear.",
+          "quotes": [
+            {
+              "text": "Many pro-car arguments will contend that factories cause more pollution than cars",
+              "note": "counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph quotes source 1, restates environmental benefits, adds a remark on personal electric vehicles, and ends with a call to become car-free.",
+          "quotes": [
+            {
+              "text": "This is a new age and people should take advantage of it.",
+              "note": "concluding appeal"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is fairly formal and ambitious, with some misused words. Sentences mix simple, compound and complex forms, with some awkward or unclear constructions.",
+      "quotes": [
+        {
+          "text": "This form of pollution is especially eminent in densely populated cities where public transport is unavailable.",
+          "note": "formal word, likely misused"
+        },
+        {
+          "text": "Smartphones, laptops, and other technological feats are neat, but in order to be able to enjoy those luxuries",
+          "note": "informal word beside formal phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Uses words such as 'negligible', 'viable', 'initiative', 'Ergo', and 'opportune'. Some are used inaccurately or loosely.",
+          "quotes": [
+            {
+              "text": "Several people believe that the neglegence of cars is beneficial to the world",
+              "note": "word choice and spelling"
+            },
+            {
+              "text": "personal electric vehicles are opportune as well",
+              "note": "unusual word choice"
+            },
+            {
+              "text": "Ergo, the people of many states and countries",
+              "note": "formal connective"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Combines short declaratives, long compound-complex sentences, and sentences starting with different openers (From source 3, As demonstrated, Not only...). Some long sentences are loosely built.",
+          "quotes": [
+            {
+              "text": "Not only is public transport becoming more and more evident in select cities, but personal electric vehicles are opportune as well.",
+              "note": "inverted correlative structure"
+            },
+            {
+              "text": "Many new alternatives to cars have been created.",
+              "note": "short sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Errors include a misspelling, word misuse, a missing comma, a missing hyphen, a double space and an awkward phrase. Meaning is generally clear. Count is an approximate tally.",
+      "quotes": [
+        {
+          "text": "neglegence",
+          "note": "spelling"
+        }
+      ],
+      "count": 8,
+      "examples": [
+        {
+          "text": "neglegence",
+          "note": "misspelling"
+        },
+        {
+          "text": "eminent",
+          "note": "likely wrong word"
+        },
+        {
+          "text": "that in return can harm the environment",
+          "note": "usage: 'in return'"
+        },
+        {
+          "text": "be it public or private should be made",
+          "note": "missing comma"
+        },
+        {
+          "text": "Car free land",
+          "note": "missing hyphen"
+        },
+        {
+          "text": "[of  the decrease",
+          "note": "double space"
+        },
+        {
+          "text": "As truly mentioned in the first source",
+          "note": "awkward usage"
+        },
+        {
+          "text": "a world that is pleasant to the environment",
+          "note": "usage"
+        }
+      ]
+    }
+  }
+}

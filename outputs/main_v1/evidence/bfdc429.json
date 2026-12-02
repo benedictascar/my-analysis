@@ -1,0 +1,131 @@
+{
+  "essay_id": "bfdc429",
+  "context": "No source text is named or referred to, so the Independent rubric applies. Essay argues for limiting car use, with a rhetorical question and a short concession-like remark but no explicit counterclaim section.",
+  "criteria": {
+    "position": {
+      "summary": "Supports limiting car use for environmental and personal health reasons. Position is stated through general framing and a closing line. Reasoning is simple and based on everyday suggestions (bike, bus); no deeper analysis or acknowledgement of obstacles.",
+      "quotes": [
+        {
+          "text": "limiting car use seems to have more pros than cons",
+          "note": "stated stance in conclusion"
+        },
+        {
+          "text": "the real goal is to improve the planet and the quality of the air that we are breathing",
+          "note": "framing of purpose in introduction"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is cited. Support consists of general hypothetical examples (commuting by bike or bus) and generic health benefits. No specific facts, statistics or named examples.",
+      "quotes": [
+        {
+          "text": "Riding your bike works your muscles, especially your leg muscles, gets your blood pumping, and even reduces stress.",
+          "note": "health benefit claim, no external evidence"
+        },
+        {
+          "text": "By riding your bike, you are eliminating the chance of putting out any greenhouse gases",
+          "note": "environmental reason, unsourced"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs: introduction, environmental reason, personal health reason, conclusion. Transitions link paragraphs. Focus stays on car limitation throughout.",
+      "quotes": [
+        {
+          "text": "Aside from improving the environment by limiting car use, you can also improve yourself.",
+          "note": "transition to second claim"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Introduces global efforts to reduce car use for lower greenhouse gas emissions and states the overall goal.",
+          "quotes": [
+            {
+              "text": "many places all around the world have taken the intiative to lower the use of motor-vehicles",
+              "note": "opening context"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Two body paragraphs: reduced emissions and improved personal health, each developed with hypothetical examples.",
+          "quotes": [
+            {
+              "text": "As mentioned before, one of the main goals of limiting car use is to improve our air",
+              "note": "claim 1"
+            },
+            {
+              "text": "Instead of driving your car everyday, you can ride your bike to where you need to go",
+              "note": "claim 2"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No explicit counterclaim is presented. The conclusion mentions cons only in passing.",
+          "quotes": [
+            {
+              "text": "limiting car use seems to have more pros than cons",
+              "note": "only reference to opposing side"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Concludes that limiting cars has more benefits, adds that cars are bulky and expensive, and ends with a rhetorical question.",
+          "quotes": [
+            {
+              "text": "Why wouldn't you want to limit their use?",
+              "note": "closing rhetorical question"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly appropriate vocabulary with some repetition of bike and greenhouse gases. Sentences mix simple, compound and complex forms, with a rhetorical question and a parenthetical.",
+      "quotes": [
+        {
+          "text": "don't you think you could ride your bike every now and then?",
+          "note": "question form"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "General, clear word choice; some repetition of phrases such as riding your bike and greenhouse gases.",
+          "quotes": [
+            {
+              "text": "they're still bulky and expensive, being more of a hassle than anything else",
+              "note": "informal phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Combination of long complex sentences, a conditional, a question, and a parenthetical aside.",
+          "quotes": [
+            {
+              "text": "Instead of driving your car everyday, you can ride your bike to where you need to go (as previously suggested), and in turn get a small workout.",
+              "note": "long sentence with parenthetical"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Few errors: a misspelling, everyday written for every day, and slash constructions in formal prose. Meaning remains clear.",
+      "quotes": [],
+      "count": 3,
+      "examples": [
+        {
+          "text": "intiative",
+          "note": "misspelling of initiative"
+        },
+        {
+          "text": "Instead of driving your car everyday",
+          "note": "everyday vs every day"
+        },
+        {
+          "text": "so many places/people have jumped on board",
+          "note": "slash usage"
+        }
+      ]
+    }
+  }
+}

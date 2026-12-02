@@ -1,0 +1,172 @@
+{
+  "essay_id": "227d74d",
+  "context": "No explicit reference to a source text (no citation or named source); it discusses the Seagoing Cowboys program from general knowledge. Independent rubric appears applicable, though the topic suggests a source-based prompt. Essay is a three-paragraph recruitment appeal.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the position that the reader should join the Seagoing Cowboys program, framed as a recruitment pitch. Reasoning is a list of benefits (travel, helping, animals); no counterarguments or deeper analysis. Ideas are simple and repeated.",
+      "quotes": [
+        {
+          "text": "I know the best thing for you. And that is to join the Seagoing Cowboys program.",
+          "note": "stated position"
+        },
+        {
+          "text": "There are benefits in helping.",
+          "note": "general claim, not developed"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Gives a few general details: war left countries in ruins, program brought food, supplies and animals, places such as Europe, China, Greece and Italy. No quotations, citations or explicit reference to a source text. Details are brief and not elaborated.",
+      "quotes": [
+        {
+          "text": "since World War ll is over in Europe many countries were left in ruins.",
+          "note": "background detail"
+        },
+        {
+          "text": "go to places like Europe, China, Greece, and Italy",
+          "note": "examples of places"
+        },
+        {
+          "text": "we need to bring them food, supplies, and animals",
+          "note": "program purpose"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs: a question-based introduction, a body paragraph with benefits, and a conclusion that repeats the opening questions. Transitions are simple. Focus stays on the program.",
+      "quotes": [
+        {
+          "text": "First of all you get to travel around the world",
+          "note": "transition used"
+        },
+        {
+          "text": "And if you still don't like that you can hang around with animals",
+          "note": "sequenced benefits"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with three questions, then names the program as the answer.",
+          "quotes": [
+            {
+              "text": "Do you like to go to different places? Or if you like animals.",
+              "note": "opening questions"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "One body paragraph lists three benefits: travel, helping people, being with animals. Little elaboration.",
+          "quotes": [
+            {
+              "text": "you can just help people and help their country get better",
+              "note": "claim about helping"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims. Only the hypothetical reader who may not like a benefit is addressed.",
+          "quotes": [
+            {
+              "text": "If you don't really like that well you can just help people",
+              "note": "nearest to a counter-view; offers alternative benefit"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Restates the opening questions and ends with a call to action.",
+          "quotes": [
+            {
+              "text": "Join the Seagoing cowboys now.",
+              "note": "closing call to action"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Simple, conversational vocabulary with repeated phrases ('help', 'like to', 'hang around'). Sentences are mostly short and simple, many starting with 'And' or 'Or', several fragments.",
+      "quotes": [
+        {
+          "text": "hang around with animals",
+          "note": "informal phrase"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic and informal vocabulary; repetition of 'help' and 'like'. Few specific or advanced words.",
+          "quotes": [
+            {
+              "text": "get better",
+              "note": "general wording"
+            },
+            {
+              "text": "ruins",
+              "note": "one more specific word"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short simple sentences and fragments; repeated openers with And/Or; a few longer compound or complex sentences.",
+          "quotes": [
+            {
+              "text": "And if you still don't like that you can hang around with animals untill we give them to other countries.",
+              "note": "longer sentence"
+            },
+            {
+              "text": "Hanging around with animals. Or just helping others.",
+              "note": "fragments"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent sentence fragments starting with And/Or/If, a misspelling, inconsistent capitalisation, 'll' for II, and missing commas after introductory phrases. Meaning remains understandable.",
+      "quotes": [
+        {
+          "text": "Or if you like animals.",
+          "note": "fragment"
+        },
+        {
+          "text": "untill",
+          "note": "misspelling"
+        }
+      ],
+      "count": 10,
+      "examples": [
+        {
+          "text": "Or if you like animals.",
+          "note": "fragment"
+        },
+        {
+          "text": "And if you like to help others.",
+          "note": "fragment"
+        },
+        {
+          "text": "And that is to join the Seagoing Cowboys program.",
+          "note": "fragment"
+        },
+        {
+          "text": "World War ll",
+          "note": "lowercase L instead of II"
+        },
+        {
+          "text": "Well since World War ll is over",
+          "note": "missing comma"
+        },
+        {
+          "text": "First of all you get",
+          "note": "missing comma"
+        },
+        {
+          "text": "untill",
+          "note": "spelling"
+        },
+        {
+          "text": "Seagoing cowboys now",
+          "note": "inconsistent capitalisation"
+        }
+      ]
+    }
+  }
+}

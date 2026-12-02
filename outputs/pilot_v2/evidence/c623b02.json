@@ -1,0 +1,192 @@
+{
+  "essay_id": "c623b02",
+  "context": "Essay explicitly refers to 'the story' and quotes it several times, so the Source-Based rubric applies. Argues computer-driven cars are dangerous, with three stated reasons. Text has many spelling and punctuation errors.",
+  "criteria": {
+    "position": {
+      "summary": "States the position that computer driven cars are dangerous, with three reasons. Reasoning uses hypothetical scenarios (malfunction, hacking) and a question about why testing is illegal if cars are safe. Little engagement with opposing views. Some reasoning is loose, e.g. inferring 'not safe now' from a quoted line.",
+      "quotes": [
+        {
+          "text": "i think dangerous for three reasons.",
+          "note": "position statement"
+        },
+        {
+          "text": "That dosent sound safe to me.",
+          "note": "inference from the source"
+        },
+        {
+          "text": "meaning that there not safe now.",
+          "note": "conclusion drawn from quoted line"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Quotes the source text three or four times, referring to it as 'the story', on laws, liability and legality of testing. Also uses an invented hypothetical (car in the woods). Quotes are mostly inserted with little explanation, and the hacking and malfunction claims have no source support.",
+      "quotes": [
+        {
+          "text": "As stated in the story\"New laws will be in order to cover liability in case of an accident\".",
+          "note": "source quotation"
+        },
+        {
+          "text": "in the story it states \"As a result in most states it is illegaleven to test computer-driven car.\"",
+          "note": "source quotation"
+        },
+        {
+          "text": "Feor example, your driving in the woods heading for your camping spot, but the car dosen't want to turn.",
+          "note": "hypothetical example, not from source"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Follows a plan: intro listing three reasons, one paragraph per reason in the same order, then a conclusion restating them as questions. Paragraphs are short and focused. Transitions are limited to enumerators in the intro.",
+      "quotes": [
+        {
+          "text": "first off what if the computer driven car malfunctions or is even hacked.",
+          "note": "reason 1"
+        },
+        {
+          "text": "Will they make new driving laws?",
+          "note": "paragraph 3 opener"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a question, states the position, and previews three reasons using first, secondly and last.",
+          "quotes": [
+            {
+              "text": "Computer driven cars, the future of cars, but is it safe or dangerous.",
+              "note": "opening"
+            },
+            {
+              "text": "and last but not least if its safe then why is it illegal.",
+              "note": "third preview"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims: malfunction/hacking risk, uncertainty about new laws and liability, and illegality implying lack of safety. Each gets one short paragraph.",
+          "quotes": [
+            {
+              "text": "Computer driven cars can be quiet dangerous.",
+              "note": "claim 1"
+            },
+            {
+              "text": "If computer driving cars are so safe why is it illegal?",
+              "note": "claim 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No opposing view is stated or rebutted. The only trace is the conditional 'if they are so safe' and a remark that manufacturers expect more states to follow.",
+          "quotes": [
+            {
+              "text": "manufatures believe that more states will follow as soon as the cars are proven to be mor reliably safe.",
+              "note": "source material read as support for own claim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph asks the reader a question, then restates the three reasons as questions.",
+          "quotes": [
+            {
+              "text": "Still think that computer driven cars are still safe? i didnt because of my three reasons.",
+              "note": "conclusion opening"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is simple and repetitive, with 'computer driven cars' and 'safe' recurring. There is one wrong-word choice ('quiet'). Sentences are mostly short, with many questions and some fragments. Some variety comes from rhetorical questions and quoted material.",
+      "quotes": [
+        {
+          "text": "last but not least",
+          "note": "stock phrase"
+        },
+        {
+          "text": "Computer driven cars can be quiet dangerous.",
+          "note": "wrong word"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, repetitive vocabulary. Wrong word 'quiet' for 'quite', and 'here' for 'we're'. Few sophisticated terms; 'liability' is quoted from the source.",
+          "quotes": [
+            {
+              "text": "Computer driven cars can be quiet dangerous.",
+              "note": "word confusion"
+            },
+            {
+              "text": "I know here already tired of the regular driving laws.",
+              "note": "word confusion"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short declaratives, direct questions and sentences with embedded quotations. Several begin with 'What if' or 'Will they'. Few complex or compound sentences.",
+          "quotes": [
+            {
+              "text": "Your heading for a tree and you cant pull the stearing wheel what happens next?",
+              "note": "run-on question"
+            },
+            {
+              "text": "Or what if your car is bieng hacked by an unkown person.",
+              "note": "fragment-like question"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, capitalisation, punctuation, homophones and subject-verb agreement, though meaning is mostly clear. Sentences begin in lowercase and questions end with periods. Spelling of 'malfunction' and 'manufacturer' varies.",
+      "quotes": [
+        {
+          "text": "i think dangerous for three reasons.",
+          "note": "lowercase i, missing verb"
+        },
+        {
+          "text": "Computer are the future,but is it for cars.",
+          "note": "agreement, spacing, question mark"
+        },
+        {
+          "text": "Your heading for a tree and you cant pull the stearing wheel",
+          "note": "homophone, apostrophe, spelling"
+        }
+      ],
+      "count": 28,
+      "examples": [
+        {
+          "text": "Computer are the future,but",
+          "note": "agreement and missing space"
+        },
+        {
+          "text": "Feor example",
+          "note": "spelling"
+        },
+        {
+          "text": "dosent",
+          "note": "spelling and apostrophe"
+        },
+        {
+          "text": "bieng hacked by an unkown person",
+          "note": "two spelling errors"
+        },
+        {
+          "text": "illegaleven",
+          "note": "missing space"
+        },
+        {
+          "text": "mor reliably safe",
+          "note": "spelling and word form"
+        },
+        {
+          "text": "meaning that there not safe now",
+          "note": "their/they're"
+        },
+        {
+          "text": "how would the car company fix it.",
+          "note": "missing question mark and capital"
+        }
+      ]
+    }
+  }
+}

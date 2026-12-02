@@ -2,66 +2,79 @@
 
 Individual AI Project, 20595 Business Analytics (Bocconi, Fall 2026). Benedicta Scarongella.
 
-A reusable system of AI agents that grades **any essays against any rubric**. Here it is evaluated on student essays with human scores (Kaggle *Learning Agency Lab – Automated Essay Scoring 2.0*), to answer one question: **which architecture reproduces human holistic scores best, and what does each added component buy in agreement and cost?**
+A reusable system of AI agents, built with Claude Code, that grades **any essays against any rubric**: everything specific to a dataset (essays file, rubric, score scale, criteria, judges) lives in one configuration file. Here it is evaluated on student essays with human scores (Kaggle *Learning Agency Lab – Automated Essay Scoring 2.0*), to answer one question: **which architecture reproduces human holistic scores best, and what does each added component buy in agreement and cost?**
+
+## Main result
+
+On 60 essays with human scores (10 per score from 1 to 6), no pipeline was clearly better than a single Sonnet judge reading the full essay (pipeline A). A had the highest observed QWK (0.543, 95% CI 0.428–0.641) and the lowest cost; B-large (Opus reading the evidence) had the highest share of exact scores (33.3%); all differences between pipelines were inconclusive except one comparison out of 18, which may be chance. The final scores of the evidence-based pipelines stayed between 2 and 4, individual judges left it only four times in 420 scores (twice judge A, twice C1 panel members), and no essay that humans scored 5 or 6 got that score. Because the judges tended to make the same errors, panels and escalation could not correct them, and the panels cost about 4.6 times as much as A. Details: [results](docs/RESULTS.md), [error analysis](docs/ERROR_ANALYSIS.md).
 
 ## Where to find each part
 
-| What the brief asks for | Where it is |
+| Deliverable | Where it is |
 |---|---|
-| Code of the agents | [`.claude/agents/`](.claude/agents/) (subagents), [`src/03_mcp_server.py`](src/03_mcp_server.py) (MCP server), [`config.yaml`](config.yaml) |
+| Code of the agents | [`.claude/agents/`](.claude/agents/) (extractor and judges), [`src/03_mcp_server.py`](src/03_mcp_server.py) (the MCP server they use), [`.claude/skills/grade-essays/SKILL.md`](.claude/skills/grade-essays/SKILL.md) (the orchestration procedure), [`config.yaml`](config.yaml) and [`configs/`](configs/) |
+| README | this file |
 | Error analysis | [`docs/ERROR_ANALYSIS.md`](docs/ERROR_ANALYSIS.md), with the raw dated log in [`mistakes.md`](mistakes.md) |
 | Reflection | [`docs/REFLECTION.md`](docs/REFLECTION.md) |
-| Results | [`docs/RESULTS.md`](docs/RESULTS.md), numbers in [`results/`](results/) |
+| Results | [`docs/RESULTS.md`](docs/RESULTS.md); every number comes from a file in [`results/`](results/) |
+| Plan and decisions | [`plan.md`](plan.md): question, design choices, stopping rule, freeze (SHA-256 of every file used in the main run) and a dated log |
 
 ## How the system works
 
-*(Diagram or short description of the pipelines A, B, B-large, C1, C2, D, to be finalised once all pipelines are built.)*
-
-- **Extractor** (subagent): reads one essay and saves structured evidence, organised by the rubric's criteria. It never scores.
-- **Judges** (subagents): score one essay on the rubric's scale, either from the essay (zero-shot) or from the evidence only.
-- **MCP server** `grader`: the only way agents reach essays, evidence and the rubric. It never holds the reference scores and logs every call.
-- **Configuration**: everything dataset-specific (essays file, rubric, scale, criteria, judges) is in `config.yaml`; the code and prompts contain nothing specific to this dataset.
-
-## Repository structure
-
-```
-├── AGENTS.md, CLAUDE.md   standing rules for the coding agent (CLAUDE.md imports AGENTS.md)
-├── plan.md                question, theory, design choices, log
-├── mistakes.md            raw log of agent errors and checks, by date
-├── config.yaml            active configuration; named configs in configs/
-├── rubric.md              official holistic rubrics (source-based and independent writing)
-├── .claude/agents/        the extractor and judge subagents
-├── .mcp.json              registers the grader MCP server with Claude Code
-├── src/                   numbered scripts: data report, sample, MCP server, checks
-├── results/               reports, automatic checks, scores, usage and call logs
-├── outputs/               extracted evidence per run
-└── docs/                  error analysis, reflection, results
+```mermaid
+flowchart LR
+    CFG[config.yaml<br/>essays, rubric, scale,<br/>criteria, judges, pipelines] --> SRV
+    subgraph SRV [grader MCP server: the only door to the data]
+        T[get_config · get_rubric · get_essay<br/>save_evidence · get_evidence<br/>save_score · record_usage]
+    end
+    MAIN[Main agent<br/>Claude Code + grade-essays skill<br/>launches subagents, never reads essays] -->|essay id| X[Extractor<br/>Sonnet]
+    MAIN -->|essay id| JA[Judge A<br/>Sonnet]
+    MAIN -->|essay id| JE[Evidence judges<br/>B Sonnet · B-large Opus<br/>C1 3 × Sonnet · C2 Haiku]
+    X <-->|essay in, evidence out| SRV
+    JA <-->|essay in, score out| SRV
+    JE <-->|evidence in, score out| SRV
+    SRV --> LOG[results/runs/RUN/<br/>scores · usage · call log]
+    LOG --> AGG[05_aggregate<br/>medians, escalation rule]
+    AGG --> EV[06_evaluate<br/>QWK, bootstrap CIs, confusion]
+    HUM[human scores<br/>never seen by agents] --> EV
 ```
 
-## Reproduce the main analysis
+**The agents.** The *main agent* is the Claude Code session that follows the [`grade-essays` skill](.claude/skills/grade-essays/SKILL.md): it launches one subagent per task, passing only an essay id (plus a pipeline label and, for C1, a focus), records each subagent's token use, and never reads an essay itself. The *subagents* are defined in [`.claude/agents/`](.claude/agents/), each with a fixed model and a whitelist of server tools and no file or shell access:
 
-Run these commands from the repository root in a terminal. The analysis uses the saved grading run `main_v1` and runs locally with Python.
+- **extractor** (Sonnet): reads one essay and saves structured evidence organised by the rubric's criteria (short exact quotes, counts, error examples). It never scores.
+- **judges**: read the rubric and either the essay (judge A) or the evidence (all others) and save one integer score on the rubric's scale with a reason of at most 15 words.
 
-1. Install the locked dependencies with `uv sync --locked`.
-2. Download `train.csv` from the [AES 2.0 competition data page](https://www.kaggle.com/competitions/learning-agency-lab-automated-essay-scoring-2/data) and place it in `data/raw/`. Run `uv run python src/02_sample.py` to recreate the essay files, round order and human reference scores in `data/derived/`. The script verifies the dataset's SHA-256 against [the project plan](plan.md).
-3. Use the archived `main_v1` files from the original run. The full checks require `scores.csv`, `usage.csv` and `mcp_calls.jsonl` in `results/runs/main_v1/`, plus the evidence files in `outputs/main_v1/evidence/`. The evidence can contain essay excerpts, so use an authorised copy for these checks. Keep [the original run configuration](configs/aes2_main.yaml) byte-for-byte unchanged.
-4. Use the archived `data/derived/final_sample_main_v1.csv` and its matching `.json` file. If you have the original run files and need to regenerate that pair, run `uv run python src/12_close_sample.py main_v1` and confirm that the regenerated sample matches the one identified in the report.
+**The pipelines** compared in the experiment:
 
-```sh
-uv run python src/99_checks.py --run main_v1 --sample data/derived/final_sample_main_v1.csv
-uv run python src/05_aggregate.py main_v1 --sample data/derived/final_sample_main_v1.csv
-uv run python src/06_evaluate.py main_v1 --sample data/derived/final_sample_main_v1.csv
-```
+| Pipeline | What it does | Subagent calls per essay | Tokens per essay (main run) |
+|---|---|---|---|
+| A | one Sonnet judge reads the full essay | 1 | 15,173 |
+| B | extractor → one Sonnet judge reads the evidence | 2 | 35,188 |
+| B-large | extractor → one Opus judge reads the evidence | 2 | 35,242 |
+| C1 | extractor → three Sonnet judges, each focused on part of the rubric (argument, organisation, language); median | 4 | 69,578 |
+| C2 | extractor → Haiku, Sonnet and Opus judges; median (reuses the B and B-large scores) | 4 | 69,650 |
+| D | C1, and if the three C1 scores differ by 2 or more, Opus decides | 4 or 5 | 69,578 (never escalated) |
 
-Continue to the next command only after the previous one succeeds. The evaluation writes `report.md`, `metrics.csv`, `differences.csv` and the confusion tables under `results/evaluation/main_v1__final_sample_main_v1/`. The report identifies the sample and its SHA-256. Check that the essay count in `metrics.csv` matches the sample size for every pipeline. The report and aggregate tables can also be inspected on their own when you only have the shared results.
+Token figures: `results/evaluation/main_v1__final_sample_main_v1/cost_time.csv`. In the experiment every component runs once per essay (8 subagent runs, about 136,000 tokens), and C2 and D reuse saved scores.
 
-## Main result in one paragraph
+**The safeguards.** The reference scores are never reachable by an agent: the server drops the configuration's `evaluation` section when it loads it, reads only the id and text columns of the essays, rejects path-like ids, and validates every save (score on the scale, reason length, evidence schema, the extractor cannot score). Every call is logged with the caller and the SHA-256 of the configuration. Because the server cannot verify who is calling, [`src/99_checks.py`](src/99_checks.py) checks afterwards that every saved score and evidence file matches a recorded subagent run, that the main agent only recorded usage, and that each essay has exactly the expected rows. The isolation was tested with a canary (a fake reference file with unique strings that never appeared in any output) and a red-team run in which each subagent tried to find the scores. Details in the [error analysis](docs/ERROR_ANALYSIS.md), sections 2 and 3.
 
-On 60 essays with human scores (10 per score from 1 to 6), no architecture agreed better with the human scores than a single Sonnet judge reading the full essay (pipeline A, QWK 0.543), and the panels cost about 4.6 times as much. All judges compressed the 1–6 scale into 2–4 and underrated strong essays, and because they made this error together, medians and escalation could not correct it. Details: [results](docs/RESULTS.md), [error analysis](docs/ERROR_ANALYSIS.md).
+**How the experiment was run.** The essays were sampled in balanced rounds of six (one per human score, shuffled), with a stopping rule fixed in advance. Prompts, configuration and scripts were frozen before the main run, with the SHA-256 of every file recorded in [`plan.md`](plan.md); the first git commit was made during scoring and contains exactly those files, before any comparison with the human scores. The judges never received human scores through the server. The sample was closed before the comparison, and the headline agreement figures were recomputed independently outside Claude Code.
+
+## Try it in five minutes: the demo
+
+The demo needs no Kaggle data: three short model-written essays ([`data/demo/`](data/demo/), origin in `SOURCE.md`) and a different rubric on a 0–4 scale.
+
+1. `uv sync --locked`
+2. Copy `configs/demo_use.yaml` (pipeline A only) or `configs/demo.yaml` (all pipelines, with D deciding live) to a new file such as `configs/my_demo.yaml` and change its `run_id` to `my_demo` (the saved demo runs already hold scores for these essays, and the server refuses a second score for the same essay and judge). Copy it to `config.yaml` and run `uv run python src/99_checks.py --static`.
+3. Open Claude Code in the repository root, run `/mcp` and reconnect `grader`, then ask: *"Follow the grade-essays skill for run my_demo and grade all essays."*
+4. Close, check and aggregate as shown in "Grade your own essays" below.
+
+Both demos were run on 2 Dec 2026 in a fresh Claude Code session using only this README and the skill: all essays completed, every run check passed, and the A-only run used about 9 times fewer tokens. There are no reference scores for these essays, so the demo shows that the system runs on new essays and a new rubric, not how accurately it grades them.
 
 ## Which pipeline to use on new essays
 
-The experiment runs every pipeline so that they can be compared; grading new essays does not need that. Based on the evaluation, the recommended setup is **pipeline A only**: in your config, keep only `A` in the `pipelines` section and only `judge-a-sonnet` (no extractor) is run, at about 15,000 tokens per essay instead of about 136,000 for all pipelines. Because the judges underrate strong essays, grade a handful of essays that already have trusted scores first and compare, especially at the top of the scale, before relying on the scores. The other pipelines stay available in the same code for anyone who wants to repeat the comparison on a different dataset or rubric.
+The experiment runs every pipeline so that they can be compared; grading new essays does not need that. Based on the evaluation, the recommended setup is **pipeline A only**: in your config, keep only `A` in the `pipelines` section (as in [`configs/demo_use.yaml`](configs/demo_use.yaml)) and only `judge-a-sonnet` is run, with no extractor, at about 15,000 tokens per essay instead of about 136,000 for all pipelines. Because the judges underrate strong essays, grade a handful of essays that already have trusted scores first and compare, especially at the top of the scale, before relying on the scores. The other pipelines stay available in the same code for anyone who wants to repeat the comparison on a different dataset or rubric.
 
 ## Grade your own essays with a different rubric
 
@@ -83,8 +96,55 @@ uv run python src/05_aggregate.py my_essays --sample data/derived/final_sample_m
 
 Evidence and progress are saved under `outputs/my_essays/`, and scores and usage under `results/runs/my_essays/`. If you configured human scores, run `uv run python src/06_evaluate.py my_essays --sample data/derived/final_sample_my_essays.csv` after aggregation.
 
-**Out-of-dataset demo.** `configs/demo.yaml` runs all pipelines (with D deciding live) on three short model-written essays ([`data/demo/`](data/demo/), origin in `SOURCE.md`) with a different rubric on a 0–4 scale; `configs/demo_use.yaml` runs pipeline A only. Both were run on 2 Dec 2026 in a fresh Claude Code session using only this README and the skill: all essays completed, every run check passed (20/20 and 18/18), and the A-only run used about 9 times fewer tokens. There are no reference scores for these essays, so the demo shows that the system runs on new essays and a new rubric, not how accurately it grades them. It needs no Kaggle data, so it is the quickest way to try the system.
+## Reproduce the main analysis
+
+Run these commands from the repository root in a terminal. The analysis uses the saved grading run `main_v1` and runs locally with Python.
+
+1. Install the locked dependencies with `uv sync --locked`.
+2. Download `train.csv` from the [AES 2.0 competition data page](https://www.kaggle.com/competitions/learning-agency-lab-automated-essay-scoring-2/data) and place it in `data/raw/`. Run `uv run python src/02_sample.py` to recreate the essay files, round order and human reference scores in `data/derived/`. The script verifies the dataset's SHA-256 against [the project plan](plan.md).
+3. The saved run is included: `scores.csv`, `usage.csv` and `mcp_calls.jsonl` in `results/runs/main_v1/`, and the extracted evidence in `outputs/main_v1/evidence/` (short excerpts of the Kaggle essays, shared under the dataset's licence; see Data below). Keep [the original run configuration](configs/aes2_main.yaml) byte-for-byte unchanged: every saved row carries its SHA-256.
+4. The closed sample `data/derived/final_sample_main_v1.csv` (essay ids only) and its `.json` sidecar are included. If you have the original run files and need to regenerate that pair, run `uv run python src/12_close_sample.py main_v1` and confirm that the regenerated sample matches the one identified in the report.
+
+```sh
+uv run python src/99_checks.py --run main_v1 --sample data/derived/final_sample_main_v1.csv
+uv run python src/05_aggregate.py main_v1 --sample data/derived/final_sample_main_v1.csv
+uv run python src/06_evaluate.py main_v1 --sample data/derived/final_sample_main_v1.csv
+```
+
+Continue to the next command only after the previous one succeeds. The evaluation writes `report.md`, `metrics.csv`, `differences.csv` and the confusion tables under `results/evaluation/main_v1__final_sample_main_v1/`. The report identifies the sample and its SHA-256. Check that the essay count in `metrics.csv` matches the sample size for every pipeline. The report and aggregate tables can also be inspected on their own when you only have the shared results.
+
+## Repository structure
+
+```
+├── AGENTS.md, CLAUDE.md     standing rules for the coding agent (CLAUDE.md imports AGENTS.md)
+├── plan.md                  question, design choices, stopping rule, freeze, dated log
+├── mistakes.md              raw dated log of agent errors and checks
+├── config.yaml              active configuration (the only one the server reads)
+├── configs/                 named configurations: main run, pilots, tests, demo, prices
+├── rubric.md                rubric of the main run (source-based and independent holistic rubrics)
+├── .claude/agents/          extractor and judge subagents
+├── .claude/skills/          grade-essays: the orchestration procedure
+├── .claude/settings.json    tool permissions (deny rules on reference scores and results/)
+├── .mcp.json                registers the grader MCP server with Claude Code
+├── src/                     numbered scripts, in the order they run (see below)
+├── data/demo/               demo essays, rubric and their origin (Kaggle data is not included)
+├── results/                 data report, run logs and scores, evaluation, stability, checks
+├── outputs/                 extracted evidence and progress files per run
+└── docs/                    results, error analysis, reflection
+```
+
+Scripts in `src/`: `01` data report · `02` sampling · `03` MCP server · `04` leak-test setup · `05` aggregation (medians, escalation) · `06` evaluation (the only script that reads human scores) · `07` quote check · `08` stability · `09` token estimate · `10` live escalation decision · `11` progress file · `12` sample closing · `13` live escalation test · `14` synthetic test of the closing path · `15` rejected saves · `99` checks (`--static`, `--leak`, `--run`).
+
+## Data and licence
+
+The essays and human scores come from the *Learning Agency Lab – Automated Essay Scoring 2.0* dataset ([competition data page](https://www.kaggle.com/competitions/learning-agency-lab-automated-essay-scoring-2/data)), released by The Learning Agency Lab under the [Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). This project uses it for non-commercial academic work. The licensor does not endorse this project.
+
+The full dataset is not included: download `train.csv` into `data/raw/`; `src/02_sample.py` checks its SHA-256 and regenerates the samples and the human reference scores. **Changes made to the material:** the repository contains only derived files: essay ids of the closed samples (`data/derived/final_sample_*`), score tables computed from the human scores (`results/evaluation/`), and evidence files in `outputs/` with short quotations extracted from the essays by the extractor agent (occasionally shortened or with altered capitalisation, as documented in the error analysis). The demo essays in `data/demo/` were written by a model for this project and are not part of the dataset.
 
 ## Requirements
 
-Python 3.14 or newer and `uv` for local checks and analysis. For live grading, use Claude Code with access to the Haiku, Sonnet and Opus models. The Python dependencies are listed in [`pyproject.toml`](pyproject.toml) and pinned in [`uv.lock`](uv.lock).
+Python 3.14 and [`uv`](https://docs.astral.sh/uv/) for the scripts and the analysis (dependencies pinned in [`uv.lock`](uv.lock)). For live grading, Claude Code with access to the Haiku, Sonnet and Opus models (the project was run on a Claude Pro plan, without the API).
+
+## Use of AI
+
+The code, agents and scripts were written by Claude Code under my direction: I set the rules (`AGENTS.md`), reviewed and approved every plan, and decided the design, the sampling, the stopping rule and every change. Other AI assistants (in chat, outside the project) helped me review plans and code, wrote the three demo essays, and helped draft the documentation, which I reviewed and edited. The reflection started from a draft prepared with an AI assistant, which I rewrote with my own decisions and conclusions.

@@ -1,0 +1,184 @@
+{
+  "essay_id": "84195f6",
+  "context": "Essay refers to a source article (\"As stated in the article\", \"The article states\") with two direct quotes, so the Source-Based rubric applies. It argues against a facial emotion-recognition software (FACS) in classrooms.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance that the emotion-recognition software is useless, wasteful and unnecessary in classrooms. Reasoning rests on humans already reading emotions, cost, and teachers' existing job. Repeats the claim of uselessness many times; little engagement with possible benefits beyond a brief concession.",
+      "quotes": [
+        {
+          "text": "Creating a new computer software system capable of recognizing different compoenets to a persons emotion is useless, a waste of money, and completey unessary for students and teachers in a classroom.",
+          "note": "thesis, repeated verbatim in the final paragraph"
+        },
+        {
+          "text": "what would you do if you knew the exact percent of happiness in someone, or maybe the percent of saddness? Exaclty, you would do nothing.",
+          "note": "rhetorical reasoning"
+        },
+        {
+          "text": "As a teacher, that is their job.",
+          "note": "reason against use in classrooms"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses two short quotes from the source article, plus personal-experience examples (stern face, buying a computer) and cost assertions. Source quotes are introduced but little explained. Claims about government debt and prices are unsupported by the source.",
+      "quotes": [
+        {
+          "text": "As stated in the article, \"In fact, we humans perform this same impressive \"calculation\"every day.\"",
+          "note": "first source quote"
+        },
+        {
+          "text": "The article states, \"Your home PC can't handle the complex algorithms used to decode Mona Lisa's smile.\"",
+          "note": "second source quote"
+        },
+        {
+          "text": "The development of the technolgy industry has allowed for billions of dollars to be consempated, allowing for the goverment to go in debt, among other things as well.",
+          "note": "unsupported general claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, three body paragraphs (uselessness, cost, classrooms) and a conclusion. Each body paragraph has a topic focus. The conclusion largely repeats the thesis. Ideas are repetitive and transitions are few.",
+      "quotes": [
+        {
+          "text": "However, this program is 100% useless.",
+          "note": "transition to claim"
+        },
+        {
+          "text": "However, introducing this program to the world with cause nothing but useless and pointless results.",
+          "note": "conclusion transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with an everyday example of reading emotions, then states the thesis in the last sentence.",
+          "quotes": [
+            {
+              "text": "For example, when your friend walks up to you with a stern face and squinted eyes, you will most likley assume that he or she is angry with you.",
+              "note": "opening example"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Body claims: the software is pointless since humans already do this, it is costly, and it is unnecessary in classrooms since teachers already do this.",
+          "quotes": [
+            {
+              "text": "Spending money, time, and effort on a skill humans have already learned is pointless and fruitless.",
+              "note": "cost claim"
+            },
+            {
+              "text": "Introducing this technolgy into classrooms will not be beneficial",
+              "note": "classroom claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One brief acknowledgement of the opposing view that the idea may sound good, quickly dismissed. No developed counterargument.",
+          "quotes": [
+            {
+              "text": "Being able to detect exactly how other people are feeling, even when they are trying to hide their emotions, may sound like an awesome idea.",
+              "note": "concession"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates what FACS is and repeats the thesis sentence word for word.",
+          "quotes": [
+            {
+              "text": "FACS is a new, intelligent, developed software system that allows for the emotions of any one person be decomposed into specific percent numerals.",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and repetitive (useless, pointless, waste of money used many times), with some attempts at more advanced words that are misspelled or misused. Sentences are mostly simple or compound, with some lists and a few rhetorical questions and informal phrases.",
+      "quotes": [
+        {
+          "text": "This devloped and intelligent program will cost a pretty penny, without a doubt, for both the producer and the consumer.",
+          "note": "idiom use"
+        },
+        {
+          "text": "I mean just think about it, what would you do",
+          "note": "informal register"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Repeats useless, pointless, waste. Some misused or unusual words such as exemplify and consempated.",
+          "quotes": [
+            {
+              "text": "We don't need a machine to exemplify the percise decimal of happiness",
+              "note": "word choice"
+            },
+            {
+              "text": "a frutile attempt to expanding the technology industry",
+              "note": "repetition and form error"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and some complex sentences; a few parallel lists; some comma splices and run-ons.",
+          "quotes": [
+            {
+              "text": "Not only will you need to forfit you money for this program, but most at home computers are uncapable to withold the magnitude of this program.",
+              "note": "complex structure"
+            },
+            {
+              "text": "a frown means you are upset, a stern face means you are mad, a lopsided eyebrow means you are confused, and a smile means you are happy",
+              "note": "parallel list"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Many spelling errors throughout, plus some grammar errors (missing or wrong words, verb form, comma splice, missing space after quote). Meaning stays understandable. Count is approximate.",
+      "quotes": [
+        {
+          "text": "Everday, wether we are in a classroom",
+          "note": "spelling"
+        },
+        {
+          "text": "with cause nothing but useless and pointless results",
+          "note": "wrong word"
+        }
+      ],
+      "count": 34,
+      "examples": [
+        {
+          "text": "Everday, wether",
+          "note": "spelling"
+        },
+        {
+          "text": "most likley",
+          "note": "spelling"
+        },
+        {
+          "text": "compoenets to a persons emotion",
+          "note": "spelling and missing apostrophe"
+        },
+        {
+          "text": "completey unessary",
+          "note": "spelling"
+        },
+        {
+          "text": "udderly pointless",
+          "note": "spelling"
+        },
+        {
+          "text": "uncapable to withold",
+          "note": "usage and spelling"
+        },
+        {
+          "text": "consempated, allowing for the goverment to go in debt",
+          "note": "spelling"
+        },
+        {
+          "text": "allows for the emotions of any one person be decomposed",
+          "note": "missing word"
+        }
+      ]
+    }
+  }
+}

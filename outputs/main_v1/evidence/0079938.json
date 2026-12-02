@@ -1,0 +1,200 @@
+{
+  "essay_id": "0079938",
+  "context": "Topic is driverless cars. The essay has no explicit source citations; one vague phrase, 'like it says', hints at a source. The Independent rubric appears to apply, though the Source-Based rubric could apply if that phrase counts as a reference. Three paragraphs; the last is two sentences.",
+  "criteria": {
+    "position": {
+      "summary": "Opens with opposition to driverless cars based on distrust. Later calls them 'sort of a good idea' and lists pros and cons. Allows limited use for the blind and short trips. Reasoning rests mostly on personal feeling and speculation (malfunction, phone distraction). The final paragraph gives a pro without taking a final stance.",
+      "quotes": [
+        {
+          "text": "I don't like the idea of driveless cars.",
+          "note": "opening stance"
+        },
+        {
+          "text": "Driveless cars are sort of a good idea.",
+          "note": "stance shifts in paragraph 2"
+        },
+        {
+          "text": "I just don't trust things like that.",
+          "note": "reason for opposition is personal distrust"
+        },
+        {
+          "text": "But i feel like people will just ignore it and get into accidents they could have prevented.",
+          "note": "speculative reasoning"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Support is personal opinion, hypothetical scenarios and one local example (Indianapolis). No named source texts or specific facts. One vague reference to a source appears ('like it says') about the car telling the driver to take over. Claim about legality is stated without support.",
+      "quotes": [
+        {
+          "text": "And like it says, when the car needs you to take over it will tell you to take over.",
+          "note": "only possible reference to a source, unspecific"
+        },
+        {
+          "text": "they would be a good idea for people in Indianapolis to get from the mall to like a resturant or something",
+          "note": "personal or local example"
+        },
+        {
+          "text": "they are basically illlegal in most states except a couple",
+          "note": "unsupported factual claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs. The first gives an opinion with examples. The second lists cons using 'Another con' and a sentence on why people are not trusting. The third is a short pro. There is no formal conclusion. Some off-topic content (robots cleaning, caring for children). Ideas are partly listed rather than developed.",
+      "quotes": [
+        {
+          "text": "Another con is that they can't really drive by itself",
+          "note": "list-style transition"
+        },
+        {
+          "text": "Pros are that you can half drive.",
+          "note": "final paragraph begins"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "The first paragraph states dislike of driverless cars right away, with no background context. It then moves to robots and uses of the cars.",
+          "quotes": [
+            {
+              "text": "I don't like the idea of driveless cars.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are cons: danger of malfunction, cars needing driver control, near-illegality, and distracted drivers. A pro is that drivers can relax. Each is briefly stated with little elaboration.",
+          "quotes": [
+            {
+              "text": "Another con is that they can't really drive by itself",
+              "note": "claim"
+            },
+            {
+              "text": "Another con is that they are basically illlegal in most states except a couple.",
+              "note": "claim"
+            },
+            {
+              "text": "You wouldn't have to really pay attention to anything around you and you could just relax while driving.",
+              "note": "pro claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "The essay sets pros against cons in a loose way. It concedes uses for the blind and short local trips. The last paragraph gives a pro. These are not directly rebutted.",
+          "quotes": [
+            {
+              "text": "I do think they are a good idea for the blind and people not going to far.",
+              "note": "concession"
+            },
+            {
+              "text": "Pros are that you can half drive.",
+              "note": "opposing point"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "There is no separate concluding paragraph or summary of the position. The essay ends on a pro statement.",
+          "quotes": [
+            {
+              "text": "You wouldn't have to really pay attention to anything around you and you could just relax while driving.",
+              "note": "final sentence of essay"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Informal, conversational vocabulary with repeated fillers ('like', 'kinda', 'or something', 'sort of'). Sentences are mostly simple or compound, with some complex ones. Some sentences are fragments or awkward.",
+      "quotes": [
+        {
+          "text": "letting a robot like thing drive your car is kinda a crazy idea",
+          "note": "informal wording"
+        },
+        {
+          "text": "Would we have to visit somewhere else to expericence what crazy technology the world has for us now.",
+          "note": "longer sentence, awkward"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly everyday words and informal phrases, with repetition of 'idea', 'con', 'feel like'. 'Malfunction' and 'directly' are among the few more specific words.",
+          "quotes": [
+            {
+              "text": "or something",
+              "note": "filler, used several times"
+            },
+            {
+              "text": "kinda a crazy idea",
+              "note": "informal"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Many sentences begin with 'I feel like' or 'Another con'. Includes fragments, a long compound sentence and a question. Sentence lengths vary somewhat.",
+          "quotes": [
+            {
+              "text": "Especially when it comes to things like that.",
+              "note": "fragment"
+            },
+            {
+              "text": "I feel like if they want to have driving cars they should just bulid a car that can drive people instead of a car that half does it.",
+              "note": "longer complex sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, lowercase 'i' and sentence starts, agreement and usage errors, a missing question mark and some missing words. Meaning is mostly clear.",
+      "quotes": [
+        {
+          "text": "they're are many pros and cons",
+          "note": "wrong word and extra verb"
+        },
+        {
+          "text": "driving are probably going to be directly on their phone",
+          "note": "agreement or missing word"
+        },
+        {
+          "text": "Would we have to visit somewhere else to expericence what crazy technology the world has for us now.",
+          "note": "question without question mark, spelling"
+        }
+      ],
+      "count": 19,
+      "examples": [
+        {
+          "text": "driveless",
+          "note": "spelling, repeated"
+        },
+        {
+          "text": "like the idea of robots",
+          "note": "lowercase sentence start"
+        },
+        {
+          "text": "people not going to far",
+          "note": "to/too"
+        },
+        {
+          "text": "since i live in Indiana",
+          "note": "lowercase i"
+        },
+        {
+          "text": "resturant",
+          "note": "spelling"
+        },
+        {
+          "text": "they could malfuncting",
+          "note": "verb form and spelling"
+        },
+        {
+          "text": "buliding",
+          "note": "spelling"
+        },
+        {
+          "text": "accident ot people",
+          "note": "typo"
+        }
+      ]
+    }
+  }
+}

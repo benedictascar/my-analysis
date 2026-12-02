@@ -1,0 +1,188 @@
+{
+  "essay_id": "c1856f1",
+  "context": "No source text is mentioned or referred to, so the Independent rubric applies. Essay is a single paragraph addressed to a senator about keeping or abolishing the electoral college.",
+  "criteria": {
+    "position": {
+      "summary": "Opposes the electoral college as based on population and says votes should count equally. Reasoning is loose and sometimes contradictory (calls it useless, then 'maybe in a draw'). Drifts to third parties and campaign ads. Claims are asserted without development.",
+      "quotes": [
+        {
+          "text": "in my opinino i think its stupid that you have to vote on the population",
+          "note": "stated position"
+        },
+        {
+          "text": "yes i think that the electoral college is useless maybe in a draw or something.",
+          "note": "hedged position"
+        },
+        {
+          "text": "the state is not the points the people are .",
+          "note": "core reasoning"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text used. Evidence consists of general assertions and a few loosely specific points (DC has 3, Florida, no ads in small states, third parties). No sourced facts, statistics or developed examples. Some factual statements are inaccurate or unclear.",
+      "quotes": [
+        {
+          "text": "the distrct of columbia has only 3 beacause its not a state",
+          "note": "specific fact, loosely stated"
+        },
+        {
+          "text": "most states dont have any campanie ads any where cuz they know that they dont hav e much points",
+          "note": "reason/example"
+        },
+        {
+          "text": "larger states get more attention then the smaller states because the president needs more points",
+          "note": "reason"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "One undivided paragraph with a letter-style heading. Ideas move from definition to opinion to campaigns to third parties to large states without clear transitions. Some repetition and a duplicated fragment. Ends without a distinct closing.",
+      "quotes": [
+        {
+          "text": "DEAR,SENATOR",
+          "note": "letter heading"
+        },
+        {
+          "text": "other parties like green party and the tea party they should be more out htere the just demo anf rep.",
+          "note": "topic shift to third parties"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by saying the senator is considering whether to keep the electoral college, then defines it. No clear thesis statement separate from the body.",
+          "quotes": [
+            {
+              "text": "I overheard that you are thinking on should we keep the electoral college or not use it any more.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims include that voting by population is unfair, that candidates focus on large states, that small states get no ads, and that third parties are overshadowed. They are listed with little development.",
+          "quotes": [
+            {
+              "text": "but the vote should count for everyone no matter what state there in.",
+              "note": "main claim"
+            },
+            {
+              "text": "the elector college is widely know as a non-democratic way to vote for presidents.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No developed counterclaim. One brief concession about the importance of the election and a possible use in a draw.",
+          "quotes": [
+            {
+              "text": "now its true that the presidental election is very important  but it shouldint have to be taken like this .",
+              "note": "brief concession"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "No separate conclusion. Essay ends on a sentence about state size versus population.",
+          "quotes": [
+            {
+              "text": "the states not might be bigger in size but population may be bigger .",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is simple and conversational with several misspelled or misused words. Sentences are mostly short or run-on, with limited variation and some fragments.",
+      "quotes": [
+        {
+          "text": "cuz they know that they dont hav e much points",
+          "note": "informal"
+        },
+        {
+          "text": "most people diagree with the system in place but they cant do nothing.",
+          "note": "informal, double negative"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, informal word choice with some usage errors; few precise terms apart from 'non-democratic' and 'winner take all'.",
+          "quotes": [
+            {
+              "text": "winner take all system",
+              "note": "topic term"
+            },
+            {
+              "text": "non-democratic way to vote",
+              "note": "topic term"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short simple sentences and run-ons; some sentences are garbled or duplicated. Few complex constructions.",
+          "quotes": [
+            {
+              "text": "a president cant just have a state like florida or ct just have a state like florida or cali.",
+              "note": "repeated, garbled"
+            },
+            {
+              "text": "larger states get more attention then the smaller states because the president needs more points .",
+              "note": "complex sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, missing capitalisation and apostrophes, wrong homophones, spacing and punctuation problems, and a garbled duplicated phrase. Meaning is mostly recoverable. Count is approximate.",
+      "quotes": [
+        {
+          "text": "the electoral college is the amount of popoltaion  a state has.",
+          "note": "lowercase start, spelling"
+        },
+        {
+          "text": "othere parties are imoprtant to like the green party is one of the best ones im my opionio",
+          "note": "multiple spelling, to/too"
+        },
+        {
+          "text": "t most people diagree with the system in place",
+          "note": "stray letter, spelling"
+        }
+      ],
+      "count": 28,
+      "examples": [
+        {
+          "text": "popoltaion",
+          "note": "spelling"
+        },
+        {
+          "text": "beacause",
+          "note": "spelling"
+        },
+        {
+          "text": "opinino",
+          "note": "spelling"
+        },
+        {
+          "text": "shouldint",
+          "note": "spelling"
+        },
+        {
+          "text": "campanie",
+          "note": "spelling"
+        },
+        {
+          "text": "htere the just demo anf rep",
+          "note": "spelling and word errors"
+        },
+        {
+          "text": "state there in",
+          "note": "there/they're"
+        },
+        {
+          "text": "more attention then the smaller",
+          "note": "then/than"
+        }
+      ]
+    }
+  }
+}

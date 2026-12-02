@@ -1,0 +1,155 @@
+{
+  "essay_id": "5f8b074",
+  "context": "Essay does not refer to any source text, so the Independent rubric applies. Topic appears to be technology reading students' emotional expressions. Three paragraphs, no explicit counterclaim section.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance against technology that reads emotional expressions. Reasons are hypothetical (what if student objects, what if scanner is wrong) and a privacy point. Reasoning is repetitive and loosely connected; the opinion is restated in each paragraph.",
+      "quotes": [
+        {
+          "text": "the use of technology to read emotional experssion is uneccessasary",
+          "note": "stated position"
+        },
+        {
+          "text": "what if the scanner is wrong not saying it is",
+          "note": "accuracy concern, hedged"
+        },
+        {
+          "text": "People don't want technology reading thier emotions its thier life nobody just can go up to them and start scanning thier face.",
+          "note": "privacy argument"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is cited. Support consists of hypothetical scenarios and a general analogy to other devices that have malfunctioned, listed without detail.",
+      "quotes": [
+        {
+          "text": "theres been problems with other stuff that they have invented like cars,phones,computers,laptops,and droms",
+          "note": "only example, general list"
+        },
+        {
+          "text": "when they go to work and there boss trys to scan them",
+          "note": "hypothetical workplace example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs: opening opinion with reasons, a paragraph on technology fallibility, and a short closing restatement. Ideas repeat and the progression is limited; few transitions.",
+      "quotes": [
+        {
+          "text": "That why I said a scanner that can read emotional experssion is kinda of a bad.",
+          "note": "link back to thesis"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by stating opinion directly, without background on the issue.",
+          "quotes": [
+            {
+              "text": "In my opinion I say that the use of technology to read emotional experssion is uneccessasary",
+              "note": "opening"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: people would dislike being scanned; scanner may give wrong information; technology is not always right.",
+          "quotes": [
+            {
+              "text": "I don't believe that techology can always be right and always be right",
+              "note": "claim with repeated phrase"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No opposing view is presented or rebutted.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates opposition and the privacy point; no separate summarising statement beyond that.",
+          "quotes": [
+            {
+              "text": "I don't think techology is ment for that purpose I don't think will like the idea.",
+              "note": "start of closing paragraph"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive (think, idea, scanner, thier). Sentences are mostly long run-ons joined with because or what if, with a few short sentences; informal phrasing.",
+      "quotes": [
+        {
+          "text": "kinda of a bad",
+          "note": "informal, unclear phrase"
+        },
+        {
+          "text": "Some stuff can maunfunction not everything that has been invented turn out great.",
+          "note": "run-on structure"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, repetitive words; informal items such as stuff and kinda; several misspellings affect word choice.",
+          "quotes": [
+            {
+              "text": "I don't think anybody will like that idea of have that kinda technology.",
+              "note": "informal wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Most sentences are long, loosely joined run-ons starting with I; limited variation in structure.",
+          "quotes": [
+            {
+              "text": "I'll say it will not be a good idea because what if the scanner is wrong not saying it is but what about after multiple tests on the scanner and its scans a person",
+              "note": "long run-on"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, repeated word, homophone and agreement errors, missing punctuation and run-on sentences throughout. Meaning is mostly understandable. Count is an approximate tally.",
+      "quotes": [
+        {
+          "text": "thier in",
+          "note": "spelling, repeated several times"
+        }
+      ],
+      "count": 28,
+      "examples": [
+        {
+          "text": "experssion",
+          "note": "spelling"
+        },
+        {
+          "text": "uneccessasary",
+          "note": "spelling"
+        },
+        {
+          "text": "a a teacher",
+          "note": "repeated word"
+        },
+        {
+          "text": "adulsts",
+          "note": "spelling"
+        },
+        {
+          "text": "there boss trys",
+          "note": "wrong homophone and spelling"
+        },
+        {
+          "text": "techology",
+          "note": "spelling"
+        },
+        {
+          "text": "cars,phones,computers,laptops,and droms",
+          "note": "missing spaces, spelling"
+        },
+        {
+          "text": "That why I said",
+          "note": "missing verb"
+        }
+      ]
+    }
+  }
+}

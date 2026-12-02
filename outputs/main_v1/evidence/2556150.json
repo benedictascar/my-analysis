@@ -1,0 +1,216 @@
+{
+  "essay_id": "2556150",
+  "context": "Essay never explicitly cites or refers to a source text. It includes specific details (BMW Traffic Jam Assistant, 25 mph, California and Nevada laws) that read as taken from a source but are not attributed. Topic: argues against developing driverless cars.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance against continued development of driverless cars, stated in the intro and repeated in the conclusion. Reasons: technology unrealistic, legal and safety problems, and driver laziness and distraction. Some reasoning is asserted rather than argued, with sweeping claims and loaded wording.",
+      "quotes": [
+        {
+          "text": "Development on driverless cars should not continue on farther than they already have.",
+          "note": "thesis statement"
+        },
+        {
+          "text": "In reality, this technology will likely promote extreme laziness in already unproductive beings.",
+          "note": "sweeping, loaded claim"
+        },
+        {
+          "text": "Technology is not completely reliable and never will be.",
+          "note": "absolute claim"
+        },
+        {
+          "text": "Too much time and too many resources are being put into an idea that may take centuries to develop",
+          "note": "unsupported claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses some specific details: BMW Traffic Jam Assistant limited to 25 mph, California and Nevada allowing limited semi-automatic use, and liability questions. None are attributed to a source text. Much of the support is general assertion about malfunctions and laziness.",
+      "quotes": [
+        {
+          "text": "The farthest companies, such as BMW, have come are things like the \"Traffic Jam Assistant.\" This car can handle speeds only up to 25 mph",
+          "note": "specific detail, unattributed"
+        },
+        {
+          "text": "It's true that some states, such as California and Nevada, allow limited use of semi-automatic cars",
+          "note": "specific detail"
+        },
+        {
+          "text": "In the states, it is illegal for driverless cars to even be tested.",
+          "note": "factual claim without attribution"
+        },
+        {
+          "text": "Also, the question of who would be liable for the accident would arise; is it the manufacturer or driver?",
+          "note": "reasoning about liability"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction with thesis and preview, then paragraphs on technology, laws and safety, laziness and distraction, and a conclusion that restates the points. Transitions such as In addition, Lastly, Finally, Also. The laws and safety paragraph mixes two topics. Acknowledges opposing points briefly.",
+      "quotes": [
+        {
+          "text": "Finally, driverless cars may cause more harm than good to the human mind.",
+          "note": "paragraph transition"
+        },
+        {
+          "text": "This again brings up the question of liability.",
+          "note": "link back to earlier point"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with context, previews three reasons (technology, safety and law, benefit to people), then states the thesis.",
+          "quotes": [
+            {
+              "text": "In addition, there are too many safety and law issues surrounding the automatic cars.",
+              "note": "preview of points"
+            },
+            {
+              "text": "Development on driverless cars should not continue on farther than they already have.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three main claims, each with its own body paragraph: technology too advanced or unrealistic, legal and safety problems, and harm to human minds through laziness and distraction.",
+          "quotes": [
+            {
+              "text": "The idea of completely driverless cars is unrealistic, which has been proven by the requirement that the cars need a driver to fully take them over in most situations.",
+              "note": "claim 1"
+            },
+            {
+              "text": "New laws would have to override current ones to allow such vehicles, which seems to be more trouble than worth.",
+              "note": "claim 2"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Brief concessions to the opposing view using It's true that, each followed by rebuttal. Not developed as a separate section.",
+          "quotes": [
+            {
+              "text": "It's true that we have now accomplished what used to seem impossible, but how far is too far?",
+              "note": "concession and rebuttal"
+            },
+            {
+              "text": "Even though sensors and other technology are being developed that would quickly alert the driver when the vehicle is in need of assistance and keep them \"safely\" preoccupied, they are not full-proof.",
+              "note": "counterpoint dismissed"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Begins with To conclude, restates the thesis and the main points (technology, laws, safety, laziness), ends with a direct appeal to the reader.",
+          "quotes": [
+            {
+              "text": "To conclude, the development of driverless cars should come to a halt.",
+              "note": "restated thesis"
+            },
+            {
+              "text": "Don't support the development of driverless cars by making sure to be a safe, alert driver and understand how far too far is concerning the development of technology.",
+              "note": "closing appeal"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Mostly plain vocabulary with some more developed word choices and some imprecise or odd ones. Sentences mix simple, compound and complex forms, including concession structures and a semicolon. Some run-on and awkward constructions.",
+      "quotes": [
+        {
+          "text": "the destructive weapon that is an automatic vehicle",
+          "note": "figurative phrasing"
+        },
+        {
+          "text": "cars that drives themselves would be rather unbeneficial to people themselves",
+          "note": "awkward word choice and repetition"
+        },
+        {
+          "text": "While behind the wheel, drivers would get bored and distracted absolutely doing nothing.",
+          "note": "imprecise phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally appropriate with some unusual or inexact choices and repetition of 'rather', 'far' and 'technology'.",
+          "quotes": [
+            {
+              "text": "unbeneficial",
+              "note": "non-standard word"
+            },
+            {
+              "text": "overshadowing more important issues of today's world",
+              "note": "more varied phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short declaratives, compound sentences, conditionals, concessions and a semicolon. Two comma splices.",
+          "quotes": [
+            {
+              "text": "If they can't be tested in real life situations, then how will we ever get the chance to develop them?",
+              "note": "conditional and question"
+            },
+            {
+              "text": "This radical idea is actually rather unrealistic, the technology required is far too advanced for any humans to develop in a safe manner.",
+              "note": "comma splice"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling errors, a few agreement and usage errors, missing apostrophes, two comma splices. Meaning stays clear throughout.",
+      "quotes": [
+        {
+          "text": "cars that drives themselves",
+          "note": "subject-verb agreement"
+        },
+        {
+          "text": "slow and striaght driving",
+          "note": "spelling"
+        },
+        {
+          "text": "but thats a far cry",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "Aditionally",
+          "note": "spelling"
+        }
+      ],
+      "count": 12,
+      "examples": [
+        {
+          "text": "cars that drives themselves",
+          "note": "agreement"
+        },
+        {
+          "text": "striaght",
+          "note": "spelling"
+        },
+        {
+          "text": "thats",
+          "note": "apostrophe"
+        },
+        {
+          "text": "Aditionally",
+          "note": "spelling"
+        },
+        {
+          "text": "but its never 100% reliable",
+          "note": "its for it's"
+        },
+        {
+          "text": "distrating",
+          "note": "spelling"
+        },
+        {
+          "text": "malfuntions",
+          "note": "spelling"
+        },
+        {
+          "text": "they are not full-proof",
+          "note": "usage, foolproof"
+        }
+      ]
+    }
+  }
+}

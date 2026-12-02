@@ -1,0 +1,188 @@
+{
+  "essay_id": "c623b02",
+  "context": "Essay refers explicitly to 'the story' and quotes it several times, so the Source-Based rubric applies. Topic is computer-driven cars; the writer argues they are dangerous.",
+  "criteria": {
+    "position": {
+      "summary": "States the view that computer-driven cars are dangerous, with three reasons (malfunction/hacking, new laws, illegality). Reasoning is mostly rhetorical questions and one hypothetical scenario. The inference that illegality means unsafe is asserted. No opposing view is weighed.",
+      "quotes": [
+        {
+          "text": "i think dangerous for three reasons.",
+          "note": "position statement"
+        },
+        {
+          "text": "That dosent sound safe to me.",
+          "note": "personal judgement after a quote"
+        },
+        {
+          "text": "meaning that there not safe now.",
+          "note": "inference from source quote"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Quotes the source text ('the story') four times, on liability laws, traffic laws, and the illegality of testing. Also gives an invented hypothetical of a car failing to turn in the woods. Quotes are introduced with short phrases and followed by brief comments. The hacking point has no source support.",
+      "quotes": [
+        {
+          "text": "As stated in the story\"New laws will be in order to cover liability in case of an accident\".",
+          "note": "source quote"
+        },
+        {
+          "text": "in the story it states \"As a result in most states it is illegaleven to test computer-driven car.\"",
+          "note": "source quote used for illegality point"
+        },
+        {
+          "text": "Feor example, your driving in the woods heading for your camping spot, but the car dosen't want to turn.",
+          "note": "hypothetical example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Intro lists three reasons; body paragraphs take them in a different order from the closing recap: malfunction/hacking, laws, illegality. Final paragraph repeats the three reasons as questions. Paragraphs are short and focused. Transitions are limited to 'secondly' and 'last but not least'.",
+      "quotes": [
+        {
+          "text": "secondly will they make new driving laws for these computer driven cars.",
+          "note": "ordinal transition in intro"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a question about safety, states the position and previews three reasons.",
+          "quotes": [
+            {
+              "text": "Computer driven cars, the future of cars, but is it safe or dangerous.",
+              "note": "opening"
+            },
+            {
+              "text": "and last but not least if its safe then why is it illegal.",
+              "note": "third reason preview"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims, each in its own paragraph: malfunction/hacking, need for new laws, illegality implies unsafe. Supported by a hypothetical and source quotes.",
+          "quotes": [
+            {
+              "text": "Will they make new driving laws?",
+              "note": "start of claim 2"
+            },
+            {
+              "text": "If computer driving cars are so safe why is it illegal?",
+              "note": "start of claim 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No real counterclaim is developed. The only nod is a single sentence about being tired of regular driving laws, which is unclear. The conclusion asks whether the reader still thinks the cars are safe.",
+          "quotes": [
+            {
+              "text": "I know here already tired of the regular driving laws.",
+              "note": "unclear aside"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph asks if the reader still thinks the cars are safe and repeats the three reasons as questions. It ends with a question, not a new idea.",
+          "quotes": [
+            {
+              "text": "Still think that computer driven cars are still safe? i didnt because of my three reasons.",
+              "note": "conclusion opening"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, everyday vocabulary with a few misspellings and word-choice errors. Sentences are mostly short and simple. Rhetorical questions and a few fragments give some variation. There is little subordination or complex structure.",
+      "quotes": [
+        {
+          "text": "Computer driven cars can be quiet dangerous.",
+          "note": "word choice error (quiet for quite)"
+        },
+        {
+          "text": "Computer are the future,but is it for cars.",
+          "note": "simple sentence structure with error"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic vocabulary. Some words are misspelled or misused. Uses a few informal phrases.",
+          "quotes": [
+            {
+              "text": "last but not least",
+              "note": "idiomatic phrase"
+            },
+            {
+              "text": "Computer driven cars can be quiet dangerous.",
+              "note": "wrong word"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short simple sentences. Includes questions and a few fragments. Some run-on or unpunctuated sentences.",
+          "quotes": [
+            {
+              "text": "Your heading for a tree and you cant pull the stearing wheel what happens next?",
+              "note": "run-on question"
+            },
+            {
+              "text": "Will they make new driving laws?",
+              "note": "short rhetorical question"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, capitalisation, apostrophes, punctuation, and homophones across all paragraphs. Several lowercase sentence starts and missing spaces or punctuation. Meaning is generally understandable. Count is approximate.",
+      "quotes": [
+        {
+          "text": "i think dangerous for three reasons.",
+          "note": "lowercase i, missing verb or word"
+        },
+        {
+          "text": "As a result in most states it is illegaleven to test computer-driven car.",
+          "note": "missing space"
+        },
+        {
+          "text": "I know here already tired of the regular driving laws.",
+          "note": "here for we're"
+        }
+      ],
+      "count": 28,
+      "examples": [
+        {
+          "text": "Computer are the future,but is it for cars.",
+          "note": "agreement and missing space"
+        },
+        {
+          "text": "Feor example, your driving in the woods",
+          "note": "spelling; your for you're"
+        },
+        {
+          "text": "the car dosen't want to turn",
+          "note": "spelling"
+        },
+        {
+          "text": "you cant pull the stearing wheel",
+          "note": "missing apostrophe, spelling"
+        },
+        {
+          "text": "your car is bieng hacked by an unkown person",
+          "note": "spelling x2"
+        },
+        {
+          "text": "how would the car company fix it.",
+          "note": "lowercase start"
+        },
+        {
+          "text": "\"Presntly, traffic laws are written with the assumption that the safe car has a human driver in controlat all times\"",
+          "note": "spelling, missing space"
+        },
+        {
+          "text": "meaning that there not safe now.",
+          "note": "there for they're"
+        }
+      ]
+    }
+  }
+}

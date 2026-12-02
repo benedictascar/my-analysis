@@ -1,0 +1,175 @@
+{
+  "essay_id": "705b7fb",
+  "context": "Essay does not refer to any source text, so the Independent rubric applies. Prompt appears to be about technology reading students' emotional expressions. Essay is four short paragraphs, including a stray period line.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear yes position on the emotion-reading technology being valuable. Reasons are that emotions are hard to read and some students have attitude problems or rage. Reasoning is repetitive and loosely connected, with unsupported claims such as a 10% figure. It does not weigh the technology's downsides.",
+      "quotes": [
+        {
+          "text": "Will this new technology to read students emotional expression be valuable yes",
+          "note": "Position stated in the opening sentence."
+        },
+        {
+          "text": "there moslikely 10% of students that wake up with as rainy like attitude",
+          "note": "Unsupported statistic."
+        },
+        {
+          "text": "its not like god gave us the power too read a human beings mind",
+          "note": "Closing reasoning for the device."
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is cited. Support is general assertion and personal speculation about students' moods and rage. There are no concrete examples, only a vague claim about a kid arriving with rage and an unsourced 10% figure.",
+      "quotes": [
+        {
+          "text": "we dont know when a kid is going too come too school or even at home with a powerful rage",
+          "note": "General, unsupported claim."
+        },
+        {
+          "text": "this device is the key to determine who is on edge and who has a attitude problem or who is bipolar",
+          "note": "Assertion without support."
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four short blocks plus a stray period line. The first gives the position, the second adds a loosely related point, and the third mixes several ideas in one long sentence. The last block is labelled as a conclusion. Transitions are minimal and the ideas repeat.",
+      "quotes": [
+        {
+          "text": "Also, There is always somebody or a peer that has attitude problems",
+          "note": "Additive transition."
+        },
+        {
+          "text": ".",
+          "note": "Stray line between paragraphs."
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "The first paragraph answers the question directly and gives one reason. It has no background or preview.",
+          "quotes": [
+            {
+              "text": "Will this new technology to read students emotional expression be valuable yes , because it is hard for anybody to read anybodys mind or emotion",
+              "note": "Opening position and reason."
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that people's moods are unknowable, that some people have attitude problems, and that the device identifies them. They are loosely linked and lack development.",
+          "quotes": [
+            {
+              "text": "not every teen or adult has that happy life everyone else has",
+              "note": "Second claim."
+            },
+            {
+              "text": "thats no there fault but yes that device will help todays society",
+              "note": "Claim about the device's benefit."
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is addressed.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "The last paragraph begins with the word 'conclusion' and restates that the device will help determine mood. It ends with a comparison to mind-reading.",
+          "quotes": [
+            {
+              "text": "conclusion, of how this emotional literally device will help determine a teen or adults mood and yes it will",
+              "note": "Conclusion marker and restatement."
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and conversational, with some misused words. Sentences are mostly long run-ons joined by 'and' and 'because'. There is little structural variety.",
+      "quotes": [
+        {
+          "text": "rapid attitude",
+          "note": "Unusual word choice."
+        },
+        {
+          "text": "emotional literally device",
+          "note": "Misplaced word."
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Simple everyday words with some imprecise or incorrect choices.",
+          "quotes": [
+            {
+              "text": "wake up with as rainy like attitude",
+              "note": "Imprecise phrasing."
+            },
+            {
+              "text": "this generation of rapid attitude",
+              "note": "Unclear phrase."
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly long run-on sentences strung together with conjunctions. There are a few shorter fragments.",
+          "quotes": [
+            {
+              "text": "therefore, and this device is the key to determine who is on edge",
+              "note": "Run-on beginning with a lowercase connector."
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors throughout: missing apostrophes, homophone errors, comma and capitalisation errors, run-ons, agreement errors and a stray period. Meaning is mostly recoverable.",
+      "quotes": [
+        {
+          "text": "anybodys mind",
+          "note": "Missing apostrophe."
+        },
+        {
+          "text": "going too come too school",
+          "note": "Wrong 'too'."
+        },
+        {
+          "text": "there moslikely",
+          "note": "Wrong 'there' and misspelling."
+        }
+      ],
+      "count": 25,
+      "examples": [
+        {
+          "text": "students emotional expression",
+          "note": "Missing apostrophe."
+        },
+        {
+          "text": "dont know",
+          "note": "Missing apostrophe."
+        },
+        {
+          "text": "valuable yes , because",
+          "note": "Missing punctuation and a misplaced comma."
+        },
+        {
+          "text": "Also, There",
+          "note": "Wrong capital."
+        },
+        {
+          "text": "therefore, and",
+          "note": "Lowercase start and comma misuse."
+        },
+        {
+          "text": "a attitude problem",
+          "note": "Article error."
+        },
+        {
+          "text": "not everyone wake's up happy",
+          "note": "Verb form and apostrophe error."
+        },
+        {
+          "text": "thats no there fault",
+          "note": "Missing apostrophe and wrong 'there'."
+        }
+      ]
+    }
+  }
+}

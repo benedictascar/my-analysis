@@ -1,0 +1,7 @@
+essay_id,pipeline,judge,score,label
+3496a0a,C1-argument,judge-c1-sonnet,2,SYNTHETIC_TEST_DATA
+3496a0a,C1-organisation,judge-c1-sonnet,3,SYNTHETIC_TEST_DATA
+3496a0a,C1-language,judge-c1-sonnet,4,SYNTHETIC_TEST_DATA
+3a2b8f0,C1-argument,judge-c1-sonnet,3,SYNTHETIC_TEST_DATA
+3a2b8f0,C1-organisation,judge-c1-sonnet,3,SYNTHETIC_TEST_DATA
+3a2b8f0,C1-language,judge-c1-sonnet,4,SYNTHETIC_TEST_DATA

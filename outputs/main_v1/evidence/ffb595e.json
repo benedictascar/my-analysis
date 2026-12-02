@@ -1,0 +1,220 @@
+{
+  "essay_id": "ffb595e",
+  "context": "Essay explicitly refers to four source articles by title (German suburb, Paris smog, Bogota car-free day, End of Car Culture), so the Source-Based rubric applies.",
+  "criteria": {
+    "position": {
+      "summary": "States that limiting car usage is better for the planet and people. Position is repeated and softened ('Of course we'd still use cars'). Reasoning mostly restates article points with brief comments; some loosely connected claims, such as obesity not being a concern.",
+      "quotes": [
+        {
+          "text": "However, limiting car usage would be better for our planet and for us.",
+          "note": "thesis"
+        },
+        {
+          "text": "So basicallt not driving is a relatively great thing for us, now, not driving for a while is not any intention, but limiting it is probably what's best.",
+          "note": "qualified position, muddled"
+        },
+        {
+          "text": "well.. and obesity but it's not a huge concern.",
+          "note": "brief aside, undeveloped"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on four named articles, with direct quotations (Heidrun Walter, emissions percentages, Paris fines and smog figures, Bogota bike paths and fines, Carlos Arturo). Some quotations are followed by short comments, others by little analysis. Details are sometimes paraphrased loosely.",
+      "quotes": [
+        {
+          "text": "Passenger cars are responsible for 12 percent of the greenhouse gas emissions in Europe.. and up to 50 percent in some car-intensive areas in the United States.",
+          "note": "source statistic"
+        },
+        {
+          "text": "[Last] week Paris had 147 micrograms of the particulate matter (PM) per cubic meter compared with 114 in Brussels and 79.7 in London, Reuters found.",
+          "note": "source data"
+        },
+        {
+          "text": "It has seen the contrustion of 118 miles of bicyle paths, the most of any Latin American city, according to Mockus, the city's mayor.",
+          "note": "source quote"
+        },
+        {
+          "text": "it claims that fewer people over the years have not been getting licenses and buying cars.",
+          "note": "paraphrase of fourth article"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Intro, one body paragraph per article, then a short conclusion. Paragraphs follow article order with transitions like 'And last but not least'. Titles are inserted mid-sentence as paragraph openers. A stray one-line paragraph appears.",
+      "quotes": [
+        {
+          "text": "And last but not least,",
+          "note": "isolated line before final article paragraph"
+        },
+        {
+          "text": "Paris Bans Driving Due to Smog , already off the bat.",
+          "note": "paragraph opener by article title"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a rhetorical question about transportation modes and cars, then states the thesis.",
+          "quotes": [
+            {
+              "text": "All ways of transportation, right? And also, the car.",
+              "note": "hook"
+            },
+            {
+              "text": "However, limiting car usage would be better for our planet and for us.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Each body paragraph summarises one article and attaches a claim: less driving makes people happier, cuts emissions, reduces smog, and fewer young people want cars.",
+          "quotes": [
+            {
+              "text": "So, if we were to not necessarily drive too often, we'd be doing the Earth a favor in making the world more dense.",
+              "note": "claim ending paragraph 2"
+            },
+            {
+              "text": "We're changing, and that's a great thing.",
+              "note": "claim in final body paragraph"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No developed opposing view. There are brief concessions that cars will still be used and an aside that the Paris ban is a question of argument.",
+          "quotes": [
+            {
+              "text": "Of course, we still will use cars, but hopefully not as much as we used to basically.",
+              "note": "concession"
+            },
+            {
+              "text": "Now, not trying to argue with this, however, not driving for a while is something that'd be better",
+              "note": "minor hedge"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Two-sentence conclusion restating that less driving is better and cars would still be used.",
+          "quotes": [
+            {
+              "text": "To conclude this, other transportation other than driving, would be better for the world, and we could use something else to make it better for us.",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Conversational, informal register with repeated fillers ('basically', 'pretty much', 'Of course'). Vocabulary is mostly simple, with some words borrowed from sources. Sentences are a mix of short fragments and longer run-on or comma-spliced ones.",
+      "quotes": [
+        {
+          "text": "So basicallt not driving is a relatively great thing for us",
+          "note": "filler wording"
+        },
+        {
+          "text": "And that says something.",
+          "note": "short sentence"
+        },
+        {
+          "text": "Walking, jogging, or even riding a bike.",
+          "note": "fragment opener"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, informal wording with repeated 'basically' and 'a great thing'. Few precise terms beyond quoted source language such as 'verdant' and 'particulate matter'. Some imprecise word use.",
+          "quotes": [
+            {
+              "text": "it's mainly how we're effecting the Earth that's the problem",
+              "note": "wrong word"
+            },
+            {
+              "text": "in making the world more dense",
+              "note": "unclear usage"
+            },
+            {
+              "text": "Other people care about our world enough to get them to stop what they're doing.",
+              "note": "awkward phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mixes short fragments, questions and longer compound sentences. Many sentences start with 'So', 'But', 'And', 'Now'. Some are awkward or run-on.",
+          "quotes": [
+            {
+              "text": "All ways of transportation, right?",
+              "note": "question"
+            },
+            {
+              "text": "Or, at least ban it for a while.",
+              "note": "fragment"
+            },
+            {
+              "text": "Which, is a good sign for us.",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, some typed-in errors inside quotations, comma misuse, fragments, agreement and word-choice errors, and spacing before commas after titles. Meaning is mostly clear.",
+      "quotes": [
+        {
+          "text": "intial",
+          "note": "spelling"
+        },
+        {
+          "text": "violaters",
+          "note": "spelling"
+        },
+        {
+          "text": "basicallt",
+          "note": "spelling"
+        },
+        {
+          "text": "people who've tried to keep driving, has had to suffer a 22-euro fine",
+          "note": "agreement"
+        },
+        {
+          "text": "effecting the Earth",
+          "note": "affect/effect"
+        }
+      ],
+      "count": 16,
+      "examples": [
+        {
+          "text": "intial",
+          "note": "spelling"
+        },
+        {
+          "text": "violaters",
+          "note": "spelling"
+        },
+        {
+          "text": "begain",
+          "note": "spelling"
+        },
+        {
+          "text": "contrustion",
+          "note": "spelling"
+        },
+        {
+          "text": "bicyle",
+          "note": "spelling"
+        },
+        {
+          "text": "basicallt",
+          "note": "spelling"
+        },
+        {
+          "text": "trying to promoted alternative transportation",
+          "note": "verb form"
+        },
+        {
+          "text": "In German Suburb, Life Goes On Without Cars , it has a bystander",
+          "note": "space before comma, awkward"
+        }
+      ]
+    }
+  }
+}

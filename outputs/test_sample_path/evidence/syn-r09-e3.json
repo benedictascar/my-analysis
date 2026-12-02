@@ -1,0 +1,14 @@
+{
+  "essay_id": "syn-r09-e3",
+  "context": "SYNTHETIC_TEST_DATA",
+  "criteria": {
+    "content": {
+      "summary": "SYNTHETIC_TEST_DATA placeholder",
+      "quotes": []
+    },
+    "form": {
+      "summary": "SYNTHETIC_TEST_DATA placeholder",
+      "quotes": []
+    }
+  }
+}

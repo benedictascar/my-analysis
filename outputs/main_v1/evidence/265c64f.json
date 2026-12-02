@@ -1,0 +1,191 @@
+{
+  "essay_id": "265c64f",
+  "context": "Essay explicitly refers to the article \"The Challenge of Exploring Venus\" and cites paragraph numbers, so the Source-Based rubric applies.",
+  "criteria": {
+    "position": {
+      "summary": "States that the author thinks Venus is worth studying despite danger and agrees with that view. Reasoning is a restatement of the author's points with brief comments. Ends with a general hope that the ideas inspire someone. One slip names Mars instead of Venus.",
+      "quotes": [
+        {
+          "text": "wants others to believe that Venus is a worthy pursuit despite the danger it presents",
+          "note": "thesis in the introduction"
+        },
+        {
+          "text": "Meaning that we should not limit our studies because of danger.",
+          "note": "interpretation of a quoted line"
+        },
+        {
+          "text": "We shouldn't have to imagine things that we have opportunities to see it real life.",
+          "note": "own comment on the idea"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on the source article with four direct quotes, each followed by a paragraph number (3, 4, 5, 8). Quotes cover the blimp-like vehicle, the temperature, Venus being Earth-like and the closing line about limits. Explanation after quotes is short. Introduces them with phrases like \"As stated in the article\".",
+      "quotes": [
+        {
+          "text": "As stated in the article \"Imagine a blimp-like vehicle hovering 30 or so miles above the rooling Venusian landscape.\"(Paragraph 5).",
+          "note": "quote from source with paragraph cite"
+        },
+        {
+          "text": "In the article it states that \"On the planet's surface, temperatures average over 800 degrees fahrenheit,\" (paragraph 3).",
+          "note": "second source quote"
+        },
+        {
+          "text": "This a true fact that might spark the interests of humans to study Venus a bit more.",
+          "note": "comment on the evidence"
+        },
+        {
+          "text": "Who wouldn't want to study a planet that could've possibly had life exsistence since it was so Earth-like.",
+          "note": "rhetorical question linking evidence to position"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Has an introduction, a paragraph listing three reasons, body paragraphs on the vehicle, Venus features and the danger theme, and a short conclusion. Body paragraphs follow the order of the listed reasons only loosely. No counterclaim is present.",
+      "quotes": [
+        {
+          "text": "He believes that people should study it because they are making more ways for us to get knowledge about it, he also describes how interesting Venus is, and because you gain insight of the planet itself.",
+          "note": "preview of reasons"
+        },
+        {
+          "text": "Studying Venus is a huge challenge.",
+          "note": "start of last body paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Names the article and the author's claim, then says the support will be explained.",
+          "quotes": [
+            {
+              "text": "The author supoorted his supported his ideas in very well ways that I will explain to you now.",
+              "note": "announces the plan, with errors"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that NASA is making new ways to study Venus, that Venus is interesting, and that danger should not limit study. Each gets a paragraph with a source quote.",
+          "quotes": [
+            {
+              "text": "NASA is working on a solution for humans to study Venus in a new way.",
+              "note": "first claim"
+            },
+            {
+              "text": "He describes many features, interesting feautres about Venus.",
+              "note": "second claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No opposing view or rebuttal is given. The danger of Venus is mentioned only as a challenge.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Short closing paragraph saying the author made good points and hoping someone will study Venus.",
+          "quotes": [
+            {
+              "text": "In conclusion, he made very good points that support his ideas.",
+              "note": "opening of conclusion"
+            },
+            {
+              "text": "Maybe one day these ideas will inspire someone to actually study Venus and face the challenges that comes with it.",
+              "note": "closing hope"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and often repeated (study, ideas, author, Venus), with some awkward wording. Sentences are mostly simple or compound, with some run-ons and a few fragments.",
+      "quotes": [
+        {
+          "text": "The author supoorted his supported his ideas in very well ways",
+          "note": "awkward wording"
+        },
+        {
+          "text": "spark the interests of humans",
+          "note": "more figurative phrase"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic vocabulary with repetition. Some word choices are odd. A few phrases such as \"spark the interests\" and \"insight\" go beyond basic wording.",
+          "quotes": [
+            {
+              "text": "in very well ways",
+              "note": "incorrect word choice"
+            },
+            {
+              "text": "spark the interests of humans",
+              "note": "figurative phrase"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short statements, one rhetorical question, and longer comma-joined sentences. Several sentences begin with \"He\". Includes fragments and a comma-spliced list.",
+          "quotes": [
+            {
+              "text": "He believes that people should study it because they are making more ways for us to get knowledge about it, he also describes how interesting Venus is, and because you gain insight of the planet itself.",
+              "note": "long comma-joined sentence"
+            },
+            {
+              "text": "Meaning that we should not limit our studies because of danger.",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling errors, a wrong planet name, a repeated phrase, a missing verb, subject-verb disagreement, and some punctuation slips (a question ending in a period, quote punctuation, lowercase proper noun). Meaning stays clear.",
+      "quotes": [
+        {
+          "text": "supoorted his supported",
+          "note": "typo and repeated word"
+        },
+        {
+          "text": "mars from above",
+          "note": "lowercase and wrong planet"
+        },
+        {
+          "text": "This a true fact",
+          "note": "missing verb"
+        }
+      ],
+      "count": 12,
+      "examples": [
+        {
+          "text": "supoorted his supported",
+          "note": "typo and repeated word"
+        },
+        {
+          "text": "rooling",
+          "note": "spelling"
+        },
+        {
+          "text": "feautres",
+          "note": "spelling"
+        },
+        {
+          "text": "exsistence",
+          "note": "spelling"
+        },
+        {
+          "text": "vey edges",
+          "note": "spelling"
+        },
+        {
+          "text": "mars from above",
+          "note": "lowercase and wrong planet"
+        },
+        {
+          "text": "This a true fact",
+          "note": "missing verb"
+        },
+        {
+          "text": "challenges that comes",
+          "note": "subject-verb agreement"
+        }
+      ]
+    }
+  }
+}

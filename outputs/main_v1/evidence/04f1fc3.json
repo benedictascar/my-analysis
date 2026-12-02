@@ -1,0 +1,188 @@
+{
+  "essay_id": "04f1fc3",
+  "context": "Essay does not explicitly cite or refer to a source text (mentions 'the Face' and NASA only in passing), so the Independent rubric appears to apply. Written as a hypothetical role-play as a NASA scientist. Two paragraphs, short.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the position that aliens did not create the Face, framed as what the writer would say as a NASA scientist. Reasoning relies on assertion that aliens are not real; no developed argument. Mostly repeats 'I would tell/ask them'. Only one reason offered at the end (it looks like a human head).",
+      "quotes": [
+        {
+          "text": "I would tell them aliens are not real in the world we live in today.",
+          "note": "Core assertion, unsupported"
+        },
+        {
+          "text": "I would also try to persuade them to believe what i believe such as aliens are not real at all.",
+          "note": "Restates position"
+        },
+        {
+          "text": "it's a human head and it has a nose,mouth,eyes so their is no way possible an alien could of made the Face",
+          "note": "Only concrete reason given"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is cited or quoted. Only evidence is a single feature-based claim in the last sentence (nose, mouth, eyes). Elsewhere the writer says they would ask for facts from others rather than giving their own.",
+      "quotes": [
+        {
+          "text": "I would then ask what facts do they have to prove that aliens can create faces.",
+          "note": "Asks for evidence rather than supplying it"
+        },
+        {
+          "text": "I would have facts to prove my point such as it's a human head",
+          "note": "Claims to have facts; one example given"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Two paragraphs opened with 'First' and 'Second', ending with 'Conclusion' marker inside the second paragraph. Ideas repeat (aliens not real, ask them for facts). Focus stays on the Face/aliens topic, with little progression beyond repetition.",
+      "quotes": [
+        {
+          "text": "First,If i was a scientist at NASA",
+          "note": "Opening transition"
+        },
+        {
+          "text": "Second,I would tell them",
+          "note": "Second paragraph transition"
+        },
+        {
+          "text": "Conclusion,I would have facts to prove my point",
+          "note": "Labelled conclusion"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a hypothetical framing of being a NASA scientist; sentence is incomplete and not a clear thesis statement, though the stance appears in the next sentence.",
+          "quotes": [
+            {
+              "text": "First,If i was a scientist at NASA talking to others about them truly believing the Face wasn't created by aliens.",
+              "note": "Incomplete opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that aliens are not real and that aliens could not create Faces; repeated in both paragraphs with little elaboration.",
+          "quotes": [
+            {
+              "text": "I would also tell them that if aliens was real they would not be able to create Faces.",
+              "note": "Claim"
+            },
+            {
+              "text": "i truly dont think that aliens can create things like that in any way possible",
+              "note": "Repeated claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims are stated or rebutted. The writer only says they would ask others why they believe aliens made the Face.",
+          "quotes": [
+            {
+              "text": "I would also ask them what made you believe aliens create the Face.",
+              "note": "Question to opponents, not a counterclaim addressed"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final sentence begins with the word 'Conclusion' and states the writer would have facts, giving the nose/mouth/eyes point. No broader summary.",
+          "quotes": [
+            {
+              "text": "Conclusion,I would have facts to prove my point such as it's a human head and it has a nose,mouth,eyes so their is no way possible an alien could of made the Face.",
+              "note": "Concluding sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive; 'I would' begins most sentences. Sentences are mostly simple, with some repeated structure and a few run-on or incomplete constructions.",
+      "quotes": [
+        {
+          "text": "I would also tell them that if aliens was real they would not be able to create Faces.",
+          "note": "Typical simple structure"
+        },
+        {
+          "text": "I would be trying to figure what they are saying .",
+          "note": "Awkward phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, repeated words ('tell', 'believe', 'aliens', 'create', 'facts'); phrase 'in any way possible' and 'persuade' are the more varied choices.",
+          "quotes": [
+            {
+              "text": "I would also try to persuade them",
+              "note": "Slightly more varied word"
+            },
+            {
+              "text": "in any way possible",
+              "note": "Imprecise phrase"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Most sentences start with 'I would'. Mostly short simple sentences with one long run-on final sentence and one incomplete opening sentence.",
+          "quotes": [
+            {
+              "text": "I would also tell them",
+              "note": "Repeated sentence opener"
+            },
+            {
+              "text": "I would wait for everyone to respone to my question.",
+              "note": "Same opener pattern"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in capitalisation, spelling, spacing after punctuation, missing apostrophe, subject-verb agreement, word usage (their/there, could of), and a sentence fragment at the opening. Meaning remains mostly clear.",
+      "quotes": [
+        {
+          "text": "aliens was real",
+          "note": "Agreement"
+        },
+        {
+          "text": "their is no way possible an alien could of made",
+          "note": "Wrong word and could of"
+        },
+        {
+          "text": "respone",
+          "note": "Spelling"
+        }
+      ],
+      "count": 12,
+      "examples": [
+        {
+          "text": "First,If i was a scientist",
+          "note": "Missing space, lowercase i"
+        },
+        {
+          "text": "aliens was real",
+          "note": "Subject-verb agreement"
+        },
+        {
+          "text": "respone",
+          "note": "Spelling"
+        },
+        {
+          "text": "i truly dont think",
+          "note": "Lowercase i, missing apostrophe"
+        },
+        {
+          "text": "what i believe",
+          "note": "Lowercase i"
+        },
+        {
+          "text": "figure what they are saying .I would",
+          "note": "Missing word, space before period, no space after"
+        },
+        {
+          "text": "Conclusion,I would",
+          "note": "Missing space after comma"
+        },
+        {
+          "text": "nose,mouth,eyes so their is",
+          "note": "Missing spaces after commas, their for there"
+        }
+      ]
+    }
+  }
+}

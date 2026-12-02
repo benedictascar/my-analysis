@@ -1,0 +1,176 @@
+{
+  "essay_id": "185b9d3",
+  "context": "Essay does not refer to any source text by name or explicit citation, so the Independent rubric appears to apply. It argues the face on Mars is a landform, not made by aliens.",
+  "criteria": {
+    "position": {
+      "summary": "States the position that the face on Mars is a natural landform and restates it at the start and end. Reasoning addresses the alien explanation with assertions (life needs warm temperatures, no green plants on Mars). Some reasoning is unclear or loosely connected, such as the cloud and latitude explanations.",
+      "quotes": [
+        {
+          "text": "The face of Mars has to be a landformation.",
+          "note": "thesis in introduction"
+        },
+        {
+          "text": "Well thats nearly impossible if you consider the aliens were made in mars.",
+          "note": "rebuttal of alien claim"
+        },
+        {
+          "text": "Well this is because the camera that had to take this picture had to be on a cloudy storm probaly causeing some small problems but nothing minor.",
+          "note": "explanation of latitude change, unclear"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No explicit source citations. Uses general claims about meteors, winds, clouds, temperature, plants and an analogy to the bunny on the moon. Details are general and some are unsupported or unclear. The conclusion calls this solid evidence.",
+      "quotes": [
+        {
+          "text": "This could have happend fromm a meteor strike or the winds in Mars.",
+          "note": "natural cause given"
+        },
+        {
+          "text": "Life forms take upon millions of years to grow and need about 60 degree weather on average and mars has below freezing average.",
+          "note": "factual claim about temperature"
+        },
+        {
+          "text": "it is like how you see a bunny on the moon but in reality they are just cooled down oceans of lava.",
+          "note": "analogy"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four short paragraphs: introduction with thesis, a paragraph on natural causes, a paragraph rebutting alien claims, and a conclusion. Ideas mostly stay on topic, with some repetition of the thesis and loose transitions.",
+      "quotes": [
+        {
+          "text": "Plus if theree were life on Mars, there should be green on Mars because of plants.",
+          "note": "transition with Plus"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by stating the thesis, mentions opposing view and alien belief, then restates the thesis.",
+          "quotes": [
+            {
+              "text": "The face on mars is a landformation.",
+              "note": "opening statement"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Main claim is natural causes such as meteor strike, winds and weather, supported by brief reasoning.",
+          "quotes": [
+            {
+              "text": "The face on mars is a landformation because natural occurances happen.",
+              "note": "main claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Addresses the alien belief and the latitude change, rebutting each with brief assertions.",
+          "quotes": [
+            {
+              "text": "Many people belive aliens were the cause of the face.",
+              "note": "counterclaim stated"
+            },
+            {
+              "text": "People also think its aliens because of the lattitude changed.",
+              "note": "second counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Restates the thesis, adds an earth analogy, and ends with a restatement of opinion.",
+          "quotes": [
+            {
+              "text": "So the face on Mars in my opinion is a landformation.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and repetitive, with repeated landformation, Mars and people. Some informal phrasing and word choice errors. Sentences are mostly simple or compound, with some starting with Well, Plus, Not to mention.",
+      "quotes": [
+        {
+          "text": "I mean stuff on earth happens like that all the time and people dont care",
+          "note": "informal register"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, repetitive vocabulary with some imprecise word choice.",
+          "quotes": [
+            {
+              "text": "Life forms take upon millions of years to grow",
+              "note": "imprecise phrasing"
+            },
+            {
+              "text": "nothing minor",
+              "note": "unclear word choice"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short simple sentences and a few longer compound or complex ones; some sentences with run-on feel or fragment-like structure.",
+          "quotes": [
+            {
+              "text": "Not to mention if the clouds in mars are constant then finding this twice on over a 20 year period should still be the same fro slow winds and mild weater.",
+              "note": "long, awkward sentence"
+            },
+            {
+              "text": "It solid evidence.",
+              "note": "missing verb"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, missing apostrophes, some capitalization of Mars, and usage errors. Meaning is mostly understandable. Count is approximate (about 27).",
+      "quotes": [
+        {
+          "text": "People would argue it isnt but keep in mind that isnt the case with this.",
+          "note": "missing apostrophes"
+        },
+        {
+          "text": "life could not of done this",
+          "note": "usage error"
+        }
+      ],
+      "count": 27,
+      "examples": [
+        {
+          "text": "argueing",
+          "note": "spelling"
+        },
+        {
+          "text": "happend",
+          "note": "spelling, twice"
+        },
+        {
+          "text": "fromm",
+          "note": "spelling"
+        },
+        {
+          "text": "fro slow winds and mild weater",
+          "note": "spelling x2"
+        },
+        {
+          "text": "occurances",
+          "note": "spelling"
+        },
+        {
+          "text": "belive",
+          "note": "spelling"
+        },
+        {
+          "text": "lattitude changed",
+          "note": "spelling and form"
+        },
+        {
+          "text": "The face on mars is a landformation.",
+          "note": "lowercase Mars, repeated"
+        }
+      ]
+    }
+  }
+}

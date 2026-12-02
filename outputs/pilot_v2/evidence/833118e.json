@@ -1,0 +1,196 @@
+{
+  "essay_id": "833118e",
+  "context": "Essay refers to FACS and Dr. Paul Eckman, so it appears to draw on a source text, but it has no direct quotation or citation of the source. The source-based rubric seems to apply. Rubric says it applies when the essay explicitly draws on or refers to a source text.",
+  "criteria": {
+    "position": {
+      "summary": "Argues that FACS emotion-detection technology would benefit classrooms by improving interest, focus and reducing confusion. Position is stated in the introduction and developed through three reasons. Each reason is paired with a rebuttal of an objection. Some reasoning is loosely argued, e.g. dismissing an objection as unsupported, and cost is acknowledged at the end.",
+      "quotes": [
+        {
+          "text": "As long as it is used right, the Facial Action Coding System could greatly improve student interest, focus, and clear up confusion in different lessons.",
+          "note": "thesis"
+        },
+        {
+          "text": "One common argument I've seen against this is that it is an unnecessarily annoying affair, but there's nothing really backing this up.",
+          "note": "rebuttal without supporting reasoning"
+        },
+        {
+          "text": "However, with the cost of implementing such a system likely being outrageous, the chance of this being implemented is low.",
+          "note": "acknowledges limitation"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Source use is minimal. The only source-derived details are the FACS name, its creator, and that it uses facial muscles to calculate emotions. Supporting reasons are mostly general assertions and hypothetical scenarios about students, with no specific examples, data or quotes from the source. Detection of confusion, drowsiness and interest are asserted as functions of FACS.",
+      "quotes": [
+        {
+          "text": "Made by Dr. Paul Eckman, the FACS (Facial Action Coding System) uses major muscles in the face to calculate a person's emotions.",
+          "note": "the main source reference"
+        },
+        {
+          "text": "When the FACS detects that a student is confused, the content is broken down for the student in a way that is easier to understand.",
+          "note": "claim about use, no cited support"
+        },
+        {
+          "text": "Many students find the prospect of asking questions scary, especially with the idea of a \"bad question\" or \"stupid question\" and personal embarassment.",
+          "note": "general reasoning example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, three body paragraphs (interest, focus, confusion), and conclusion. Transitional sentences link body paragraphs. Each body paragraph states a reason and addresses an objection. Some digressions and repetition occur within paragraphs.",
+      "quotes": [
+        {
+          "text": "The uses start with student interest.",
+          "note": "signposting"
+        },
+        {
+          "text": "Both of these first two reasons had a lot to do with the student personally, but sometimes it has more to do with the lesson and how understandable it is.",
+          "note": "transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a general statement about students hiding information, introduces FACS, and ends with the thesis and a lead-in to the first reason.",
+          "quotes": [
+            {
+              "text": "Many students take their own charge in school, but that often means they hide important information from others",
+              "note": "opening"
+            },
+            {
+              "text": "The uses start with student interest.",
+              "note": "lead-in"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims: FACS can raise student interest, detect drowsiness and improve focus, and detect confusion and adapt content privately. Each is explained with hypothetical scenarios.",
+          "quotes": [
+            {
+              "text": "It could recognize when a student is uninterested in something and find some way to fix that.",
+              "note": "claim 1"
+            },
+            {
+              "text": "If we could detect drowsiness in class, the information could be used to try and talk to the child about a better sleep schedule.",
+              "note": "claim 2"
+            },
+            {
+              "text": "The content can be delivered at the student's own pace, in an attempt to keep the student from getting even more lost.",
+              "note": "claim 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Each body paragraph raises an opposing view and responds to it: that interest is not needed, that it is more work than warranted, that it is annoying, and why students cannot just ask questions.",
+          "quotes": [
+            {
+              "text": "Some people will likely say that doing this is way more work than it should be for something so small, but they do not realize how big that actually is.",
+              "note": "counterclaim and response"
+            },
+            {
+              "text": "Now someone is probably saying \"Why can't the students ask about the problem when they get confused,\" and this is a very good point. However, it is also an easy point to shoot down.",
+              "note": "counterclaim and response"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Summarises the three benefits, calls FACS a potential lifesaver for students, notes that cost makes implementation unlikely, and ends with a short closing line.",
+          "quotes": [
+            {
+              "text": "the FACS could be a lifesaver for many students in school.",
+              "note": "summary statement"
+            },
+            {
+              "text": "Nevertheless, we can always try.",
+              "note": "closing"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and conversational, with some imprecise or awkward word choices. Sentences mix simple, compound and complex forms, with frequent conditional and 'However' openings. Some sentences are wordy or repetitive.",
+      "quotes": [
+        {
+          "text": "Confusion is a strange mix of anger and sadness when a fact or solution cannot be understood properly",
+          "note": "imprecise definition"
+        },
+        {
+          "text": "School often is not the most exciting place in the world, especially in higher grades.",
+          "note": "informal register"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally simple, everyday vocabulary; some informal phrases and awkward or repeated wording, such as 'uninterest' and repeated 'fact or solution'.",
+          "quotes": [
+            {
+              "text": "way more work than it should be for something so small",
+              "note": "informal"
+            },
+            {
+              "text": "Many students take their own charge in school",
+              "note": "awkward usage"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Combines simple, compound, and complex sentences, conditional structures, embedded quotations and rhetorical question framing. Some sentences are long and repetitive; transitions with 'However' repeat.",
+          "quotes": [
+            {
+              "text": "If communication with the child on this front wouldn't be possible, the teacher could try and find some way to increase interactivity in such a way that increases focus for most students in the classroom.",
+              "note": "long, wordy sentence"
+            },
+            {
+              "text": "If it does not, who knows what will happen.",
+              "note": "short, conversational sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling errors and a few usage or punctuation problems; meaning generally remains clear. Count is approximate.",
+      "quotes": [
+        {
+          "text": "personal embarassment",
+          "note": "spelling"
+        },
+        {
+          "text": "ask publically",
+          "note": "spelling"
+        },
+        {
+          "text": "the entire proccess could be private",
+          "note": "spelling"
+        }
+      ],
+      "count": 6,
+      "examples": [
+        {
+          "text": "personal embarassment",
+          "note": "spelling"
+        },
+        {
+          "text": "ask publically",
+          "note": "spelling"
+        },
+        {
+          "text": "the entire proccess could be private",
+          "note": "spelling"
+        },
+        {
+          "text": "Many students take their own charge in school",
+          "note": "usage"
+        },
+        {
+          "text": "Many people could call this a lack of focus.",
+          "note": "redundant with previous sentence, usage"
+        },
+        {
+          "text": "Now someone is probably saying \"Why can't the students ask about the problem when they get confused,\" and this is a very good point.",
+          "note": "question punctuation inside quotation"
+        }
+      ]
+    }
+  }
+}

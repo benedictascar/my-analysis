@@ -8,7 +8,7 @@ Which architecture for an AI essay grader best reproduces human holistic scores 
 
 ## Data and design
 
-The essays come from the Learning Agency Lab Automated Essay Scoring 2.0 dataset, with one human reference score per essay on a 1–6 scale. The 12 pilot essays were set aside for testing and stability checks. The main run uses different essays, sampled in balanced rounds of six, one per human score level. The order within each round is shuffled with seed 42. The stopping rule sets a decision point at 42 essays and a maximum of 60. The final sample consists of consecutive complete rounds finished by the cutoff. The sample is fixed before comparing the AI's scores with the human references. [Project plan](../plan.md) · [Sampling script](../src/02_sample.py)
+The essays come from the Learning Agency Lab Automated Essay Scoring 2.0 dataset, with one human reference score per essay on a 1–6 scale. The 12 pilot essays were set aside for testing and stability checks. The main run uses different essays, sampled in balanced rounds of six, one per human score level. The order within each round is shuffled with seed 42. The stopping rule sets a decision point at 42 essays and a maximum of 60. The final sample consists of consecutive complete rounds finished by the cutoff. The sample is fixed before comparing the AI's scores with the human references. The run reached the maximum: 60 essays in 10 complete rounds, 10 per human score. [Project plan](../plan.md) · [Sampling script](../src/02_sample.py)
 
 All six pipelines score the same essays against the [same rubric](../rubric.md). Human reference scores are kept separate from the grading agents.
 
@@ -37,7 +37,7 @@ All six pipelines score the same essays against the [same rubric](../rubric.md).
 | C2 (Haiku + Sonnet + Opus, median) | 0.487 (0.374–0.587) | 0.283 | 0.683 |
 | D (C1, Opus if spread ≥ 2) | 0.504 (0.397–0.595) | 0.267 | 0.683 |
 
-Source: `metrics.csv`. All six pipelines reach moderate agreement (QWK about 0.5), and their intervals overlap almost completely. The single judge reading the full essay (A) has the highest QWK but the lowest exact agreement: it is less often exactly right, but it uses a slightly wider range of scores, which QWK rewards.
+Source: `metrics.csv`. All six pipelines reach moderate agreement (QWK about 0.5), and their intervals overlap almost completely. The single judge reading the full essay (A) has the highest observed QWK but the lowest exact agreement; the Opus judge reading the evidence (B-large) has the highest exact agreement (33.3%). None of these differences is statistically clear.
 
 ## The comparisons
 
@@ -60,7 +60,7 @@ So the answer to the question is negative: **no added component (evidence extrac
 
 ## Where the judges go wrong
 
-**Compression of the scale.** The sample has 10 essays at each human score from 1 to 6. The five evidence-based pipelines gave only 2, 3 and 4; judge A gave one 1, one 5 and no 6 (`extremes.csv`, confusion tables).
+**Compression of the scale.** The sample has 10 essays at each human score from 1 to 6. The final scores of the five evidence-based pipelines were all 2, 3 or 4; judge A gave one 1, one 5 and no 6 (`extremes.csv`, confusion tables). Individual panel judges rarely left that range either: across 180 C1 judgements there was one 1 (argument judge) and one 5 (organisation judge), and the medians removed both (`results/runs/main_v1/scores.csv`).
 
 **Strong essays are systematically underrated.** Reading the confusion tables by human score:
 
@@ -77,7 +77,7 @@ Computed from `confusion_*.csv` (rows: AI score, columns: human score). The judg
 
 **The judges rarely disagree.** C1's three focused judges gave identical scores on 38 of 60 essays and differed by one point on the other 22; C2's members agreed on 42 and differed by one on 18 (`spread.csv`). No panel reached the escalation threshold of 2, so D escalated 0 of 60 essays. All judges come from the same model family and read the same evidence, and they tend to make the same error together.
 
-**Evidence quality.** 5 of 1,768 extracted quotes could not be found in their essays (0.3%), and every one of the 26 saves rejected by the server during the run was followed by a valid save (`results/auto_checks.md`, server log).
+**Evidence quality.** 5 of 1,768 extracted quotes could not be found in their essays (0.3%), (`results/auto_checks.md`). The server rejected 26 saves during the run (14 Haiku and 3 C1 reasons over 15 words, 9 extractor evidence files), and every one was followed by a valid save (`src/15_rejected_saves.py`).
 
 ## Cost
 
@@ -92,6 +92,16 @@ Computed from `confusion_*.csv` (rows: AI score, columns: human score). The judg
 
 Source: `cost_time.csv`; costs apply input-token prices to all tokens (`configs/prices.yaml`), so they are lower bounds. Pipelines that use evidence include the extractor. D costs the same as C1 because it never escalated. The whole experiment used 8.17M subagent tokens for 60 essays (`outputs/main_v1/progress.md`). **The cheapest pipeline, A, is also the one with the highest QWK; the panels cost about 4.6 times as much without improving agreement.**
 
+## Repeatability
+
+Running the same judge twice on the same essay gives almost, but not always, the same score. Between the two pilots, judge A changed 1 of 12 scores by one point and judge B none (`results/stability/pilot_v1_vs_pilot_v2.txt`, made by `src/08_stability.py`). In the two demo runs, judge A changed 1 of 3 scores by one point. Run-to-run variation is therefore small compared with the systematic underrating of strong essays.
+
+## Out-of-dataset demo and live escalation
+
+To check that the system is reusable, it was run on three short model-written essays with a different rubric on a 0–4 scale (`configs/demo.yaml`, all pipelines, D deciding live) and again with pipeline A only (`configs/demo_use.yaml`), in a fresh Claude Code session using only the README and the skill. All runs completed and every run check passed (20/20 and 18/18); pipeline A alone used 27,685 tokens against 241,908 for all pipelines (`results/runs/demo*/usage.csv`). There are no reference scores for these essays, so this shows that the system runs on new material, not how well it grades it. The same compression appeared: no pipeline used 0 or 1, and the panels (C1, C2, D) gave a 3 to all three essays, while A gave 2, 3 and 4.
+
+Because D never escalated on real scores, its live orchestration was tested separately with injected panel scores: with a spread of 2 the main agent launched the Opus judge, with a spread of 1 it launched nothing (`src/13_test_d_escalation.py --verify`, 9/9).
+
 ## Limitations
 
 - **Sample size.** With 60 essays the QWK intervals are about ±0.1 wide, so differences smaller than that cannot be detected.
@@ -99,13 +109,14 @@ Source: `cost_time.csv`; costs apply input-token prices to all tokens (`configs/
 - **One human score per essay.** I cannot compare the judges with the agreement between two human raters.
 - **One model family.** All judges are Claude models, so their errors are correlated; a panel of different model families might disagree more.
 - **C1 vs C2 confound.** C1 and C2 differ in both the models and the prompts (focused vs general), so their difference cannot be attributed to the models alone.
-- **D in reuse mode.** In the experiment D reused the saved Opus score instead of calling Opus; the live escalation was tested separately.
+- **D in reuse mode.** In the experiment D reused the saved Opus score instead of calling Opus; the live escalation was tested separately and works, but it was never triggered by real scores.
+- **Focused judges.** The C1 judges weigh their focus most but still give one holistic score, so they behave much like three copies of the same judge (see the error analysis).
 - **Rubric variant.** The rubric asks judges to choose between the source-based and the independent rubric; a judge choosing the wrong one could explain some errors. I have not checked this essay by essay.
 - **Untuned prompts.** Prompts were frozen before the main run and never adjusted to the scores, so the results describe an untuned system.
 
 ## Conclusions
 
 1. On 60 essays, no architecture agreed better with human scores than a single Sonnet judge reading the essay (QWK 0.543), and the more complex ones cost 2 to 4.6 times as much.
-2. The main source of error is shared by every pipeline: the judges compress the 1–6 scale into 2–4 and underrate strong essays. Because the judges make this error together, medians and escalation cannot correct it; this is the course point that pooling similar closed models does not cancel their bias.
+2. The main source of error is shared by every pipeline: the final scores are compressed into 2–4 and strong essays are underrated. Because the judges make this error together, medians and escalation cannot correct it; this is the course point that pooling similar closed models does not cancel their bias.
 3. For reuse on new essays, the evaluation supports running only pipeline A. Before trusting its scores, the system should be checked on a few human-scored essays from the new setting, looking specifically at the top of the scale.
 4. The next improvement to test is calibration (anchor essays in the rubric, or a mapping from AI to human scores learned on held-out essays), not more judges.

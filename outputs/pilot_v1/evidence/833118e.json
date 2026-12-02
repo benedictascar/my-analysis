@@ -1,0 +1,204 @@
+{
+  "essay_id": "833118e",
+  "context": "Essay refers to the FACS (Facial Action Coding System) and Dr. Paul Eckman, indicating a source-based response, though it has no explicit citations or quoted source passages. Argues for using FACS in classrooms.",
+  "criteria": {
+    "position": {
+      "summary": "Supports using FACS in classrooms, with three reasons: student interest, focus, and confusion. Includes a condition ('as long as it is used right') and acknowledges a cost problem at the end. Reasoning is mostly asserted; some objections are answered briefly.",
+      "quotes": [
+        {
+          "text": "As long as it is used right, the Facial Action Coding System could greatly improve student interest, focus, and clear up confusion in different lessons.",
+          "note": "thesis"
+        },
+        {
+          "text": "the FACS could be a lifesaver for many students in school",
+          "note": "restated position in conclusion"
+        },
+        {
+          "text": "One common argument I've seen against this is that it is an unnecessarily annoying affair, but there's nothing really backing this up.",
+          "note": "rebuttal by assertion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Names the technology and its creator and says it reads facial muscles to calculate emotions. Beyond this, no details, data or quotations from a source are given. Support is general reasoning and hypothetical scenarios (sleep, confusion, fear of asking questions).",
+      "quotes": [
+        {
+          "text": "Made by Dr. Paul Eckman, the FACS (Facial Action Coding System) uses major muscles in the face to calculate a person's emotions.",
+          "note": "only source-derived content"
+        },
+        {
+          "text": "When the FACS detects that a student is confused, the content is broken down for the student in a way that is easier to understand.",
+          "note": "claimed application, not tied to source text"
+        },
+        {
+          "text": "Many students find the prospect of asking questions scary, especially with the idea of a \"bad question\" or \"stupid question\" and personal embarassment.",
+          "note": "general reasoning"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Intro states problem, introduces FACS and thesis. Three body paragraphs, one each for interest, focus and confusion, with transitions between them. Each body paragraph includes an objection and reply. Short conclusion summarises and notes cost.",
+      "quotes": [
+        {
+          "text": "The uses start with student interest.",
+          "note": "signposting"
+        },
+        {
+          "text": "Make sure to remember that uninterest isn't the only way a student can lose what they are supposed to get from school.",
+          "note": "transition"
+        },
+        {
+          "text": "Both of these first two reasons had a lot to do with the student personally, but sometimes it has more to do with the lesson and how understandable it is.",
+          "note": "transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with students hiding information, then presents FACS and the thesis.",
+          "quotes": [
+            {
+              "text": "Many students take their own charge in school, but that often means they hide important information from others",
+              "note": "opening"
+            },
+            {
+              "text": "However, there is some technology that could help.",
+              "note": "turn to topic"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims: FACS can address low interest, lack of focus from tiredness, and confusion. Each is explained with a proposed response.",
+          "quotes": [
+            {
+              "text": "If we could detect drowsiness in class, the information could be used to try and talk to the child about a better sleep schedule.",
+              "note": "focus claim"
+            },
+            {
+              "text": "The content can be delivered at the student's own pace, in an attempt to keep the student from getting even more lost.",
+              "note": "confusion claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Raises and answers an objection in each body paragraph (too much work, annoying, students could just ask). Replies are brief.",
+          "quotes": [
+            {
+              "text": "Some people will likely say that doing this is way more work than it should be for something so small, but they do not realize how big that actually is.",
+              "note": "counterclaim 1"
+            },
+            {
+              "text": "Now someone is probably saying \"Why can't the students ask about the problem when they get confused,\" and this is a very good point. However, it is also an easy point to shoot down.",
+              "note": "counterclaim 3"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Summarises three benefits, calls FACS a lifesaver, admits cost makes adoption unlikely, ends with a brief closing line.",
+          "quotes": [
+            {
+              "text": "However, with the cost of implementing such a system likely being outrageous, the chance of this being implemented is low.",
+              "note": "limitation"
+            },
+            {
+              "text": "Nevertheless, we can always try.",
+              "note": "final line"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly appropriate vocabulary with some imprecise or repeated wording. Sentences vary between short and long, with some compound and complex sentences and some repetitive structures.",
+      "quotes": [
+        {
+          "text": "Confusion is a strange mix of anger and sadness when a fact or solution cannot be understood properly",
+          "note": "definition sentence"
+        },
+        {
+          "text": "Many people could call this a lack of focus.",
+          "note": "repeats the preceding idea"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally everyday vocabulary with a few specific terms and some vague or odd choices.",
+          "quotes": [
+            {
+              "text": "Many students take their own charge in school",
+              "note": "unclear phrasing"
+            },
+            {
+              "text": "Everything a student learns is going to impact their lives in some way",
+              "note": "general wording"
+            },
+            {
+              "text": "it is also an easy point to shoot down",
+              "note": "informal idiom"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short simple sentences, longer compound and complex ones, and sentence openers like 'However' and 'With'.",
+          "quotes": [
+            {
+              "text": "That's where the FACS comes in.",
+              "note": "short sentence"
+            },
+            {
+              "text": "With students having to wake up early and do homework almost every day, it can be hard to get the right amount of sleep.",
+              "note": "complex sentence with introductory phrase"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling errors and a few usage or wording problems. Meaning is clear throughout.",
+      "quotes": [
+        {
+          "text": "personal embarassment",
+          "note": "spelling"
+        },
+        {
+          "text": "ask publically",
+          "note": "spelling"
+        },
+        {
+          "text": "the entire proccess could be private",
+          "note": "spelling"
+        }
+      ],
+      "count": 7,
+      "examples": [
+        {
+          "text": "embarassment",
+          "note": "spelling"
+        },
+        {
+          "text": "publically",
+          "note": "spelling"
+        },
+        {
+          "text": "proccess",
+          "note": "spelling"
+        },
+        {
+          "text": "Eckman",
+          "note": "possible name misspelling"
+        },
+        {
+          "text": "Many students take their own charge in school",
+          "note": "usage"
+        },
+        {
+          "text": "Many people could call this a lack of focus.",
+          "note": "usage, repeats prior idea"
+        },
+        {
+          "text": "If communication with the child on this front wouldn't be possible",
+          "note": "verb form (would/were)"
+        }
+      ]
+    }
+  }
+}

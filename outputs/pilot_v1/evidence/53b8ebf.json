@@ -1,0 +1,184 @@
+{
+  "essay_id": "53b8ebf",
+  "context": "The essay refers to a source (an unnamed text about exploring Venus, with a quoted passage and NASA ideas), so the Source-Based rubric appears to apply. It reads like a partial paraphrase of the source, with no explicit stated opinion.",
+  "criteria": {
+    "position": {
+      "summary": "No explicit thesis is stated. The essay describes Venus, its harsh conditions and NASA proposals. A closing sentence says exploration should not be limited by danger. Reasoning is mostly descriptive, and several sentences are garbled and unclear.",
+      "quotes": [
+        {
+          "text": "why are cientiste even discussing further visits to its surface?",
+          "note": "rhetorical question that introduces the reasons for exploring Venus"
+        },
+        {
+          "text": "In our travels on Earth and beyond should not be limited by dangers and douts but should be expanded to meet the very edges of imagination and innvation.",
+          "note": "closest statement of a viewpoint, grammatically broken"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on what appears to be a source text: one direct quotation about Venus's hazards, and details on NASA's blimp-like vehicle and mechanical computers. The source is not named. Details are mostly restated rather than used to argue a point, and some are distorted or incomplete.",
+      "quotes": [
+        {
+          "text": "It said that \"beyond high pressure and heat,venusian geology and weather present additional impediments like erupting volcanoes,powerful earthquakes,and frequent lightning strikes to probes seeking to land on its surface.\"",
+          "note": "direct quote from source, with no named source"
+        },
+        {
+          "text": "Lmagine a blimp-like vehicle hovering 30 or so miles above the roilong venusian landscape.",
+          "note": "NASA idea from source"
+        },
+        {
+          "text": "these devices make claculations by using gears and levers and do not require electronics at all.",
+          "note": "detail on mechanical computers"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs that move from a description of Venus, to why scientists want to visit, to NASA's other approaches. The opening paragraph has incoherent sentences. Transitions are minimal, and the ending sentence is loosely connected to the preceding content.",
+      "quotes": [
+        {
+          "text": "NASA is working on other approaches to studying venus.",
+          "note": "topic sentence of the final paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a description of Venus as the Evening Star. It has no thesis. Later sentences in the paragraph are confusing.",
+          "quotes": [
+            {
+              "text": "Venus,sometimes called the \"Evening Star,\" is one of the brightest poins of light in the night sky",
+              "note": "opening sentence"
+            },
+            {
+              "text": "In the Earth,venus, and\n\nMars,other times planetary neighbor,orbit the sun at different speeds.",
+              "note": "garbled sentence split by a paragraph break"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that Venus is dangerous, that it may once have been Earth-like, that a hovering vehicle could be survivable, and that mechanical computers resist harsh conditions. They are stated briefly and not developed.",
+          "quotes": [
+            {
+              "text": "Astronomers are fascinated by venus because it may well once have been the most Earth-like planet in our solar system.",
+              "note": "reason given for exploring Venus"
+            },
+            {
+              "text": "By comparison,systems that use mechanical parts can be made more resistant to pressure,heat and other forces.",
+              "note": "claim about mechanical computers"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim is addressed or rebutted. The danger of Venus is described as background, and a quote notes its hazards, but it is not framed as an opposing view.",
+          "quotes": [
+            {
+              "text": "such an environment would crush even a submarine accustomed to diving to the deepest parts of our oceans and would liquefy many metals.",
+              "note": "describes the dangers without rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "No separate conclusion paragraph. The last sentence is a general statement about travel and innovation, with broken grammar.",
+          "quotes": [
+            {
+              "text": "In our travels on Earth and beyond should not be limited by dangers and douts but should be expanded to meet the very edges of imagination and innvation.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Some descriptive and domain vocabulary appears (analogous, impediments, venusian, compelling). Many word forms are misspelled or wrong. Sentences are a mix of short and long, but several are fragmentary or garbled, and the phrase \"Not conditions,but survivable for humans\" is unclear.",
+      "quotes": [
+        {
+          "text": "Today,valus can some features that are analogous to those on Earth.",
+          "note": "the verb is missing or wrong"
+        },
+        {
+          "text": "Ther is more importantly, researchers canot take samples of rock,gas,or anything mission to uderstand venus would need to get up close and personal despite the risks.",
+          "note": "run-on, garbled"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Includes some advanced terms, probably taken from the source, alongside misspelt and misused words.",
+          "quotes": [
+            {
+              "text": "additional impediments",
+              "note": "advanced term, in the quoted source passage"
+            },
+            {
+              "text": "particularly compelling idea",
+              "note": "appropriate phrasing"
+            },
+            {
+              "text": "other times planetary neighbor",
+              "note": "misused phrase"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Sentence lengths vary, with a question, a long compound sentence and short sentences. Several sentences are fragments or run-ons, and punctuation is missing between clauses.",
+          "quotes": [
+            {
+              "text": "Not conditions,but survivable for humans.",
+              "note": "fragment"
+            },
+            {
+              "text": "why are cientiste even discussing further visits to its surface?",
+              "note": "question form"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, missing spaces after commas, missing capitalisation and punctuation, missing words, run-ons and fragments. Some errors obscure meaning. Count is an approximate tally of distinct errors.",
+      "quotes": [
+        {
+          "text": "Thes conditions are far more extreme",
+          "note": "spelling"
+        },
+        {
+          "text": "The National Aeronautics and space administration (NASA) ha one",
+          "note": "capitalisation and missing letter"
+        }
+      ],
+      "count": 38,
+      "examples": [
+        {
+          "text": "poins of light",
+          "note": "spelling"
+        },
+        {
+          "text": "night sky,making it simple for even an amateur stargazer to spot In our solar system",
+          "note": "missing comma and period, missing space"
+        },
+        {
+          "text": "why are cientiste even",
+          "note": "capitalisation and spelling"
+        },
+        {
+          "text": "venus because",
+          "note": "proper noun not capitalised"
+        },
+        {
+          "text": "Lmagine a blimp-like vehicle",
+          "note": "typo"
+        },
+        {
+          "text": "roilong venusian landscape",
+          "note": "spelling"
+        },
+        {
+          "text": "canot take samples",
+          "note": "spelling"
+        },
+        {
+          "text": "The thught of comuters existing",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

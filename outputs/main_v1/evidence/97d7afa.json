@@ -1,0 +1,179 @@
+{
+  "essay_id": "97d7afa",
+  "context": "Essay explicitly refers to four source passages by title, author and paragraph number, so the Source-Based rubric applies. It is a summary of each passage in turn; no explicit thesis statement on the issue.",
+  "criteria": {
+    "position": {
+      "summary": "No explicit stated opinion on car-free living. Essay summarises four passages one by one. A few evaluative remarks appear (advantage of no cars, Paris pollution). No overall stance or analysis, and no conclusion drawn.",
+      "quotes": [
+        {
+          "text": "A big advantage to having no cars is theres more clearer air around you",
+          "note": "Closest to a stated point of view, within first passage summary"
+        },
+        {
+          "text": "This story talks about making a change in the United States.",
+          "note": "Descriptive summary of the final source"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws only on source texts, naming titles and authors and citing paragraph numbers. Includes statistics, a fine amount and two direct quotes. Information is reported rather than used to support an argument. Some citations are loose or inconsistent.",
+      "quotes": [
+        {
+          "text": "Over 70 percent of families dont have cars and 57 percent of families sold there car to life there , stated in paragraph 3 .",
+          "note": "Statistic with paragraph citation"
+        },
+        {
+          "text": "In paragraph 3 Mr. Walter states ' When i had a car i was always tense. Im much happier this way'.",
+          "note": "Direct quote"
+        },
+        {
+          "text": "67 percent of cars in Paris are diesel fuel which really pollutes the air and creating alot of smog compared to 53 percent in other parts of Europe.",
+          "note": "Statistic from source 2"
+        },
+        {
+          "text": "In paragraph 41 studies have shown that\" driving by young people has decreased by 23 percent between 2001 and 2009.\"",
+          "note": "Quote and statistic from source 4"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs, one per passage, in sequence (first, second, third, final). Each follows the same pattern of title, author, summary. No overall thesis, no counterclaims, no concluding paragraph; ends on a source statistic.",
+      "quotes": [
+        {
+          "text": "In the secind passage called \"Paris bans driving due to smog\" by Robert Duffer.",
+          "note": "Sequential paragraph opening"
+        },
+        {
+          "text": "The final story called \" The End of Car Culture' by Elisabeth Rosenthal.",
+          "note": "Opening of last paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens directly with the first passage's title and author; sentence is a fragment. No statement of topic or position.",
+          "quotes": [
+            {
+              "text": "In this first passage called \"In German Suburb, Life goes on with out cars\" by Elisabeth Rosenthal.",
+              "note": "Opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are source-reported points, such as advantages of no cars, effects of the Paris ban, and goals of Car-free day. They are not tied to a central argument.",
+          "quotes": [
+            {
+              "text": "Paris has near record pollution which made them ban drivng for the global air in the city.",
+              "note": "Reported claim"
+            },
+            {
+              "text": "There goal is to promote alternative transportation and reduce smog.",
+              "note": "Reported claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or opposing views are presented.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "No concluding paragraph or summary statement; essay stops after a quoted statistic.",
+          "quotes": [
+            {
+              "text": "driving by young people has decreased by 23 percent between 2001 and 2009.\"",
+              "note": "Final words of essay"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive, with repeated phrases such as 'this story explains' and 'called'. A few topic words are used (ambitious, curb, alternative transportation, greenhouse gas). Sentences are mostly simple or compound, with some run-ons and fragments.",
+      "quotes": [
+        {
+          "text": "Presindent obamas ambitious goal is to curb the United States greenhouse gas emissions",
+          "note": "More advanced word choice"
+        },
+        {
+          "text": "This story explains the life in germany without cars.",
+          "note": "Repeated plain pattern"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly plain, repeated words. Some topic vocabulary taken from the sources. Several word-choice errors such as effected and there for their.",
+          "quotes": [
+            {
+              "text": "how people in Paris were effected when driving was banned",
+              "note": "Wrong word"
+            },
+            {
+              "text": "more clearer air",
+              "note": "Double comparative"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly declarative sentences opening with 'this story' or a passage title. Some longer compound sentences with run-on features. Opening sentence is a fragment.",
+          "quotes": [
+            {
+              "text": "On a Monday motorist or driviers were told to leave there vehicles at home due to smog or theyll have to pay a 22-euro fine (33 dollars in america)",
+              "note": "Longer sentence with parenthetical"
+            },
+            {
+              "text": "In the third story called \"Car-free day is spinnimg into a big hit in Bogota\" by Andrew Selsky this story explains The day every year that they ban cars.",
+              "note": "Run-on, repeated pattern"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, apostrophes, capitalisation, homophones, fragments and run-ons. Meaning remains mostly clear. Count is an approximate tally of distinct errors.",
+      "quotes": [
+        {
+          "text": "57 percent of families sold there car to life there , stated in paragraph 3 .",
+          "note": "Homophone errors, spacing"
+        },
+        {
+          "text": "carbon dixide which is toxic and also everyone spends more time outdoors and gets more execrise",
+          "note": "Spelling"
+        }
+      ],
+      "count": 30,
+      "examples": [
+        {
+          "text": "with out cars",
+          "note": "Spacing/word division"
+        },
+        {
+          "text": "germany",
+          "note": "Capitalisation"
+        },
+        {
+          "text": "dont",
+          "note": "Missing apostrophe"
+        },
+        {
+          "text": "theres more clearer air",
+          "note": "Missing apostrophe, double comparative"
+        },
+        {
+          "text": "In the secind passage",
+          "note": "Spelling"
+        },
+        {
+          "text": "Presindent obamas",
+          "note": "Spelling and capitalisation, missing apostrophe"
+        },
+        {
+          "text": "the Detroit car shows anf its one of the worlds prime car cultures",
+          "note": "Typo, missing apostrophes"
+        },
+        {
+          "text": "spinnimg",
+          "note": "Spelling"
+        }
+      ]
+    }
+  }
+}

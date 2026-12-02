@@ -1,0 +1,156 @@
+{
+  "essay_id": "01267d1",
+  "context": "Essay explicitly cites the source text (paragraph numbers, quoted passages), so the Source-Based rubric applies. Topic is the Face on Mars.",
+  "criteria": {
+    "position": {
+      "summary": "States that the Face is a natural landform, not an alien monument. Position is repeated across paragraphs and supported by retelling the timeline of photos. No engagement with why people believed otherwise beyond a brief mention; little analysis.",
+      "quotes": [
+        {
+          "text": "But the Face is just a natural landform discovered on Mars by NASA.",
+          "note": "thesis at end of first paragraph"
+        },
+        {
+          "text": "This proves that they found out the Face was not an alien monument.",
+          "note": "conclusion drawn from quote"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses direct quotations from the source with paragraph references (seven, ten, twelve). Evidence is mostly a chronological retelling of events and dates; quotes are inserted with little explanation. Some facts repeated in the conclusion.",
+      "quotes": [
+        {
+          "text": "On paragraph seven, the text states, \"snapped a picture ten times sharper than the original Viking photos....There was no alien monument after all.\"",
+          "note": "cited quote with paragraph number"
+        },
+        {
+          "text": "On paragraph twelve, the text states, \"What the picture actually shows is the Martian equivalent of a butte or mesa--landforms common around the American West.\"",
+          "note": "cited quote"
+        },
+        {
+          "text": "\"NASA's Viking 1 spacecraft was circling the planet, snapping photos of possible landing sites for its sister ship Viking 2, when it spotted the shadowy likeness of a human face.\"",
+          "note": "opening quote, no citation"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs: opening on discovery and thesis, two body paragraphs in chronological order, and a summary conclusion. Ideas progress by date. Some repetition of the discovery date and of the same claim. Transitions are simple (But, So).",
+      "quotes": [
+        {
+          "text": "But many people were still not satisfied so, on April 8, 2001, Mars Global Surveyor went to Mars for a second look.",
+          "note": "transition between body paragraphs"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Gives discovery date, spacecraft, a quote, and the thesis that the Face is a natural landform.",
+          "quotes": [
+            {
+              "text": "The Face was dicovered on May 24, 2001.",
+              "note": "first sentence"
+            },
+            {
+              "text": "But the Face is just a natural landform discovered on Mars by NASA.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Two body paragraphs each claim the Face is not an alien monument, supported by the 1998 and 2001 photos and quotes.",
+          "quotes": [
+            {
+              "text": "So, the Face that they found on Mars was just a natural landform after all.",
+              "note": "claim ending third paragraph"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No explicit counterclaim or rebuttal. Only a passing mention that many people believed it was an alien monument or were not satisfied.",
+          "quotes": [
+            {
+              "text": "We learned that many people believed it to be an alien monument, but it was not.",
+              "note": "only reference to opposing view"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph summarises dates and findings and restates the natural landform conclusion.",
+          "quotes": [
+            {
+              "text": "In the end, they found out that the Face was just a natural landform and not an alien monument.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly simple vocabulary with repeated words (Face, landform, alien monument, discovered). Sentences are mostly short and simple, with a few compound ones using But/so. Some awkward phrasing.",
+      "quotes": [
+        {
+          "text": "The Face got looked a second time, on April 8, 2001, but with the camera's absolute \"maximum resolution.\"",
+          "note": "awkward phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, repetitive vocabulary; some word-choice problems; a few source phrases borrowed.",
+          "quotes": [
+            {
+              "text": "Using evidences from the texts, we learned that the Face was discovered on May 24, 2001.",
+              "note": "word form issue and repetitive wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short declarative sentences; a few compound sentences beginning with But/So; repeated pattern 'On paragraph X, the text states'.",
+          "quotes": [
+            {
+              "text": "It was discovered by NASA's Viking 1 spacecraft.",
+              "note": "short simple sentence"
+            },
+            {
+              "text": "On paragraph ten, the text states, \"Malin's team captured an extraordinary photo using the camera's absolute maximum resolution.\"",
+              "note": "repeated sentence frame"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several errors in spelling, usage and grammar; meaning remains clear. Also inconsistent capitalisation of Face/face and comma placement.",
+      "quotes": [
+        {
+          "text": "The Face was dicovered on May 24, 2001.",
+          "note": "spelling"
+        }
+      ],
+      "count": 6,
+      "examples": [
+        {
+          "text": "dicovered",
+          "note": "spelling error"
+        },
+        {
+          "text": "Using evidences from the texts",
+          "note": "uncountable noun pluralised"
+        },
+        {
+          "text": "On paragraph seven",
+          "note": "preposition usage (In paragraph)"
+        },
+        {
+          "text": "The Face got looked a second time",
+          "note": "awkward passive/grammar"
+        },
+        {
+          "text": "took a picture of the face.",
+          "note": "inconsistent capitalisation of Face"
+        },
+        {
+          "text": "But many people were still not satisfied so, on April 8, 2001,",
+          "note": "comma placement before 'so'; sentence starts with But"
+        }
+      ]
+    }
+  }
+}

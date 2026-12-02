@@ -1,0 +1,184 @@
+{
+  "essay_id": "0f789a2",
+  "context": "Essay explicitly refers to and quotes the article \"Unmasking The Face Of Mars\", so the source-based rubric applies. Topic is whether the Face on Mars was created by aliens.",
+  "criteria": {
+    "position": {
+      "summary": "States clear position that the Face was not made by aliens, with three stated reasons (pictures, odd landforms, double checking). Addresses a counterpoint (conspiracy theorists, NASA budget) with speculative commentary. Some reasoning is loose, e.g. the claim that checking found no life on Mars, and the shadow analogy from childhood.",
+      "quotes": [
+        {
+          "text": "I do not believe that the \"Face\" was created by aliens.",
+          "note": "thesis"
+        },
+        {
+          "text": "How many times when we were all children did we think we saw someone when it was just a shadow? plenty of times and in this instance it is exactly the same.",
+          "note": "analogy reasoning"
+        },
+        {
+          "text": "this goes to show that there were no life forms ever there and that the face is simply landforms and shadows",
+          "note": "inference drawn from evidence"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws repeatedly on the article with direct quotes: 1976 Viking photo, 1998 and 2001 Global Surveyor images, butte/mesa comparison, pixel resolution, pop-icon and conspiracy passages. Quotes are introduced with phrases like 'it states in the article'. Some quotes are long and loosely linked to the claim; some paraphrase of article is imprecise.",
+      "quotes": [
+        {
+          "text": "What the picture actually shows is the Martian equivalent of a butte or messa-landforms common around the american west.",
+          "note": "article quote supporting landform claim"
+        },
+        {
+          "text": "Each pixel in 2001 image spans 1.56 meters compared to 43 meters per pixel in the best 1976 Viking photo",
+          "note": "article quote on resolution"
+        },
+        {
+          "text": "defenders of the NASA budget wish there was an ancient civilization on Mars.",
+          "note": "article quote used in counter discussion"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five-paragraph-style structure: introduction with thesis and three reasons, body paragraphs each tied to one reason, a paragraph on opposing view, and a closing restatement. Paragraphs begin with signposting phrases. A stray line break splits one paragraph, and the NASA budget discussion drifts from the main argument.",
+      "quotes": [
+        {
+          "text": "And lastly I do not believe that the \"Face\" on Mars was created by alien life form because",
+          "note": "transition to third reason"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with the controversy, states position and previews three reasons.",
+          "quotes": [
+            {
+              "text": "I say this because we have pictures proving so, landforms are known to form in odd ways, and we have double checked and there were no signs of alien life forms.",
+              "note": "preview of reasons"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims, each with its own paragraph and article quotes: pictures, landforms in odd shapes, repeated checking.",
+          "quotes": [
+            {
+              "text": "The \"Face\" was not created by aliens because we have pictures proving so.",
+              "note": "claim 1"
+            },
+            {
+              "text": "I do not believe that the \" Face \" was created by aliens because landfroms are known to form in odd ways.",
+              "note": "claim 2"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One paragraph raises the view that the Face is evidence of life and that NASA hides evidence, then responds with opinion about NASA and conspiracy theorists rather than a direct rebuttal.",
+          "quotes": [
+            {
+              "text": "However though, it states in the article that",
+              "note": "start of counter paragraph"
+            },
+            {
+              "text": "some people think that the face is a bona fide evidence of life on mars",
+              "note": "opposing view quoted"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates position and three reasons and says the information proves the theory.",
+          "quotes": [
+            {
+              "text": "I think that the information that i have presented you with would go to show and prove my theory right.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and conversational with some repetition of 'I do not believe' and 'checked'. Some informal or imprecise word choices. Sentences are mostly simple and compound, with several run-ons; a few questions and quotations add some variation.",
+      "quotes": [
+        {
+          "text": "It is not uncommon or odd that peopkle would want to belive that there is another life forms",
+          "note": "plain wording with errors"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday vocabulary, repeated phrases; occasional imprecise choices such as 'landforms are known to grow' and 'bona fide' taken from the source.",
+          "quotes": [
+            {
+              "text": "landforms are know to grow in all sorts of shapes and sizes",
+              "note": "imprecise word choice"
+            },
+            {
+              "text": "this sittuation at all",
+              "note": "general wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and long run-on sentences; one rhetorical question; many sentences begin with 'And' or 'I do not believe'.",
+          "quotes": [
+            {
+              "text": "How many times when we were all children did we think we saw someone when it was just a shadow?",
+              "note": "question form"
+            },
+            {
+              "text": "And it wouldn't surprise me actually if the budget defenders of NASA did wish that there was actualy life forms because NASA is having to dump more and more money",
+              "note": "long run-on sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, some capitalisation and spacing errors, subject-verb and word-usage errors, and run-on or comma-splice sentences. Meaning remains understandable.",
+      "quotes": [
+        {
+          "text": "Some belive it was from alien life form some do not.",
+          "note": "spelling, run-on"
+        },
+        {
+          "text": "it states in the article that",
+          "note": "lowercase sentence start"
+        },
+        {
+          "text": "To all of this is still say that",
+          "note": "wrong word"
+        }
+      ],
+      "count": 26,
+      "examples": [
+        {
+          "text": "belive",
+          "note": "spelling"
+        },
+        {
+          "text": "extroardinary",
+          "note": "spelling"
+        },
+        {
+          "text": "landfroms",
+          "note": "spelling"
+        },
+        {
+          "text": "sates",
+          "note": "spelling"
+        },
+        {
+          "text": "peopkle",
+          "note": "spelling"
+        },
+        {
+          "text": "aprt",
+          "note": "spelling"
+        },
+        {
+          "text": "into there office",
+          "note": "wrong homophone"
+        },
+        {
+          "text": "when they first saw a picture of this mysterious face is was the year 1976",
+          "note": "grammar"
+        }
+      ]
+    }
+  }
+}

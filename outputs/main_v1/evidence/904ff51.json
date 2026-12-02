@@ -1,0 +1,184 @@
+{
+  "essay_id": "904ff51",
+  "context": "Essay explicitly cites three source articles by title and author (Duffer, Selsky, Rosenthal), so the Source-Based rubric applies. Topic is limiting car usage.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance: use cars wisely, not stop entirely. Reasons: environment/smog, stress relief, money savings, technology replacing trips. Reasoning is mostly assertion and appeal; some questionable leaps (jobs will be available, talking virtually instead of visiting friends). Acknowledges the stance is moderate.",
+      "quotes": [
+        {
+          "text": "I'm not saying to completely stop using your vehicles",
+          "note": "qualifies position"
+        },
+        {
+          "text": "Why drive and pay for gas when you can get on the web? You'll be glad you did.",
+          "note": "rhetorical reasoning"
+        },
+        {
+          "text": "I'm sure there will be many jobs available.",
+          "note": "response to objection, unsupported"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on three named articles with some direct quotations and a paragraph reference for two. Uses Duffer's Paris smog/Beijing comparison, Selsky's Bogota Car-Free Day (a quoted resident and listed benefits), and Rosenthal/Sheller on internet and telecommuting. Source material is sometimes loosely tied to the claim; also adds personal observations about gas, insurance and social media without sources.",
+      "quotes": [
+        {
+          "text": "In 'Paris Bans Driving Due To Smog' by Robert Duffer, it informs of the enforcement France is taking to clean up it's polluted cities.",
+          "note": "source 1"
+        },
+        {
+          "text": "Carlos Arturo Plaza tells us, \"It's a good opportunity to take away stress and lower air polluton.\"",
+          "note": "quoted from source 2"
+        },
+        {
+          "text": "Selsky writes in paragraph 28 the benefits of this event.",
+          "note": "paragraph citation"
+        },
+        {
+          "text": "\"Internet makes telecommuting possible and allows people to feel more connected without driving to meet friends.\"",
+          "note": "quote from source 3"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Opens with an address to citizens and thesis, then body paragraphs on environment, stress, and money/technology, followed by a paragraph addressing counterarguments and concluding. Paragraphs are focused on one reason each, with some abrupt transitions and a closing that merges rebuttal and conclusion.",
+      "quotes": [
+        {
+          "text": "Now, many will be able to disagree with me saying that",
+          "note": "transition to counterclaims"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Direct address announcing the urgent message, stating the problem and warning about future consequences.",
+          "quotes": [
+            {
+              "text": "My fellow citizens, allow me to make an urgent announcement. Stop with the constant use of cars.",
+              "note": "opening and thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three body paragraphs each with a claim: smog and pollution, stress relief via car-free days, saving money with technology. Each paired with a source.",
+          "quotes": [
+            {
+              "text": "We're in a time where money is the top priority in our lives.",
+              "note": "start of third claim"
+            },
+            {
+              "text": "There's some of us who suffer from stress and anxiety.",
+              "note": "start of second claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Quotes two objections (long distances, privacy on buses) and a job-loss question; replies by restating moderate position and suggesting new jobs from developments like Bogota.",
+          "quotes": [
+            {
+              "text": "\"we need cars to drive long distances,\"",
+              "note": "counterclaim"
+            },
+            {
+              "text": "\"What about the people who work in car companies?\" Well, if we all followed what Bogota is doing",
+              "note": "counterclaim and rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final sentences are inside the counterclaim paragraph; restates need to reduce driving and paints a vision of smog and streets instead of parks.",
+          "quotes": [
+            {
+              "text": "We need to stop ourselves from driving too much in order to live to the fullest.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and conversational with some apt phrases. Sentences mix short declaratives, rhetorical questions, imperatives, and longer compound sentences; some awkward constructions. Informal tone with direct address.",
+      "quotes": [
+        {
+          "text": "Imagine going outside to see the beautiful sun, and instead open the door to cars delivering blinding \"smog.\"",
+          "note": "descriptive phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally plain, everyday words with occasional vivid phrasing; a few imprecise word choices.",
+          "quotes": [
+            {
+              "text": "we're able to connect more and more",
+              "note": "plain wording"
+            },
+            {
+              "text": "feel relieved, relaxed, and renewed",
+              "note": "alliterative phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short commands, questions, quoted speech and long sentences; some run-ons or comma splices.",
+          "quotes": [
+            {
+              "text": "Why drive and pay for gas when you can get on the web?",
+              "note": "question"
+            },
+            {
+              "text": "I'm not saying to completely stop using your vehicles, although we might see a larger change than expected, what I'm saying is to manage your car usage wisely.",
+              "note": "long comma-spliced sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Scattered errors in spelling, apostrophes, agreement, and word choice; meaning generally clear.",
+      "quotes": [
+        {
+          "text": "We live in aworld where",
+          "note": "missing space"
+        },
+        {
+          "text": "it's polluted cities",
+          "note": "its/it's"
+        }
+      ],
+      "count": 11,
+      "examples": [
+        {
+          "text": "We live in aworld where",
+          "note": "missing space"
+        },
+        {
+          "text": "clean up it's polluted cities",
+          "note": "its/it's"
+        },
+        {
+          "text": "lower air polluton",
+          "note": "spelling"
+        },
+        {
+          "text": "Bogota, Columbia",
+          "note": "spelling of Colombia"
+        },
+        {
+          "text": "going to a friends house",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "I rather pay and have my own privacy then be with twenty people",
+          "note": "then/than and missing would"
+        },
+        {
+          "text": "which is known as the most polluted cities in the world",
+          "note": "number agreement"
+        },
+        {
+          "text": "There's some of us",
+          "note": "agreement"
+        }
+      ]
+    }
+  }
+}

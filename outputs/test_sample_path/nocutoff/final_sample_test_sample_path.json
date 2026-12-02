@@ -1,0 +1,79 @@
+{
+  "run_id": "test_sample_path",
+  "config": "configs/test_sample_path.yaml",
+  "config_sha": "11638100f713d175a49ed63e2cd7b378a7d3a2cbc84f18a30010100309f2f9ac",
+  "mode": "rounds",
+  "K": 8,
+  "cutoff": null,
+  "csv_sha256": "aa6fa4f2fab8a69bc6114945be76ed9ea122d5d7ae0f36c34bd7c7bcd4bb0747",
+  "n_included": 48,
+  "n_excluded_started": 6,
+  "n_not_started": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:45+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 2,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:45+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 3,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:45+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 4,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:45+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 5,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:45+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 6,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:45+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 7,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:45+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 8,
+      "n": 6,
+      "complete": true,
+      "completion_ts": "2026-12-01T15:40:48+00:00",
+      "by_cutoff": true
+    },
+    {
+      "round": 9,
+      "n": 6,
+      "complete": false,
+      "completion_ts": null,
+      "by_cutoff": false
+    }
+  ],
+  "created": "2026-12-01T15:40:48+00:00",
+  "made_by": "src/12_close_sample.py"
+}

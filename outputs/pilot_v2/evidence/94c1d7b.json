@@ -1,0 +1,180 @@
+{
+  "essay_id": "94c1d7b",
+  "context": "Essay explicitly refers to source texts (Source 2, Source 3, a Freiburg article), so the source-based rubric applies. Essay is informal, partly summary of sources, and includes a personal anecdote.",
+  "criteria": {
+    "position": {
+      "summary": "Writer leans toward favouring car-free places ('kinda nicer') but gives no clear thesis. Notes a possible downside (long walks with groceries) and illustrates with a personal walk-to-lake anecdote. Reasoning is mostly reaction to each source; ends with enthusiastic opinion that the world will be cleaner.",
+      "quotes": [
+        {
+          "text": "In all honestly, I think is kinda nicer because therefor, you don't have much space taken up with the driveways, street signs and you get more exercise",
+          "note": "stated leaning and reasons"
+        },
+        {
+          "text": "But on the opposing side it could be bad if like the grocery store was on the other side of the town",
+          "note": "acknowledges downside"
+        },
+        {
+          "text": "This world will be so much cleaner before you know it!",
+          "note": "closing claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on three sources by label: a Freiburg article, Source 2 (Paris ban) and Source 3 (Bogota car-free day). Uses direct quotes, a 60 percent congestion statistic and a 7 million city detail, mostly paraphrased with commentary. Source references are loosely introduced; the first quote ends mid-sentence. Personal anecdote also used.",
+      "quotes": [
+        {
+          "text": "Congestion was down 60 percent after five-days of intensitying the 'smog'.\"",
+          "note": "statistic from Source 2"
+        },
+        {
+          "text": "It was the 3rd straight year cars have been banned with only buses and taxis permitted for the day without cars in this capital city of 7 million.",
+          "note": "quote from Source 3"
+        },
+        {
+          "text": "\"Street parking, driveways and home garages are generally forbidden in this experimental new district in the outskirts of Freiburg ,\" says",
+          "note": "quote left unattributed/incomplete"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Organised as a sequence of sections, one per source, with openers ('In Source 2,', 'In Source 3,'). No formal thesis, little transition between sections, and no separate conclusion; ends with a reaction to Source 3.",
+      "quotes": [
+        {
+          "text": "In Source 2,",
+          "note": "section opener"
+        },
+        {
+          "text": "In Source 3,",
+          "note": "section opener"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a title line and one short sentence about German car-free cities; no thesis statement.",
+          "quotes": [
+            {
+              "text": "In German, they have a car-free cities.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that car-free living is nicer, that the Paris ban helped clear pollution, and that Bogota's car-free day is good for the Earth. Each is supported briefly.",
+          "quotes": [
+            {
+              "text": "And i guess that worked because a couple paragraphs down it says",
+              "note": "claim about Paris"
+            },
+            {
+              "text": "I think that its amazing of how these people pacticipte in something that is doing well for the Earth",
+              "note": "claim about Bogota"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One counterpoint: walking long distances with groceries would be tiring, illustrated by a personal example. Not rebutted.",
+          "quotes": [
+            {
+              "text": "you had to walk all there and walk all the way back with all your stuff that you bought",
+              "note": "counterpoint"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "No distinct conclusion; final paragraph is a reaction to Source 3 with an optimistic closing remark.",
+          "quotes": [
+            {
+              "text": "This world will be so much cleaner before you know it!",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Informal, conversational register with colloquial words and some imprecise word choices. Sentences are mostly simple or run-on, with some long chained clauses and a few fragments.",
+      "quotes": [
+        {
+          "text": "I'm freaking proud, and think they did a good job and would be amazed of what would happen in a whole year!!",
+          "note": "colloquial"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, informal vocabulary ('kinda', 'freaking', 'nicer', 'like'); some misspelled or misused words ('therefor').",
+          "quotes": [
+            {
+              "text": "I think is kinda nicer",
+              "note": "informal"
+            },
+            {
+              "text": "If that happened in only five days, I'm freaking proud",
+              "note": "informal"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short fragments and long run-on sentences joined by 'and'; limited subordination beyond 'if' and 'because'.",
+          "quotes": [
+            {
+              "text": "If I started in the morning at lets just say 10am by the time I get there it would be like 2pm and if I go there and come right back I would be at high school at 7pm",
+              "note": "long run-on"
+            },
+            {
+              "text": "In Source 2,",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in agreement, spelling, punctuation, capitalisation and sentence completeness; meaning mostly still clear. Count is approximate.",
+      "quotes": [
+        {
+          "text": "In German, they have a car-free cities.",
+          "note": "agreement/usage"
+        },
+        {
+          "text": "enfoced a partial driving ban to clear to the air",
+          "note": "spelling, extra word"
+        }
+      ],
+      "count": 14,
+      "examples": [
+        {
+          "text": "In German, they have a car-free cities.",
+          "note": "agreement/usage"
+        },
+        {
+          "text": "In all honestly, I think is kinda nicer because therefor",
+          "note": "word form, missing 'it', spelling"
+        },
+        {
+          "text": "enfoced",
+          "note": "spelling"
+        },
+        {
+          "text": "to clear to the air",
+          "note": "extra word"
+        },
+        {
+          "text": "intensitying",
+          "note": "spelling"
+        },
+        {
+          "text": "pacticipte",
+          "note": "spelling"
+        },
+        {
+          "text": "lets just say",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "What I'm trying to say that it takes so much time",
+          "note": "incomplete structure"
+        }
+      ]
+    }
+  }
+}

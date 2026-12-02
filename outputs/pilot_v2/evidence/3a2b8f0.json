@@ -1,0 +1,172 @@
+{
+  "essay_id": "3a2b8f0",
+  "context": "Essay has one explicit reference to a source (\"As the passage says\"), so the Source-Based rubric appears to apply. No other source attribution is given. Mechanics count is approximate.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear position that the electoral college should be abolished for a popular vote, stated at the start and repeated. Reasons: unfairness, winner-take-all, population disparity, 2000 and 1960 elections. Briefly raises a run-off counterpoint and dismisses it. Some reasoning is unclear or inaccurate (e.g. California called a swing state).",
+      "quotes": [
+        {
+          "text": "The electoral college must go down!",
+          "note": "opening position"
+        },
+        {
+          "text": "Yes, the popular votes is a great and ideal way to vote but having electoral colleges will avoid run-off elections.",
+          "note": "acknowledges opposing point"
+        },
+        {
+          "text": "they only focus on the \"swing states\" like California",
+          "note": "questionable example"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses specific examples: 2000 campaign, Wyoming vs California populations and votes, 2000 election tally (271 to 266), Nixon in 1960. Some details are inaccurate or garbled. Source text is referenced only once, in the final paragraph, with no detail.",
+      "quotes": [
+        {
+          "text": "Al Gorereceived more individual votes that George W. Bush nation wide, but Bush wonthe election, receiving 271 electoral votes to Gore's 266.",
+          "note": "specific example"
+        },
+        {
+          "text": "Meaning the 500,000 voters in a state of Wyoming who wants the other president to win, only have one representative to cast that vote",
+          "note": "population comparison"
+        },
+        {
+          "text": "As the passage says, the argument against direct elections are spuriors at the best.",
+          "note": "only explicit source reference"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Six paragraphs: introduction with thesis, paragraphs on unfairness, population disparity, crises with examples, a run-off paragraph, and a conclusion. Ideas are mostly grouped by paragraph, with repetition of the thesis and the Wyoming point. Transitions are simple.",
+      "quotes": [
+        {
+          "text": "Not only that using this system is unfair to all, but this system of electoral votes don't compare to the population.",
+          "note": "paragraph transition"
+        },
+        {
+          "text": "Remember it is still one representative for the 500,000 people in Wyoming.",
+          "note": "repetition in conclusion"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with the thesis, then restates it several times, ending with a repeat of the thesis.",
+          "quotes": [
+            {
+              "text": "Therefore, the electoral college must go down and replaced by a system called the popular vote to determine the president of this great country.",
+              "note": "end of intro"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: system is unfair, winner-take-all neglects states, votes do not match population, popular vote avoids crises. Each supported with examples.",
+          "quotes": [
+            {
+              "text": "It is highly unfair because of the winner-take-all system in each state.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One counterclaim, that electoral votes avoid run-offs, is stated and answered in a sentence or two in the fifth paragraph.",
+          "quotes": [
+            {
+              "text": "However, they can fix this problem by eliminating the electoral votes process.",
+              "note": "rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates unfairness, winner-take-all and Wyoming points, cites the passage, and ends with a call to action.",
+          "quotes": [
+            {
+              "text": "Abolish the electoral system college once and for all!",
+              "note": "closing line"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly basic and repetitive (unfair, precise, great and ideal, crisis), with a few more advanced words (spurious, arguably, validated, precedent). Sentences are mostly simple or compound; some awkward or unclear constructions.",
+      "quotes": [
+        {
+          "text": "Having popular votes system will be arguably the best system to use for the election and towards the voting process.",
+          "note": "wordy, repetitive"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Repeated words and phrases; occasional word choice problems and some more advanced terms.",
+          "quotes": [
+            {
+              "text": "causing horrific crisis in the United States",
+              "note": "strong but imprecise word choice"
+            },
+            {
+              "text": "Popular vote is voted by citizens in which many people not including me should change",
+              "note": "unclear wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short declaratives, long sentences with embedded clauses, and fragments; several sentences are confusing or run-on.",
+          "quotes": [
+            {
+              "text": "Imagine having each and everyone's vote count instead of having someone to do it for you.",
+              "note": "imperative"
+            },
+            {
+              "text": "Yet these states didn't get to see a single campaign ad in the designated area.",
+              "note": "short sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: spelling, subject-verb agreement, missing spaces, apostrophes, missing words. Meaning is mostly recoverable. Count is approximate.",
+      "quotes": [
+        {
+          "text": "Al Gorereceived",
+          "note": "missing space"
+        }
+      ],
+      "count": 25,
+      "examples": [
+        {
+          "text": "The electoral college have messed up the voting system",
+          "note": "subject-verb agreement"
+        },
+        {
+          "text": "canidates",
+          "note": "spelling, repeated several times"
+        },
+        {
+          "text": "oppurtunity",
+          "note": "spelling"
+        },
+        {
+          "text": "couldv'e",
+          "note": "spelling/apostrophe, also wouldv'e"
+        },
+        {
+          "text": "bush wonthe election",
+          "note": "placeholder"
+        },
+        {
+          "text": "citezens",
+          "note": "spelling"
+        },
+        {
+          "text": "spuriors",
+          "note": "spelling"
+        },
+        {
+          "text": "The founding father have established this messed  up system in which it compromise",
+          "note": "agreement, double space"
+        }
+      ]
+    }
+  }
+}

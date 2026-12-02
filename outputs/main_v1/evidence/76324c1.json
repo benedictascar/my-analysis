@@ -1,0 +1,158 @@
+{
+  "essay_id": "76324c1",
+  "context": "Essay explicitly refers to the article \"Making Mona Lisa Smile\" and cites paragraph 3, so the Source-Based rubric applies. Essay is three short paragraphs; the third states the opinion and ends abruptly.",
+  "criteria": {
+    "position": {
+      "summary": "Opens with a rhetorical question and asks whether the technology is valuable for reading students' emotions in class. The stated opinion appears only in the last paragraph: it is not valuable. The only reason is that students might not like it. No further reasoning is developed.",
+      "quotes": [
+        {
+          "text": "My opinion on the technology to read th eemotional expressions of students in a classroom is not valuable.",
+          "note": "the stated position"
+        },
+        {
+          "text": "Studens might not like the idea of it.",
+          "note": "only reason given"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to the article by title and cites paragraph 3 with one quoted sentence. It also paraphrases the article on action units and Eckman's six basic emotions. The source material describes how the technology works. It is not used to support the position on classroom use.",
+      "quotes": [
+        {
+          "text": "In paragraph 3, the author states,\" The process begins when the computer constructs a 3-D computer model of the face; all 44 muscles must move human like.\"",
+          "note": "direct source quote"
+        },
+        {
+          "text": "The authour also mentions that Eckman has classified six basic emotions which include happiness, surprise, anger, disgust, fear, and sadness.",
+          "note": "source paraphrase"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs: an introduction with a hook and a question, a body paragraph summarising the article, and a short closing paragraph with the opinion. The body paragraph is description of the technology. There is no developed argument, no counterclaim and no formal conclusion.",
+      "quotes": [],
+      "parts": {
+        "introduction": {
+          "summary": "Starts with a rhetorical question, names the article and technology, and ends with a question about classroom value. The position is not stated here.",
+          "quotes": [
+            {
+              "text": "Here's the big question, do you really think this technology is valuable to read the emotional expressions of students in a classroom?",
+              "note": "closing question of the introduction"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "The one claim is that the technology is not valuable in classrooms, supported only by the idea that students might not like it. The body paragraph presents article facts, not claims.",
+          "quotes": [
+            {
+              "text": "Studens might not like the idea of it.",
+              "note": "sole supporting reason"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is raised or answered.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "There is no separate conclusion. The essay ends with the opinion statement and one reason in the final paragraph.",
+          "quotes": [
+            {
+              "text": "Studens might not like the idea of it. ",
+              "note": "final sentence of the essay"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and mostly everyday, with some terms taken from the source, such as action unit and Facial Action Coding System. Sentences are mostly simple or moderately compound, with some rhetorical questions. The final paragraph's sentences are short.",
+      "quotes": [
+        {
+          "text": "Well believe it or not, there is a computer that can identify your emotions.",
+          "note": "conversational phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain everyday wording plus source terms. Some imprecise word choices, such as 'examine you on how your feeling' and 'valuable to read'.",
+          "quotes": [
+            {
+              "text": "a computer that can examine you on how your feeling",
+              "note": "imprecise wording"
+            },
+            {
+              "text": "A movement of one or more muscle is called an \"action unit\".",
+              "note": "source term used"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Includes questions, a quoted sentence, and a list-bearing sentence, but many sentences are short and simple. The last paragraph has two short sentences.",
+          "quotes": [
+            {
+              "text": "Here's the big question, do you really think this technology is valuable to read the emotional expressions of students in a classroom?",
+              "note": "comma-spliced question"
+            },
+            {
+              "text": "Studens might not like the idea of it.",
+              "note": "short simple sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Errors include misspellings, a missing apostrophe or auxiliary, agreement and usage problems, and spacing around quotation marks. The meaning remains understandable.",
+      "quotes": [
+        {
+          "text": "th eemotional",
+          "note": "spacing/typo"
+        },
+        {
+          "text": "Studens",
+          "note": "misspelling"
+        },
+        {
+          "text": "authour",
+          "note": "misspelling"
+        }
+      ],
+      "count": 8,
+      "examples": [
+        {
+          "text": "examine you on how your feeling",
+          "note": "your/you're; grammar"
+        },
+        {
+          "text": "th eemotional",
+          "note": "spacing/typo"
+        },
+        {
+          "text": "Studens",
+          "note": "misspelling"
+        },
+        {
+          "text": "authour",
+          "note": "misspelling"
+        },
+        {
+          "text": "one or more muscle",
+          "note": "number agreement"
+        },
+        {
+          "text": "is not valuable",
+          "note": "opinion about technology, not a complete logical predicate"
+        },
+        {
+          "text": "Here's the big question, do you really",
+          "note": "comma splice"
+        },
+        {
+          "text": "\" Making Mona Lisa Smile\"",
+          "note": "stray space inside quotation"
+        }
+      ]
+    }
+  }
+}

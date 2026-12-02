@@ -1,0 +1,171 @@
+{
+  "essay_id": "cc266ee",
+  "context": "Essay refers explicitly to a reading (quotes it, cites paragraph 9), so the Source-Based rubric applies. Topic: using FACS technology to read students' emotional expressions in classrooms.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear position that FACS would be valuable for students. Reasons offered: learning about facial muscles and expressions, teachers seeing true feelings, and facial expressions helping produce emotions. Reasoning is mostly assertion and repetition; the link between the technology and the classroom benefit is stated more than explained.",
+      "quotes": [
+        {
+          "text": "Using technology like FACS would be a very valuable experience for students.",
+          "note": "thesis"
+        },
+        {
+          "text": "Calculating emotions is like math.",
+          "note": "brief analogy, not developed"
+        },
+        {
+          "text": "This evidence proves that this technology can be valuable in a classroom because if a student is sad that student can try to change how how they feel emotionally by producing facial expressions that are happy.",
+          "note": "inference drawn from source"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on the reading twice: a direct quote about universal expressions and a paraphrase of paragraph 9 on muscles helping produce emotion. Also paraphrases the reading on judging a friend's feeling. Source use is explicit but the quotes are applied in general terms; no other examples or outside evidence.",
+      "quotes": [
+        {
+          "text": "The reading states that \"The facial expressions for each emotion are universal\"",
+          "note": "direct quote from source"
+        },
+        {
+          "text": "In paragraph 9 of the reading it states that your facial muscles not only express emotions, but they help produce that emotion.",
+          "note": "cited paragraph"
+        },
+        {
+          "text": "The reading also states that you can probably tell how your friend is feeling based upon the look of their face.",
+          "note": "paraphrase"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Has a title, introduction, body paragraphs each on a related point, and a closing paragraph. Ideas stay on topic, but the benefit to students is restated across paragraphs. Transitions are limited. No opposing view is addressed.",
+      "quotes": [
+        {
+          "text": "Each person uses different facial expressions to convey an emotion.",
+          "note": "start of a body paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by stating technology can show how people feel, describes FACS, and ends with the thesis.",
+          "quotes": [
+            {
+              "text": "New software has been developed and it can help determine how people are feeling based upon their facial expression.",
+              "note": "context"
+            },
+            {
+              "text": "Using technology like FACS would be a very valuable experience for students.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: students learn about facial muscles and expressions; teachers can see real feelings; expressions help produce emotions; unfamiliar students gain understanding. Supported with source references.",
+          "quotes": [
+            {
+              "text": "Teachers could also benefit from this because then they could see how students are really feeling even if the student says they feel one way.",
+              "note": "claim"
+            },
+            {
+              "text": "This can also help some students who are unfamiliar with the topic become more familiar with it",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is stated or addressed.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Final paragraph adds a point about students with emotional problems, then closes with 'In conclusion' restating the thesis and reasons. A prior paragraph also begins with a restatement.",
+          "quotes": [
+            {
+              "text": "In conclusion, using the Facial Action Coding system would be a valuable learning experience for students because it can help them understand how expressions work and understand how others are feeling.",
+              "note": "restated thesis"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and repetitive, with 'valuable', 'facial expressions' and 'how ... feeling' recurring. Sentences are mostly simple or compound with some subordinate clauses; some are wordy or repetitive.",
+      "quotes": [
+        {
+          "text": "Using technology to show exactly how other people are feeling can be very valuable.",
+          "note": "typical plain wording"
+        },
+        {
+          "text": "This can also help them learn about facial expressions, how others are percieving their own facial expressions, and they can read each others facial expressions.",
+          "note": "list with uneven structure"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "General vocabulary, with repeated words (valuable, facial expressions, understand). Few specialised terms beyond FACS and 'muscles'.",
+          "quotes": [
+            {
+              "text": "FACS seems to be very promising for many different industries.",
+              "note": "general wording"
+            },
+            {
+              "text": "convey an emotion",
+              "note": "more precise phrase"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and complex sentences, with frequent 'This can...' openings. A few sentences have uneven or run-on structure.",
+          "quotes": [
+            {
+              "text": "If these muscles function correctly this can be a very good learning opportunity for students to learn about facial muscles.",
+              "note": "conditional sentence"
+            },
+            {
+              "text": "This can also help them learn about facial expressions, how others are percieving their own facial expressions, and they can read each others facial expressions.",
+              "note": "mixed list structure"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Errors found include spelling mistakes, a repeated word, missing apostrophes in 'each others', a missing comma after an introductory clause, and inconsistent capitalisation of the system name. Meaning remains clear throughout.",
+      "quotes": [
+        {
+          "text": "how how they feel",
+          "note": "repeated word"
+        }
+      ],
+      "count": 7,
+      "examples": [
+        {
+          "text": "percieving",
+          "note": "spelling"
+        },
+        {
+          "text": "differnt",
+          "note": "spelling"
+        },
+        {
+          "text": "how how they feel",
+          "note": "repeated word"
+        },
+        {
+          "text": "read each others facial expressions",
+          "note": "missing apostrophe, first instance"
+        },
+        {
+          "text": "how everyone within a classroom can read each others facial expressions",
+          "note": "missing apostrophe, second instance"
+        },
+        {
+          "text": "If these muscles function correctly this can be",
+          "note": "missing comma after introductory clause"
+        },
+        {
+          "text": "the Facial Action Coding system",
+          "note": "inconsistent capitalisation"
+        }
+      ]
+    }
+  }
+}

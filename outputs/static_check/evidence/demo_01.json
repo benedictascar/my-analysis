@@ -1,0 +1,18 @@
+{
+  "essay_id": "demo_01",
+  "context": "static check",
+  "criteria": {
+    "thesis": {
+      "summary": "static check placeholder",
+      "quotes": []
+    },
+    "reasoning_evidence": {
+      "summary": "static check placeholder",
+      "quotes": []
+    },
+    "clarity_conventions": {
+      "summary": "static check placeholder",
+      "quotes": []
+    }
+  }
+}

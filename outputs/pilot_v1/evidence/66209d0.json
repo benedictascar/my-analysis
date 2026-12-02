@@ -1,0 +1,184 @@
+{
+  "essay_id": "66209d0",
+  "context": "Essay does not refer to any source text or name a source, so the Independent Writing rubric applies. Topic appears to be a device that identifies human emotions (facial action coding system). Mechanics count is my tally of visible errors.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a stance that the emotion-reading device is interesting but unneeded and of little lasting value. Early on the stance is mixed (good and bad), and it settles on 'unneeded'. Reasoning uses personal scenarios and a prediction that it will go out of trend. Some hedging and a brief concession about use by leaders.",
+      "quotes": [
+        {
+          "text": "This is a cool invention but i view it as unneeded.",
+          "note": "final stance"
+        },
+        {
+          "text": "I honestly do not believe this device will really come in handy in every day life.",
+          "note": "main claim"
+        },
+        {
+          "text": "People will think it is great for a month or so until it goes out of trend and we replace it with the next new cool gadget.",
+          "note": "reasoning about novelty"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is used. Support is personal anecdote, hypothetical scenarios (friend asking what is wrong, school students) and speculation. Examples are general and undeveloped, with no specific facts or data.",
+      "quotes": [
+        {
+          "text": "many student are either sad from a break up or tired from lack of sleep",
+          "note": "school example"
+        },
+        {
+          "text": "you can use it for like people in higher power such as the president or the vice president to see exactly how they are feeling",
+          "note": "example of a possible use"
+        },
+        {
+          "text": "There are many times I look at my friends and i see something is wrong, ask them what is wrong but they say nothing.",
+          "note": "personal anecdote"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs: an intro with a personal anecdote and mixed view, a body paragraph that gives reasons and a concession, and a short conclusion restating the mixed or negative view. Little transition use apart from 'On the other hand' and 'Overall'. The conclusion repeats earlier points.",
+      "quotes": [
+        {
+          "text": "On the other hand i do see it to be a good thing",
+          "note": "transition to counterpoint"
+        },
+        {
+          "text": "Overall i just feel like it is something neat to try out but it will not be of too much value.",
+          "note": "summing up in body"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a personal observation about friends hiding emotions, then says the invention could be good or bad and is new.",
+          "quotes": [
+            {
+              "text": "I feel like in doing this and having something that can tell emotions is a good invention. I could also be a bad invention too.",
+              "note": "initial stance"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims that the device is not needed in daily life or school and that people will not use it long term. Claims are stated with brief support.",
+          "quotes": [
+            {
+              "text": "In school there is also no serious need for this system",
+              "note": "claim"
+            },
+            {
+              "text": "To me it is a great invention but people will not use it.",
+              "note": "claim in conclusion"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One brief counterpoint: it could be useful for leaders such as the president. It is not developed or rebutted explicitly.",
+          "quotes": [
+            {
+              "text": "On the other hand i do see it to be a good thing because you can use it for like people in higher power",
+              "note": "counterpoint"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Short final paragraph restates that the device is good and bad, that people will tire of it, and that it is unneeded.",
+          "quotes": [
+            {
+              "text": "Having something that can tell emotions is something good but it can also be something bad.",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and conversational, with some informal phrasing and repetition of 'invention' and 'cool'. Sentences are mostly simple or compound, with a few attempts at variation and a quoted dialogue and sarcastic aside.",
+      "quotes": [
+        {
+          "text": "it is a sticky situation as to if it is good or not",
+          "note": "idiomatic phrase"
+        },
+        {
+          "text": "Well actually do not answer that because i have a great facial action coding system that will tell me how you feel.",
+          "note": "sarcastic aside"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, informal word choice ('neat', 'cool gadget', 'like people'). Repeats 'good', 'bad', 'invention'. Occasional imprecise wording.",
+          "quotes": [
+            {
+              "text": "next new cool gadget",
+              "note": "informal"
+            },
+            {
+              "text": "people in higher power",
+              "note": "imprecise wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short simple sentences, with some compound and complex ones. Includes a quoted question and a run-on sentence.",
+          "quotes": [
+            {
+              "text": "I do not see someone talking to their friend and saying, \"what's wrong?\"",
+              "note": "embedded dialogue"
+            },
+            {
+              "text": "In school there is also no serious need for this system many student are either sad from a break up or tired from lack of sleep.",
+              "note": "run-on"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Recurring errors: lowercase 'i', missing apostrophe, spelling, wrong word, missing punctuation and run-on, subject-noun number. Meaning is mostly clear. Count is 10; 8 examples listed.",
+      "quotes": [
+        {
+          "text": "reguards",
+          "note": "spelling"
+        },
+        {
+          "text": "I could also be a bad invention too.",
+          "note": "wrong word (could/It)"
+        }
+      ],
+      "count": 10,
+      "examples": [
+        {
+          "text": "i see something is wrong",
+          "note": "lowercase i"
+        },
+        {
+          "text": "I could also be a bad invention too.",
+          "note": "wrong pronoun, likely 'It'"
+        },
+        {
+          "text": "someones emotion",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "because i have a great",
+          "note": "lowercase i"
+        },
+        {
+          "text": "no serious need for this system many student are",
+          "note": "run-on and number agreement"
+        },
+        {
+          "text": "reguards",
+          "note": "spelling"
+        },
+        {
+          "text": "On the other hand i do see",
+          "note": "lowercase i"
+        },
+        {
+          "text": "When it comes to a device that identifies human emotions it is a sticky situation",
+          "note": "missing comma after intro clause"
+        }
+      ]
+    }
+  }
+}

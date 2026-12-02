@@ -1,0 +1,191 @@
+{
+  "essay_id": "2cd0e7d",
+  "context": "Essay refers to a source text by paragraph number (paragraphs 5, 6, 7) and quotes it, so the Source-Based rubric applies. Topic: Luke Bomberger as a Seagoing Cowboy.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a positive stance that joining the Seagoing Cowboys program was a good idea for Luke. Reasoning is mostly assertion and retelling, with some personal opinion. Claims about what Luke's point of view would tell are speculative. Some statements are loosely connected to the stance.",
+      "quotes": [
+        {
+          "text": "I think it was a great idea to join the program because, you could tell your grandchildren about all the things you have seen and done.",
+          "note": "explicit opinion with reason"
+        },
+        {
+          "text": "Luke point of veiw would probably tell more about what he saw during the trip and what he did.",
+          "note": "speculation about point of view"
+        },
+        {
+          "text": "Luke is very talented for having this job because you have to feed the animals about three times aday and keep them alive.",
+          "note": "reasoned claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to source paragraph numbers three times and includes two short direct quotes from Luke. Other details (cracked ribs, nine trips, feeding animals, sports in free time, visitors) are paraphrased from the source. Some inferences, such as the friend and two jobs, go beyond the quotes. Explanation of how quotes support the position is limited.",
+      "quotes": [
+        {
+          "text": "as you can tell on paragraph 5 he said, \"Besides helping people,I had the side benefit of seeing Europe and China.\"",
+          "note": "direct quote with paragraph reference"
+        },
+        {
+          "text": "he has went threw the route nine time as you see on paragraph 6",
+          "note": "source detail with reference"
+        },
+        {
+          "text": "He was very happy to get this job beause he said, \" I'm grateful for the opportunity.\"",
+          "note": "second direct quote"
+        },
+        {
+          "text": "He worked so much he got hurt and craked his ribs.",
+          "note": "paraphrased source detail"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs, roughly following Luke's experience, his abilities and his point of view. Opens with a statement about Luke becoming a Seagoing Cowboy and closes with a sentence about making history. Ideas drift within paragraphs and move between topics with few transitions. No counterclaims.",
+      "quotes": [
+        {
+          "text": "Luke's point of view would also tell how fun it was to work there",
+          "note": "start of third paragraph, links to previous one"
+        },
+        {
+          "text": "Therefore he had to stay at home to get better.",
+          "note": "transition word used loosely"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "No separate introduction or thesis. First paragraph begins with a statement about Luke becoming a Seagoing Cowboy and moves straight into details.",
+          "quotes": [
+            {
+              "text": "When Luke was a little town boy he made a huge inprovment by becoming a\n\nSeagoing Cowboy.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that the program was a great experience, that Luke is talented and the best, and that the job was fun and made history. Each is supported with brief details or source references.",
+          "quotes": [
+            {
+              "text": "Luke is also the best there because he has went threw the route nine time as you see on paragraph 6.",
+              "note": "claim with support"
+            },
+            {
+              "text": "Luke's point of view would also tell how fun it was to work there and he would convince you that it is a realy good job.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or opposing views are raised. The only negative detail is the injury, which is not treated as a counterargument.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "No distinct concluding paragraph. The last sentence restates that Luke made history, after praise of his skill.",
+          "quotes": [
+            {
+              "text": "That is how Luke Bomberger made history in America.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is simple and conversational with repeated words such as great, so, very and really. There are some informal phrases. Sentences are mostly simple or compound, with several joined by because. A few longer sentences run on.",
+      "quotes": [
+        {
+          "text": "Its also so cool how they played sports when they had free time to take the time away.",
+          "note": "informal, awkward phrasing"
+        },
+        {
+          "text": "It opened up Lukes world up when he got the job.",
+          "note": "repeated word and awkward phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, informal word choice with some misused or awkward expressions and repeated intensifiers.",
+          "quotes": [
+            {
+              "text": "Luke is very talented for having this job",
+              "note": "basic wording"
+            },
+            {
+              "text": "to live on all the history he made",
+              "note": "unclear word choice"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly simple and compound sentences of similar pattern, with some subordinate clauses starting with because. One long run-on sentence. Few varied openings and one exclamation.",
+          "quotes": [
+            {
+              "text": "Its amazing how he can get all those animals and pick them up on the boat and take them across the country and drop them off.",
+              "note": "long chained sentence"
+            },
+            {
+              "text": "He was realy good at his job to do that!",
+              "note": "short sentence with exclamation"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, missing apostrophes, agreement and tense errors, and some punctuation problems. Meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "he has went threw the route nine time",
+          "note": "verb form, wrong word, plural"
+        },
+        {
+          "text": "Luke point of veiw",
+          "note": "missing possessive, spelling"
+        },
+        {
+          "text": "You can state this information on paraghraph 6 and 7.",
+          "note": "spelling"
+        },
+        {
+          "text": "Its also so cool",
+          "note": "missing apostrophe"
+        }
+      ],
+      "count": 20,
+      "examples": [
+        {
+          "text": "inprovment",
+          "note": "spelling"
+        },
+        {
+          "text": "experince",
+          "note": "spelling"
+        },
+        {
+          "text": "greatful",
+          "note": "spelling"
+        },
+        {
+          "text": "has went threw",
+          "note": "verb form and wrong word"
+        },
+        {
+          "text": "nine time",
+          "note": "plural"
+        },
+        {
+          "text": "aday",
+          "note": "spelling"
+        },
+        {
+          "text": "craked",
+          "note": "spelling"
+        },
+        {
+          "text": "familys",
+          "note": "spelling plural"
+        }
+      ]
+    }
+  }
+}

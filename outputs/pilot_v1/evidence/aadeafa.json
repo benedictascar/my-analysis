@@ -1,0 +1,167 @@
+{
+  "essay_id": "aadeafa",
+  "context": "No source text is named or referred to, so the Independent rubric applies. The essay is two paragraphs; the second ends in a long run of trailing spaces. Mechanics count is an approximate tally of distinct errors.",
+  "criteria": {
+    "position": {
+      "summary": "States a position that the Electoral College works. Reasoning is that it has lasted so long it must work, and that without it there would be chaos. Little further analysis. The second paragraph restates the claim and shifts into factual description.",
+      "quotes": [
+        {
+          "text": "In my point of view I think that it does because it gives certain reasons to show it does",
+          "note": "position statement with circular reason"
+        },
+        {
+          "text": "if it didnt work the would've changed it a long time ago",
+          "note": "longevity argument"
+        },
+        {
+          "text": "then it wouldve been total chaos",
+          "note": "unexplained claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is cited. Support consists of general factual statements about the Electoral College: its origin as a compromise and the 23rd Amendment allocating electors to D.C. The D.C. fact is not tied to the claim. No examples or specific reasons for why it works.",
+      "quotes": [
+        {
+          "text": "The founding fathers establised it in the consitution as a compromise between election of the president by a vote in Congress and election of the president by a popular vote of qualified citizens.",
+          "note": "background fact"
+        },
+        {
+          "text": "under the 23rd Amendment of the Constitution, the District of Columbia is allocated 3 electors and treated like a state",
+          "note": "fact loosely connected to the claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Two paragraphs. The introduction gives a position and background. The body paragraph restates the claim in a garbled opening, then lists loosely connected points. No counterclaims and no formal conclusion. Ends on a note about D.C. wording.",
+      "quotes": [
+        {
+          "text": "For This Reason, in the discussion the word state also refers to the District of Columbia.",
+          "note": "final sentence, no conclusion"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "The first paragraph names the topic, states a position, and gives a background sentence on the founding compromise.",
+          "quotes": [
+            {
+              "text": "In this essay of the Electoral College it is questioning to see if the Electoral College realy works.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "One main claim, that it works because it is faster, easier and better. It is supported by assertion and a fact about electors.",
+          "quotes": [
+            {
+              "text": "with The Electoral College it is way easier and faster and is a better process",
+              "note": "main supporting claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or opposing views are mentioned.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "No separate concluding paragraph or summary. The essay ends with a sentence about the word state including D.C.",
+          "quotes": [
+            {
+              "text": "For This Reason, in the discussion the word state also refers to the District of Columbia.",
+              "note": "last sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive, with the phrase the Electoral College repeated often. Some word choice is incorrect. Sentences are mostly long, run-on and joined with and or because. Little variation, with some faulty constructions.",
+      "quotes": [
+        {
+          "text": "it is questioning to see if the Electoral College realy works",
+          "note": "awkward word choice"
+        },
+        {
+          "text": "because it process consists of the selection of the electors",
+          "note": "faulty construction"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, repetitive vocabulary. A few formal terms are copied from background facts, such as allocated, compromise and qualified citizens. Some wrong word forms.",
+          "quotes": [
+            {
+              "text": "total chaos",
+              "note": "informal phrase"
+            },
+            {
+              "text": "allocated 3 electors",
+              "note": "formal term"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly long, loosely joined sentences using and and because. A few short declaratives. The syntax is faulty in places.",
+          "quotes": [
+            {
+              "text": "The Electoral College is a process , not a place.",
+              "note": "short sentence"
+            },
+            {
+              "text": "The Electoral College helps pick the president and vice president and if didnt have that then it wouldve been total chaos",
+              "note": "run-on with missing subject"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: misspellings, missing apostrophes, wrong words, repeated phrases, inconsistent capitalisation, comma and spacing problems, and missing subjects. Meaning is mostly understandable.",
+      "quotes": [
+        {
+          "text": "The founding fathers establised it in the consitution",
+          "note": "two misspellings"
+        },
+        {
+          "text": "One of the reasons i think that the Electoral College actually works is because The Electoral College works is because it process consists",
+          "note": "duplicated clause, lowercase i"
+        }
+      ],
+      "count": 15,
+      "examples": [
+        {
+          "text": "realy",
+          "note": "spelling"
+        },
+        {
+          "text": "didnt",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "the would've changed",
+          "note": "wrong word, they"
+        },
+        {
+          "text": "it work and thats why",
+          "note": "agreement and apostrophe"
+        },
+        {
+          "text": "establised",
+          "note": "spelling"
+        },
+        {
+          "text": "consitution",
+          "note": "spelling"
+        },
+        {
+          "text": "wouldve",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "if didnt have that",
+          "note": "missing subject"
+        }
+      ]
+    }
+  }
+}

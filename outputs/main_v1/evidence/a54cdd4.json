@@ -1,0 +1,171 @@
+{
+  "essay_id": "a54cdd4",
+  "context": "The essay never explicitly cites or names a source text, though it names people (Prof. Huang, Prof. Sebe, Eckman) and gives facts about FACS that look drawn from one. No explicit reference to a source, so the Independent rubric may apply.",
+  "criteria": {
+    "position": {
+      "summary": "States support for FACS technology in one sentence. Reasons are classroom personalization, help for students who have trouble focusing, and animation. Reasoning is brief and hedged ('could potentially', 'possibly'). No alternative views are considered. The first two paragraphs describe the technology rather than argue.",
+      "quotes": [
+        {
+          "text": "I am for this technology becuase I think that it could help our students fully understand the material better.",
+          "note": "stated position"
+        },
+        {
+          "text": "The Facial Action Coding System could potentially modify the lesson to make it easier.",
+          "note": "hedged reasoning"
+        },
+        {
+          "text": "FACS can do so much more for the technological world, making it useful in many different aspects.",
+          "note": "general closing claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Gives factual details about FACS (creators, six emotions, 3-D face model, a muscle). Names the researchers but gives no explicit citation of a source text. Support for the position consists of general assertions with no specific examples. One reference to a prediction by Dr. Huang about animation.",
+      "quotes": [
+        {
+          "text": "Eckman, the creator of FACS, organized six different emotions for the system to recognize.",
+          "note": "factual detail, apparently from a source"
+        },
+        {
+          "text": "Dr. Huang predicts that it could make computer-animated faces more expressive; this would be helpful for video surgery.",
+          "note": "attributed prediction"
+        },
+        {
+          "text": "Every student learns differently, and that can make lessons more challenging for some more than others.",
+          "note": "general reasoning, no example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four short paragraphs. The first two describe FACS, the third explains how it works, and the final paragraph gives the opinion and reasons. There are few transitions. Focus drifts from description to opinion late in the essay. It ends without a separate conclusion.",
+      "quotes": [
+        {
+          "text": "I also think that this type of technology is important for students that have trouble focusing.",
+          "note": "additive transition"
+        },
+        {
+          "text": "It could also help the world of animation.",
+          "note": "added point"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by defining FACS and saying it has promising applications. It does not state a position.",
+          "quotes": [
+            {
+              "text": "The Facial Action Coding System, or better known as FACS, is a new technological advancement that can detect how a person is feeling.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims in the last paragraph are that FACS could help students understand, help students who have trouble focusing, and help animation. Each is stated in a sentence or two without elaboration.",
+          "quotes": [
+            {
+              "text": "I also think that this type of technology is important for students that have trouble focusing.",
+              "note": "claim"
+            },
+            {
+              "text": "It could also help the world of animation.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or opposing views are given.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "No distinct conclusion paragraph. The last sentence broadly restates the technology's usefulness.",
+          "quotes": [
+            {
+              "text": "FACS can do so much more for the technological world, making it useful in many different aspects.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and general ('different things', 'so much more', 'many different aspects') with some technical terms (orbicularis oris, 3-D model). Sentences are mostly simple or compound. Semicolons join clauses in several places.",
+      "quotes": [
+        {
+          "text": "It holds promising applications for a variety of different things.",
+          "note": "general wording"
+        },
+        {
+          "text": "It recognizes the muscles in the face and compares them to a neutral face; this is how the system can tell if you are feeling happy or sad.",
+          "note": "semicolon-joined compound"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly general words, with repetition of 'different' and 'could potentially'. Some topic terms appear.",
+          "quotes": [
+            {
+              "text": "identifies muscles such as, the orbicularis oris, which tightens your lips to show anger",
+              "note": "technical term"
+            },
+            {
+              "text": "a variety of different things",
+              "note": "vague wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short simple sentences and semicolon-linked clauses. Sentence openings are fairly repetitive. One fragment-like sentence.",
+          "quotes": [
+            {
+              "text": "The system could potentially make the lesson more exciting; this would possibly help the student focus better.",
+              "note": "semicolon structure"
+            },
+            {
+              "text": "The Facial Action Coding System is a very complex.",
+              "note": "incomplete sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several errors: a misspelling, an incomplete predicate, unneeded commas after 'are' and 'such as', an awkward 'or better known as', and a spelling of 'Eckman'. Meaning stays clear.",
+      "quotes": [
+        {
+          "text": "I am for this technology becuase I think",
+          "note": "spelling"
+        },
+        {
+          "text": "The Facial Action Coding System is a very complex.",
+          "note": "missing word"
+        }
+      ],
+      "count": 6,
+      "examples": [
+        {
+          "text": "becuase",
+          "note": "misspelling"
+        },
+        {
+          "text": "is a very complex.",
+          "note": "incomplete predicate"
+        },
+        {
+          "text": "These feelings are, happiness",
+          "note": "unneeded comma"
+        },
+        {
+          "text": "muscles such as, the orbicularis oris",
+          "note": "unneeded comma"
+        },
+        {
+          "text": "or better known as FACS",
+          "note": "usage"
+        },
+        {
+          "text": "Eckman",
+          "note": "likely misspelled name"
+        }
+      ]
+    }
+  }
+}

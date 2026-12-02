@@ -1,0 +1,200 @@
+{
+  "essay_id": "b567018",
+  "context": "No source text is mentioned or referred to, so the Independent rubric applies. The essay argues for popular vote over the Electoral College.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance for popular vote over the Electoral College. Reasoning is asserted and repetitive: claims the Electoral College removes the right to vote and makes voting pointless, without explaining how electors work or considering alternatives. Relies on 'I think' statements.",
+      "quotes": [
+        {
+          "text": "I think voting should be by popular vote because it lets the citizens choose who they want there leader to be.",
+          "note": "stated position with brief reason"
+        },
+        {
+          "text": "Your basically voting for nothing because the Electoral College is basically the vote that counts twords the election.",
+          "note": "reasoning about why votes do not matter"
+        },
+        {
+          "text": "This should be a real democracy and let the people vote.",
+          "note": "appeal to democracy"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source texts are used. The only factual content is that the Electoral College is 538 people who vote for president, plus a personal anecdote about learning of it in seventh grade. Support is general assertion and rhetorical questions; no specific examples.",
+      "quotes": [
+        {
+          "text": "it's a group of 538 people who vote for the next president of the United States",
+          "note": "only concrete fact"
+        },
+        {
+          "text": "I didn't know what it was or what it did until the seventh grade.",
+          "note": "personal anecdote"
+        },
+        {
+          "text": "Whats the point in wasting our time to vote if it doesent even count.",
+          "note": "rhetorical question as support"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five short paragraphs: hook and thesis, three body paragraphs opened by 'First of all', 'Another thing', 'Finally', and a conclusion restating the position. Body ideas overlap (voting does not count). No counterclaim is addressed.",
+      "quotes": [
+        {
+          "text": "First of all I think it removes our voting right as an American citizen.",
+          "note": "first body paragraph opener"
+        },
+        {
+          "text": "Finally I think If we could choose the president it would be better becuse the people would get what they want.",
+          "note": "third body paragraph opener"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a question to the reader, a personal anecdote, a definition of the Electoral College, and a thesis against it.",
+          "quotes": [
+            {
+              "text": "Do you know what the electoral college is?",
+              "note": "opening hook"
+            },
+            {
+              "text": "But I don't think we should vote for a president like this.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims: Electoral College removes citizens' voting right; voting is pointless if the Electoral College counts; popular vote lets the people choose and gives a real democracy.",
+          "quotes": [
+            {
+              "text": "First of all I think it removes our voting right as an American citizen.",
+              "note": "claim 1"
+            },
+            {
+              "text": "I thi9nk voting should be by popular vote because it lets the citizens choose who they want there leader to be.",
+              "note": "claim 2"
+            },
+            {
+              "text": "If they dont get to choose there leader than there is no point in doing this stuff at all.",
+              "note": "claim 3 support"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No opposing view or rebuttal is presented. The essay only poses rhetorical questions voiced for the reader that lead to its own answer.",
+          "quotes": [
+            {
+              "text": "Some of you are probably asking yourselfe, \"how does this remove your right to vote?\"",
+              "note": "anticipated question, not an opposing argument"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates preference for popular vote and calls for keeping voting rights.",
+          "quotes": [
+            {
+              "text": "In general I think voting should be by popular choice and not by the electoral college.",
+              "note": "restated position"
+            },
+            {
+              "text": "we need to vote for our leaders and keep our rights to vote in this country.",
+              "note": "closing appeal"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is simple and conversational, with repeated words ('basically', 'vote', 'think'). Some word choice errors (there/their, than/then). Sentences are mostly short simple or compound, with several starting 'I think'; some use of direct address and rhetorical questions.",
+      "quotes": [
+        {
+          "text": "Well you see if the Electoral college votes and whoever they vote for wins.",
+          "note": "conversational, incomplete sentence"
+        },
+        {
+          "text": "Let me tell what I think it should be.",
+          "note": "simple, awkward phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, informal vocabulary; repetition of 'basically' and 'vote'; confusions like there/their and than/then; 'democracy' and 'popular vote' are the most specific terms.",
+          "quotes": [
+            {
+              "text": "Your basically voting for nothing because the Electoral College is basically the vote",
+              "note": "repeated 'basically'"
+            },
+            {
+              "text": "This should be a real democracy and let the people vote.",
+              "note": "more specific term"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short declaratives, many beginning with 'I think'. Some variety through questions, a quoted question, and subordinate 'because' and 'if' clauses; one fragment.",
+          "quotes": [
+            {
+              "text": "Do you know what the electoral college is?",
+              "note": "question form"
+            },
+            {
+              "text": "Well you see if the Electoral college votes and whoever they vote for wins.",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: misspellings, homophone confusions, missing punctuation and a fragment. Meaning is generally still clear. Count is approximate.",
+      "quotes": [
+        {
+          "text": "Now your wondering, why dosent this guy like the way voting is set up?",
+          "note": "your/you're; spelling"
+        },
+        {
+          "text": "Some of you are probably asking yourselfe",
+          "note": "spelling"
+        },
+        {
+          "text": "I thi9nk voting should be by popular vote",
+          "note": "typo"
+        }
+      ],
+      "count": 16,
+      "examples": [
+        {
+          "text": "dosent",
+          "note": "spelling"
+        },
+        {
+          "text": "yourselfe",
+          "note": "spelling"
+        },
+        {
+          "text": "twords",
+          "note": "spelling"
+        },
+        {
+          "text": "doesent",
+          "note": "spelling"
+        },
+        {
+          "text": "thi9nk",
+          "note": "typo"
+        },
+        {
+          "text": "becuse",
+          "note": "spelling"
+        },
+        {
+          "text": "want there leader",
+          "note": "there/their"
+        },
+        {
+          "text": "If they dont get to choose there leader than there is no point",
+          "note": "missing apostrophe, there/their, than/then"
+        }
+      ]
+    }
+  }
+}

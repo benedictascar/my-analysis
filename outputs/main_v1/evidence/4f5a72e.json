@@ -1,0 +1,204 @@
+{
+  "essay_id": "4f5a72e",
+  "context": "Essay twice cites 'the text' with direct quotations, so it refers explicitly to a source text; the Source-Based rubric applies. Topic: computers reading students' emotional expressions in class. Five paragraphs, opposed to the technology.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance against using computers to read students' emotions, stated in the first and last paragraphs. Reasons include privacy, work being tedious regardless, teachers should do this, possible malfunction or false readings, and technology not yet advanced enough. Some reasoning is loose or unclear, and the opening sentence is unfinished.",
+      "quotes": [
+        {
+          "text": "Using computers to read students' emotional expressions should not be used.",
+          "note": "thesis in the first paragraph"
+        },
+        {
+          "text": "What if this type of technology malfunctions? What if a student does not really feel the way the computer is saying it does?",
+          "note": "rhetorical questions raising possible problems"
+        },
+        {
+          "text": "Consequently, the use of this technology has no classroom value.",
+          "note": "restated position in the conclusion"
+        },
+        {
+          "text": "Being angry can only be helped by something you like and I'm sure you would not like to be doing math homework made fun.",
+          "note": "example of reasoning that is hard to follow"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Two direct quotations from the source text, each introduced with 'According to the text'. Each is followed by a brief comment, one of which is sarcastic. Other support is general opinion, rhetorical questions and hypothetical scenarios, with no specific facts or examples beyond the two quotes.",
+      "quotes": [
+        {
+          "text": "According to the text, \"For instance, you can probably tell how a friend is feeling simply by the look on her face.\"",
+          "note": "first source quote"
+        },
+        {
+          "text": "In that case we really don't need any help to tell how a fellow friend or student is feeling.",
+          "note": "comment on the first quote"
+        },
+        {
+          "text": "According to the text, \"...it could modify the lesson, like an effective human instructor.\"",
+          "note": "second source quote"
+        },
+        {
+          "text": "If teachers would only work on being 'effective' then we wouldn't all of these shenanigans.",
+          "note": "comment on the second quote"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs, each on a loosely separate point: thesis and privacy, education's purpose and teachers, students left alone, school positivity and malfunction, conclusion. Few transitions apart from 'Consequently'. Some sentences within paragraphs do not clearly follow from each other.",
+      "quotes": [
+        {
+          "text": "Sometimes students are best left to themselves.",
+          "note": "start of the third paragraph, with no transition"
+        },
+        {
+          "text": "Students should be surrounded by positivity when they come to school.",
+          "note": "start of the fourth paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with an unfinished sentence about computers adapting to emotion, then gives reasons and a thesis statement at the end of the paragraph.",
+          "quotes": [
+            {
+              "text": "While having a computer adapt to your emotional state, whether it be bored and change to some activity that's more fun.",
+              "note": "opening, grammatically incomplete"
+            },
+            {
+              "text": "Using computers to read students' emotional expressions should not be used.",
+              "note": "thesis at end of the paragraph"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims in the body paragraphs: work is still required whatever the mood, teachers should handle classroom energy, knowing feelings is invasive, the technology might malfunction or accuse students, and it is not proven.",
+          "quotes": [
+            {
+              "text": "Teachers should work on the energy in their classrooms; therefore, getting better results out students.",
+              "note": "claim about teachers"
+            },
+            {
+              "text": "Knowing everything about how they are feeling and when could feel pretty invading.",
+              "note": "privacy claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Brief acknowledgments of the opposing view appear within sentences, without extended rebuttal.",
+          "quotes": [
+            {
+              "text": "Although a computer being able to adapt to a students emotion would be cool, is that technology really neccassary?",
+              "note": "concession followed by a question"
+            },
+            {
+              "text": "the use of this technology could help students' focus, but at the end of the day the work is still inevitable.",
+              "note": "concession then dismissal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "The last paragraph restates the stance, says a computer cannot replace a teacher, and ends with a statement that technology still has far to go.",
+          "quotes": [
+            {
+              "text": "As a substitute for a teacher, this technology could never be as useful as a teacher who can fully comprehend what a student is having trouble with.",
+              "note": "main conclusion point"
+            },
+            {
+              "text": "Although technology seems to be very ahead of its time, we still have a long way to go.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Mostly plain, conversational vocabulary with a few informal or loosely used words ('cool', 'shenanigans', 'invading'). Sentences are a mix of simple, compound and some complex ones, with rhetorical questions; a few are awkward or unfinished.",
+      "quotes": [
+        {
+          "text": "Knowing everything about how they are feeling and when could feel pretty invading.",
+          "note": "informal wording"
+        },
+        {
+          "text": "That would be almost like stripping away ones privacy and individualism.",
+          "note": "more figurative phrase"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally everyday words, with a few informal or misused choices and some more precise terms.",
+          "quotes": [
+            {
+              "text": "If teachers would only work on being 'effective' then we wouldn't all of these shenanigans.",
+              "note": "informal word"
+            },
+            {
+              "text": "stripping away ones privacy and individualism",
+              "note": "more precise wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Uses questions, a semicolon, concessive 'Although' clauses, and short plain sentences. A comma splice and an incomplete opening sentence appear.",
+          "quotes": [
+            {
+              "text": "Even if we could know exactly what a student was feeling, are we sure we would want to know?",
+              "note": "complex sentence combined with a question"
+            },
+            {
+              "text": "Teachers should work on the energy in their classrooms; therefore, getting better results out students.",
+              "note": "semicolon, with a fragment after it"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several errors in grammar, usage and spelling, including an incomplete sentence, missing words, a missing apostrophe, a misspelling and a comma splice. Meaning is mostly understandable.",
+      "quotes": [
+        {
+          "text": "is that technology really neccassary?",
+          "note": "misspelling"
+        },
+        {
+          "text": "then we wouldn't all of these shenanigans",
+          "note": "missing verb"
+        }
+      ],
+      "count": 8,
+      "examples": [
+        {
+          "text": "While having a computer adapt to your emotional state, whether it be bored and change to some activity that's more fun.",
+          "note": "sentence fragment"
+        },
+        {
+          "text": "getting better results out students",
+          "note": "missing word 'of'; fragment"
+        },
+        {
+          "text": "then we wouldn't all of these shenanigans",
+          "note": "missing verb 'have'"
+        },
+        {
+          "text": "stripping away ones privacy",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "a students emotion",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "neccassary",
+          "note": "misspelling"
+        },
+        {
+          "text": "The purpose of education is not to be more fun than productive, the use of this technology could help students' focus",
+          "note": "comma splice"
+        },
+        {
+          "text": "Coming to school should not feel like we're being read ourselves as if we were an assignment.",
+          "note": "awkward or incorrect usage"
+        }
+      ]
+    }
+  }
+}

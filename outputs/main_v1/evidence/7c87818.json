@@ -1,0 +1,180 @@
+{
+  "essay_id": "7c87818",
+  "context": "Essay explicitly refers to a source ('The article stated') and quotes it, so the Source-Based rubric applies. Topic: computer systems reading students' facial emotions in schools.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance against emotion-reading computers in schools, stated in the introduction and restated at the end. Reasons: privacy, threat to teacher-student connection, laziness of adults. Acknowledges a counterargument about counselors and responds. Some reasoning is repetitive, and one passage calls the technology 'incredible' before opposing it.",
+      "quotes": [
+        {
+          "text": "Emplimenting a computer system in schools that is capable of reading a students emotions is inappropriate, lazy, and dangerous.",
+          "note": "thesis"
+        },
+        {
+          "text": "This technology is incredible.",
+          "note": "brief concession at start of body"
+        },
+        {
+          "text": "Computer facial technology might be helpful, but not in schools.",
+          "note": "restated position"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses two quotations from the source article: one about reading a friend's face, one about Dr. Huang's prediction of a computer modifying lessons. The second is followed by interpretation. Other support is general reasoning and everyday examples (standardized tests, hearing and eye tests) rather than source detail.",
+      "quotes": [
+        {
+          "text": "\"For instance, you can probably telll how a friend is feeling simply by the look on her face.\"",
+          "note": "source quote, little explanation"
+        },
+        {
+          "text": "The article stated that a smart school computer could tell when students are getting bored or confused and change the lesson",
+          "note": "source reference"
+        },
+        {
+          "text": "This example puts teachers in an awkward position.",
+          "note": "interpretation of source quote"
+        },
+        {
+          "text": "Every year, students are analyzed to see where they place on the national benchmark for their education",
+          "note": "non-source example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction with thesis, two body paragraphs, a counterclaim paragraph, and a conclusion. Transitions such as 'Furthermore' and 'Some might argue'. The second paragraph mixes several points and repeats the thesis mid-paragraph. Conclusion shifts to calls to action.",
+      "quotes": [
+        {
+          "text": "Furthermore, this technology could be used in the wrong situations.",
+          "note": "transition"
+        },
+        {
+          "text": "Emplementing facial reading teachnology is innappropriate and dangerous to the privacy of students",
+          "note": "thesis repeated mid-paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with general statements about students growing up and sharing emotions, ending with the thesis.",
+          "quotes": [
+            {
+              "text": "Growing up in a constantly changing environment, students have had to learn to adapt to the world around them.",
+              "note": "opening"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: privacy and discomfort, technology replacing teachers, adults taking the easy way out, loss of human connection. Supported by assertion and the source quote.",
+          "quotes": [
+            {
+              "text": "Giving power to technology is complacent, instead of working with people to improve learning habits or teaching methods, adults would be taking the easy way out.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One paragraph acknowledges that computers might help counselors, calls it valid, then argues it undermines counselors' role.",
+          "quotes": [
+            {
+              "text": "Some might argue that these computers might be a useful tool for counselors in schools. This is a valid argument, but this also compromises the position of school counselors.",
+              "note": "counterclaim and rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates position, adds appeals to talk face to face, and ends with an imperative.",
+          "quotes": [
+            {
+              "text": "Show someone they are valuable and deserve one on one human interaction.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Mostly plain vocabulary with some apt phrases. Sentences mix simple, compound and complex forms, with some imperatives and a semicolon. Several wordy or repetitive sentences.",
+      "quotes": [
+        {
+          "text": "This technology falls flat in the category of connection.",
+          "note": "idiomatic phrase"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally appropriate with occasional stronger words, repeated 'connect' and 'analyzed'; some misspellings affect word forms.",
+          "quotes": [
+            {
+              "text": "Giving power to technology is complacent",
+              "note": "somewhat imprecise word choice"
+            },
+            {
+              "text": "it destroys the importance of human connection",
+              "note": "phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Combination of short declaratives, long compound or list sentences, a semicolon, and imperatives; many sentences begin with 'Students'.",
+          "quotes": [
+            {
+              "text": "Students don't want to be analyzed by computer systems; they want to be cared about by other humans.",
+              "note": "semicolon"
+            },
+            {
+              "text": "Don't take the easy way out, instead of analyzing emotions with a computer, ask someone how they are.",
+              "note": "imperative, comma splice"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Recurring misspellings, missing possessive apostrophes, a few grammar slips (verb form, typo), and comma splices.",
+      "quotes": [
+        {
+          "text": "Teachers and students have major jobs to do at schools and this technology might distracted from the main goals of schooling.",
+          "note": "verb form"
+        },
+        {
+          "text": "Then is could modify the lesson",
+          "note": "typo"
+        }
+      ],
+      "count": 16,
+      "examples": [
+        {
+          "text": "Emplimenting",
+          "note": "spelling"
+        },
+        {
+          "text": "telll",
+          "note": "spelling"
+        },
+        {
+          "text": "Emplementing facial reading teachnology is innappropriate",
+          "note": "three spelling errors"
+        },
+        {
+          "text": "uncomforatble",
+          "note": "spelling"
+        },
+        {
+          "text": "might distracted",
+          "note": "verb form"
+        },
+        {
+          "text": "the students job",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "Students bonds with teachers",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "sense others emotions",
+          "note": "missing apostrophe"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "essay_id": "94c1d7b",
+  "context": "Essay explicitly refers to Source 2 and Source 3 and quotes from them, so the Source-Based rubric applies. Topic is car-free places. Essay is informal in tone and includes a personal anecdote.",
+  "criteria": {
+    "position": {
+      "summary": "Mild, informal stance that car-free living is nicer, with a brief opposing-side concern about walking to the grocery store. A personal walking anecdote follows. Later paragraphs express approval of Paris and Bogota in general terms. No explicit overall thesis. Reasoning is mostly personal opinion and enthusiasm.",
+      "quotes": [
+        {
+          "text": "In all honestly, I think is kinda nicer because therefor, you don't have much space taken up with the driveways, street signs",
+          "note": "stated view with reasons"
+        },
+        {
+          "text": "But on the opposing side it could be bad if like the grocery store was on the other side of the town",
+          "note": "considers a downside"
+        },
+        {
+          "text": "This world will be so much cleaner before you know it!",
+          "note": "closing claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to Source 2 and Source 3 by label and quotes from them: a Freiburg street-parking line, the Paris partial driving ban with a 60 percent congestion drop, and Bogota's annual car-free day with 7 million people. Quotes are lightly explained. Personal anecdote about walking to the lake is used as an example. Source 1 is not named.",
+      "quotes": [
+        {
+          "text": "Congestion was down 60 percent after five-days of intensitying the 'smog'.\"",
+          "note": "source detail from Paris"
+        },
+        {
+          "text": "It was the 3rd straight year cars have been banned with only buses and taxis permitted for the day without cars in this capital city of 7 million.",
+          "note": "source quote on Bogota"
+        },
+        {
+          "text": "That's like me walking from the high school to the lake.",
+          "note": "personal example"
+        },
+        {
+          "text": "And i guess that worked because a couple paragraphs down it says",
+          "note": "links quote to claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Organised as a series of short sections headed by source references (Freiburg, Source 2, Source 3), each with a quote and brief comment. Opening is a one-line statement, and the essay ends with an approving comment on Bogota rather than a separate conclusion. The anecdote in the first section drifts from the point.",
+      "quotes": [
+        {
+          "text": "In Source 2,",
+          "note": "section marker"
+        },
+        {
+          "text": "In Source 3,",
+          "note": "section marker"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "A single short sentence states the topic, followed by a quote fragment ending in 'says' with no completion.",
+          "quotes": [
+            {
+              "text": "In German, they have a car-free cities.",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are that car-free living is nicer, that the Paris ban worked, and that Bogota's car-free day benefits the Earth. Each is supported by a source quote or opinion.",
+          "quotes": [
+            {
+              "text": "I think that its amazing of how these people pacticipte in something that is doing well for the Earth and for us as well.",
+              "note": "claim on Bogota"
+            },
+            {
+              "text": "If that happened in only five days, I'm freaking proud, and think they did a good job",
+              "note": "claim on Paris"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One opposing point is raised, that walking to a distant grocery store would be tiring, illustrated by a personal time example. It is not rebutted.",
+          "quotes": [
+            {
+              "text": "you would be so tired.",
+              "note": "counterpoint outcome"
+            },
+            {
+              "text": "What I'm trying to say that it takes so much time in the day and then just so exhausted by the time you get back.",
+              "note": "restates the counterpoint"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "No separate conclusion. The last paragraph is the Bogota comment ending with an exclamatory prediction.",
+          "quotes": [
+            {
+              "text": "This world will be so much cleaner before you know it!",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is informal and conversational, with some imprecise or misused words. Sentences are mostly simple or run-on compound forms joined by 'and', with a few fragments. Little structural variety.",
+      "quotes": [
+        {
+          "text": "I'm freaking proud",
+          "note": "colloquial"
+        },
+        {
+          "text": "kinda nicer",
+          "note": "informal"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday, colloquial words (kinda, freaking, like), repeated 'nicer', 'cleaner'. Some word-choice errors such as 'therefor' and 'In all honestly'.",
+          "quotes": [
+            {
+              "text": "In all honestly, I think is kinda nicer because therefor",
+              "note": "word-choice problems"
+            },
+            {
+              "text": "If that happened in only five days, I'm freaking proud",
+              "note": "colloquial"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly simple sentences and long chained sentences using 'and'; some fragments. Occasional subordinate clauses with 'if' and 'because'.",
+          "quotes": [
+            {
+              "text": "If I started in the morning at lets just say 10am by the time I get there it would be like 2pm and if I go there and come right back I would be at high school at 7pm",
+              "note": "long run-on chain"
+            },
+            {
+              "text": "In German, they have a car-free cities.",
+              "note": "short simple sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in agreement, missing words, spelling, punctuation, capitalisation and sentence boundaries throughout. Meaning is mostly understandable.",
+      "quotes": [
+        {
+          "text": "Paris enfoced a partial driving ban to clear to the air",
+          "note": "spelling and extra word"
+        }
+      ],
+      "count": 20,
+      "examples": [
+        {
+          "text": "they have a car-free cities",
+          "note": "agreement"
+        },
+        {
+          "text": "In all honestly",
+          "note": "word form"
+        },
+        {
+          "text": "I think is kinda nicer",
+          "note": "missing subject"
+        },
+        {
+          "text": "therefor",
+          "note": "spelling"
+        },
+        {
+          "text": "lets just say",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "enfoced",
+          "note": "spelling"
+        },
+        {
+          "text": "intensitying",
+          "note": "spelling"
+        },
+        {
+          "text": "pacticipte",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

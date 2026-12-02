@@ -1,0 +1,183 @@
+{
+  "essay_id": "f7233fb",
+  "context": "Essay explicitly refers to a source text (\"in the text it says\") and quotes it repeatedly, so the Source-Based rubric applies.",
+  "criteria": {
+    "position": {
+      "summary": "States a clear position that driverless cars are positive, with three reasons (improvement over years, safety, alertness). Each reason is followed by a restated claim that the evidence shows it. Reasoning is mostly quote-then-assert; little explanation or analysis of the quotes. No acknowledgement of opposing views.",
+      "quotes": [
+        {
+          "text": "In my opinion, driverless cars are going to be a positive thing for people.",
+          "note": "thesis"
+        },
+        {
+          "text": "This evidence shows that these sensors can help the human driver drive more safe.",
+          "note": "typical assertion after a quote"
+        },
+        {
+          "text": "This evidence shows that the driver must be alert and focused, not slacking off and not paying attention.",
+          "note": "interpretation of source"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Relies on direct quotations from the source text in every body paragraph, introduced with \"in the text it says\". Quotes cover early test tracks, smart-road costs, sensors, driver monitoring and driver alertness. Quotes are long and mostly followed by one-sentence restatements. No other examples from outside the source.",
+      "quotes": [
+        {
+          "text": "For example, in the text it says, \" For example, in the late 1950's, General Motors created a concept car that could run on a special test track.",
+          "note": "source quote, paragraph 2"
+        },
+        {
+          "text": "In the text it says, \" The information from the sensors can cause the car to apply brakes on individual wheels and reduce power from the engine",
+          "note": "source quote on safety"
+        },
+        {
+          "text": "In the text it says, \" but the special touch sensors make sure the driver keeps a hold of the wheel.\"",
+          "note": "source quote on alertness"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction with thesis listing three reasons, three body paragraphs each on one reason in the same order, and a conclusion restating them. Repeated formula (\"In the text it says\", \"This evidence shows\") gives clear structure. No counterclaims.",
+      "quotes": [
+        {
+          "text": "Another reason why I think driverless cars are a good thing is because of safety.",
+          "note": "transition to second claim"
+        },
+        {
+          "text": "My last reason to why driverless cars are better than others are because they make the drivers more alert when driving.",
+          "note": "transition to third claim"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Gives opinion and previews three reasons in one sentence.",
+          "quotes": [
+            {
+              "text": "The driverless cars have been improving throughout the years,they will be more safe, and they will make us more alert when driving.",
+              "note": "preview of reasons"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims, one per body paragraph: progress over the years, safety, driver alertness; each supported by source quotes.",
+          "quotes": [
+            {
+              "text": "Driverles cars have been on the road to progress for a number of years.",
+              "note": "claim 1"
+            },
+            {
+              "text": "These driverless cars have sensors that help the car and the human be in control of it.",
+              "note": "claim 2"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or opposing views raised or rebutted.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates the opinion and the three reasons, mirroring the introduction.",
+          "quotes": [
+            {
+              "text": "In conclusion I think driverless cars are going to be a positive thing for people because they have been improving them over the years, they will be more safe, and they will help us become more alert when driving.",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, repetitive vocabulary (safe, alert, evidence, driverless cars, \"in the text it says\"). Sentences are mostly simple and compound with a repeated pattern; few complex constructions. Several awkward or non-standard phrasings.",
+      "quotes": [
+        {
+          "text": "the more they are working on driverless cars, the more ways they are finding ways to make them more safe",
+          "note": "repetitive wording"
+        },
+        {
+          "text": "not slacking off and not paying attention",
+          "note": "some informal phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic and repeated; \"evidence\", \"safe\", \"alert\" recur. Some word choice problems.",
+          "quotes": [
+            {
+              "text": "driverless cars are better than others",
+              "note": "vague comparison"
+            },
+            {
+              "text": "they have been improving them over the years",
+              "note": "imprecise pronoun use"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly declarative sentences following the same quote-then-\"This evidence shows\" pattern; a few longer sentences with because/and clauses.",
+          "quotes": [
+            {
+              "text": "This evidence shows that the driverless cars have been tested and improved throughout the years.",
+              "note": "repeated pattern"
+            },
+            {
+              "text": "Also it says, \"",
+              "note": "short connective opener"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling, punctuation, agreement and usage errors in the student's own writing; some typos also appear inside quoted source text. Meaning remains clear.",
+      "quotes": [
+        {
+          "text": "years,they",
+          "note": "missing space after comma"
+        },
+        {
+          "text": "Driverles cars",
+          "note": "spelling"
+        },
+        {
+          "text": "My last reason to why driverless cars are better than others are because",
+          "note": "usage and agreement"
+        }
+      ],
+      "count": 9,
+      "examples": [
+        {
+          "text": "years,they",
+          "note": "missing space"
+        },
+        {
+          "text": "Driverles",
+          "note": "spelling"
+        },
+        {
+          "text": "surprisingly weel",
+          "note": "spelling in quote"
+        },
+        {
+          "text": "exisiting",
+          "note": "spelling in quote"
+        },
+        {
+          "text": "more safe",
+          "note": "usage; comparative form"
+        },
+        {
+          "text": "My last reason to why driverless cars are better than others are because",
+          "note": "usage and agreement"
+        },
+        {
+          "text": "when the situations requires",
+          "note": "agreement"
+        },
+        {
+          "text": "smart- road",
+          "note": "hyphen spacing in quote; ninth instance is unclear pronoun reference in conclusion"
+        }
+      ]
+    }
+  }
+}

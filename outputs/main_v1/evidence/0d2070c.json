@@ -1,0 +1,188 @@
+{
+  "essay_id": "0d2070c",
+  "context": "Essay explicitly refers to a source text (\"In paragraph four the author explains\", paragraphs five and eight), so the Source-Based rubric applies. Topic: whether studying Venus is worthwhile.",
+  "criteria": {
+    "position": {
+      "summary": "States a clear position that studying Venus is worthwhile, with three reasons previewed in the thesis (similarity to Earth, reasonable feasibility, benefits to knowledge). Reasoning follows these three lines, one per body paragraph, and is restated in the conclusion. Some reasoning is repetitive or loosely linked, e.g. the claim of a 'conspiracy' and the inference from the quote.",
+      "quotes": [
+        {
+          "text": "Studying Venus is a worthy pursuit because it is speculated to have been the most similar to Earth, studying it can be done at reasonable expectations, and combatting the difficulty of studying Venus will have great benefits",
+          "note": "thesis with three reasons"
+        },
+        {
+          "text": "This shows that the possibility is there but without extra measures taken to pursue an indepth study, the question remains unanswered",
+          "note": "inference drawn from source quote"
+        },
+        {
+          "text": "Once we begin to limit our exploration and discoveries due to the dangers and doubts, we take away from our progression of knowing what is out of our way.",
+          "note": "reasoning about limiting exploration"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses direct quotations from the source article, cited by paragraph number (four, five, eight), and follows each with a sentence of explanation. Quotes support each of the three reasons. Some commentary restates the quote in general terms. No other examples or outside facts beyond the article.",
+      "quotes": [
+        {
+          "text": "In paragraph four the author explains that \"it [Venus] may well once have been the most Earth-like planet in our solar system.\"",
+          "note": "quote with paragraph reference"
+        },
+        {
+          "text": "In paragraph five, the author states that: \"NASA's possible solution to the hostile conditions of the surface of Venus would allow scientists to float above the fray.\"",
+          "note": "second source quote"
+        },
+        {
+          "text": "In paragraph eight, it is stated that \"striving to meet the challenge presented by Venus has value.\"",
+          "note": "third source quote"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction with thesis, three body paragraphs each tied to one stated reason in order, and a conclusion restating the position. Paragraphs use source quote then explanation. Transitions are limited; the thesis is repeated in the first two sentences and the conclusion repeats earlier points.",
+      "quotes": [
+        {
+          "text": "While an upclose, indepth view of Venus is not predictable due to the harsh environment, NASA has found potential ways",
+          "note": "transition into second body paragraph"
+        },
+        {
+          "text": "The overall study of Venus can prove to be extremely beneficial",
+          "note": "start of third body paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a thesis sentence, repeated nearly word for word in the second sentence, which then lists three reasons.",
+          "quotes": [
+            {
+              "text": "Studying Venus is a worthy pursuit. Studying Venus is a worthy pursuit because it is speculated",
+              "note": "repeated opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims, one per body paragraph: Venus may be Earth's sister planet, exploration is feasible, and the study benefits knowledge of space exploration. Each is supported by a quoted source line.",
+          "quotes": [
+            {
+              "text": "NASA has found potential ways to make exploration dueable to an extent.",
+              "note": "feasibility claim"
+            },
+            {
+              "text": "it can mean more to the exploration of other planets that are tougher than Venus alone",
+              "note": "benefit claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No explicit counterclaim or rebuttal paragraph. Dangers and harsh conditions are mentioned briefly and addressed within the feasibility claim and in the conclusion ('despite the dangers').",
+          "quotes": [
+            {
+              "text": "While an upclose, indepth view of Venus is not predictable due to the harsh environment",
+              "note": "acknowledges difficulty"
+            },
+            {
+              "text": "Studying Venus is worth the pursuit despite the dangers it presents.",
+              "note": "conclusion mention of dangers"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates the thesis and the three reasons in summary form, ending with a general statement of benefits.",
+          "quotes": [
+            {
+              "text": "The study of Venus will bring our knowledge and our future immense benefits in all aspects.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is generally plain with some more ambitious word choices, a few misused or invented (conspiracy, predetermed, dueable). Sentences are mostly long and complex with subordinate clauses and some repeated structures ('Studying Venus is...', 'With the study of Venus...'). Some sentences are awkward or wordy.",
+      "quotes": [
+        {
+          "text": "It has long been a conspiracy yet to be proven as to if Venus is one of our known sister planets",
+          "note": "awkward wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mix of topic words (speculated, exploration, innovation, combatting) and imprecise or incorrect choices; repetition of 'study', 'pursuit', 'indepth'.",
+          "quotes": [
+            {
+              "text": "nothing can be predetermed factually",
+              "note": "misspelled/unclear word choice"
+            },
+            {
+              "text": "make exploration dueable to an extent",
+              "note": "nonstandard word"
+            },
+            {
+              "text": "It has long been a conspiracy yet to be proven",
+              "note": "word choice 'conspiracy'"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly medium to long sentences with subordinate clauses and lists; some short sentences ('Studying Venus is a worthy pursuit.'). Several repeated sentence openings and some awkward constructions.",
+          "quotes": [
+            {
+              "text": "Studying Venus is a worthy pursuit.",
+              "note": "short sentence"
+            },
+            {
+              "text": "In which it does, combatting the challenge of Venus proves to be tough, but if done, it can mean more",
+              "note": "awkward fragment-like construction"
+            },
+            {
+              "text": "With the study of Venus we can extend our doings to meet every innovation and curiosity about our solar system all together.",
+              "note": "long sentence with repeated opener"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling errors (indepth, upclose, predetermed, dueable), a comma splice in the opening sentence, an awkward fragment-like sentence, a wording error ('as to if'), and a few word-form issues. Meaning is mostly clear.",
+      "quotes": [
+        {
+          "text": "without an indepth study",
+          "note": "spelling (in-depth)"
+        }
+      ],
+      "count": 9,
+      "examples": [
+        {
+          "text": "Without an indepth study of Venus",
+          "note": "spelling"
+        },
+        {
+          "text": "an upclose, indepth view",
+          "note": "spelling x2"
+        },
+        {
+          "text": "nothing can be predetermed factually",
+          "note": "spelling"
+        },
+        {
+          "text": "make exploration dueable to an extent",
+          "note": "spelling/word form"
+        },
+        {
+          "text": "it is speculated to have been the most similar to Earth, studying it can be done at reasonable expectations, and combatting",
+          "note": "comma splice / faulty parallelism"
+        },
+        {
+          "text": "In which it does, combatting the challenge of Venus",
+          "note": "fragment / unclear grammar"
+        },
+        {
+          "text": "as to if Venus is one of our known sister planets",
+          "note": "usage"
+        },
+        {
+          "text": "if the planet was once inhabitable for organisms and humans",
+          "note": "usage (habitable)"
+        }
+      ]
+    }
+  }
+}

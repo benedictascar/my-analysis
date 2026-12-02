@@ -1,0 +1,196 @@
+{
+  "essay_id": "b6994cb",
+  "context": "Essay explicitly refers to Source 2, Source 3 and Bradford Plumer, so the Source-Based rubric applies. Topic is abolishing the Electoral College in favour of popular vote. Mechanics count is of spelling and usage errors listed, with the repeated misspelling counted twice.",
+  "criteria": {
+    "position": {
+      "summary": "Argues clearly that the Electoral College should be abolished for popular vote. Gives reasons: electors may defy voters, two slates of electors, winner-take-all neglect of non-swing states, and House selection after a tie. Addresses an opposing source claim and rebuts it. Uses rhetorical questions and some sweeping claims.",
+      "quotes": [
+        {
+          "text": "elections must be changed to the method of popular vote, and the Electoral College must not be a part of the United States' elections any longer.",
+          "note": "thesis"
+        },
+        {
+          "text": "Source 3 attempts to discredit this claim, aguing, \"Voters in toss-up states are more likely to pay close attention to the campaign...\" What they fail to realize is that those citizens may not even know who they are voting for!",
+          "note": "engages with opposing source and rebuts it"
+        },
+        {
+          "text": "It is lucid that there is simply no valid argument for outting the fate of the presidency into the hands of a couple swing voters in a state.",
+          "note": "sweeping claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on Source 2, Source 3 and Bradford Plumer, with direct quotations: Louisiana 1960 segregationists, Hawaii 1960 two slates validated by Nixon, 2000 campaign states not visited, and House selection after a tie. Quotes are introduced and followed by brief comment. Some claims are general, such as the negative consequences having been observed in the past.",
+      "quotes": [
+        {
+          "text": "Source two quotes, \"Back in 1960, segregationsists in the Louisiana legislature nearly succeeded in replacing the democratic electors with new electors with new electors who would oppose John F. Kennedy.\"",
+          "note": "direct source quote followed by interpretation"
+        },
+        {
+          "text": "Bradford Plumer reminded those in favor of the Electoral College that this has happened in Hawaii in 1960.",
+          "note": "source attribution"
+        },
+        {
+          "text": "Source 2 refers back to the 2000 campaign, saying, \"...seventeen states didn't see the candidates at all...and voters in 25 of the largest media markets didn't get to see a single campaign ad.\"",
+          "note": "statistic from source"
+        },
+        {
+          "text": "This has been observed in the past, and it must be prevented from occuring once more.",
+          "note": "unspecified general claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs: introduction with thesis, two body paragraphs each with a topic claim and sourced support, and a conclusion restating the position. Transitions include Furthermore and In addition. The second body paragraph moves between swing states and the tie scenario under a general fairness theme.",
+      "quotes": [
+        {
+          "text": "Furthermore, another way in which keeping the Electoral College would be disastorous",
+          "note": "transition"
+        },
+        {
+          "text": "In addition, as far as being unfair goes, there are also unpredicatable scenerios that may occur in elections.",
+          "note": "transition to a new point"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Gives background on the Electoral College as a compromise, says the founders missed its flaws, and states the thesis for popular vote.",
+          "quotes": [
+            {
+              "text": "What the founding fathers failed to see was the many outstanding flaws within the Electoral College.",
+              "note": "lead into thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Body paragraph one claims the system leads to negative consequences (faithless electors, two slates). Body paragraph two claims popular vote is fair and the Electoral College is not (swing states, tie).",
+          "quotes": [
+            {
+              "text": "The first and foremost reason why the Electoral College should no longer be kept in the U.S is because it will only lead to negative consequences.",
+              "note": "claim 1"
+            },
+            {
+              "text": "Popular vote is a much better system than the Electoral College because unlike the Electoral College, it is actually fair for its citizens.",
+              "note": "claim 2"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One opposing point from Source 3, that voters in toss-up states pay more attention, is stated and dismissed. Otherwise no other counterclaims.",
+          "quotes": [
+            {
+              "text": "Source 3 attempts to discredit this claim, aguing, \"Voters in toss-up states are more likely to pay close attention to the campaign...\"",
+              "note": "counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Restates that elections must change to popular vote, says the Electoral College leads to disaster and is biased, and calls for action one state at a time, ending with a broad statement about prosperity.",
+          "quotes": [
+            {
+              "text": "For many reasons, election methods must be changed to popular vote, and the Electoral College must be disgarded.",
+              "note": "restatement"
+            },
+            {
+              "text": "This is the only way the U.S can finally reach its long term goal-- complete prosperity.",
+              "note": "closing"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary includes some elevated words (imperative, lucid, profound, trecharous) alongside repetitive phrasing such as unfair, fair and disaster. Some word choices are odd, for example lucid for obvious. Sentences mix simple, compound and complex, plus rhetorical questions and imperatives.",
+      "quotes": [
+        {
+          "text": "For many imperative reasons that cannot be avoided",
+          "note": "elevated diction"
+        },
+        {
+          "text": "It is lucid that there is simply no valid argument",
+          "note": "unusual word choice"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Uses words like imperative, trecharous, disastorous, profound. Some imprecise usage, and repeated words (unfair, fair, disaster, electors).",
+          "quotes": [
+            {
+              "text": "The impact of this would be trecharous when the wrong person is elected as president.",
+              "note": "ambitious word, misspelled"
+            },
+            {
+              "text": "a case of a state sending two states of electors",
+              "note": "imprecise usage, see essay phrase 'in the case of a state sending two states of electors'"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Varied openings and lengths, with rhetorical questions, an exclamation, a concessive sentence beginning with However, and long compound sentences.",
+          "quotes": [
+            {
+              "text": "How is that for a compromise between Congress and U.S voters?",
+              "note": "rhetorical question"
+            },
+            {
+              "text": "However, America may not be so lucky the next time this may take place.",
+              "note": "transitional opening"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent misspellings, a repeated word, a repeated phrase, and some punctuation and usage slips. Meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "state legislators are are technically responsible",
+          "note": "repeated word"
+        },
+        {
+          "text": "Luckily, enormous downfall was avoided because Vice President Richard Nixon, presider over the Senate",
+          "note": "wrong word form"
+        },
+        {
+          "text": "America, which has suffered greatly to acheieve equality and liberty is held back by one thing-- the Electoral College.",
+          "note": "misspelling, missing comma, dash"
+        }
+      ],
+      "count": 15,
+      "examples": [
+        {
+          "text": "are are",
+          "note": "repeated word"
+        },
+        {
+          "text": "occuring",
+          "note": "spelling"
+        },
+        {
+          "text": "trecharous",
+          "note": "spelling"
+        },
+        {
+          "text": "segregationsists",
+          "note": "spelling"
+        },
+        {
+          "text": "with new electors with new electors",
+          "note": "repeated phrase"
+        },
+        {
+          "text": "disastorous",
+          "note": "spelling"
+        },
+        {
+          "text": "acheieve",
+          "note": "spelling"
+        },
+        {
+          "text": "unpredicatable scenerios",
+          "note": "two spelling errors; scenerios recurs in next sentence"
+        }
+      ]
+    }
+  }
+}

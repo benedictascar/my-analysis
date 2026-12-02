@@ -12,6 +12,9 @@ wheels/
 # Not part of the repository
 /data/*
 !/data/demo/
+!/data/derived/
+/data/derived/*
+!/data/derived/final_sample_*
 .DS_Store
 .codex/
 .agents/

@@ -1,0 +1,200 @@
+{
+  "essay_id": "b9cc240",
+  "context": "The essay does not explicitly refer to or cite a source text, so the Independent Writing rubric applies. It mentions facts (Google, LIDAR, half a million miles) without attribution to a named source.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance that driverless cars are unsafe and should not be used in everyday life. Reasons are pedestrian detection, passenger distraction and system malfunction in weather. Reasoning relies on rhetorical questions and speculation (for example 'Probably not'); a partial concession is made for highway travel and entertainment as a safety feature.",
+      "quotes": [
+        {
+          "text": "However, there are major safety issues to consider with these cars such as pedestrians, passengers, and system malfunctions.",
+          "note": "thesis with three reasons"
+        },
+        {
+          "text": "Driverless cars could be a good use if you are traveling many miles on a deserted high way, but not in a practical everyday way.",
+          "note": "qualified position"
+        },
+        {
+          "text": "They should stay in the pasts future not in the presents.",
+          "note": "final stance"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses a few specific facts (Google, half a million miles, LIDAR definition) and mostly hypothetical examples and rhetorical questions (cell phones shorting out, snow in Chicago, icy roads). No source is cited or named. Support is largely assumption rather than documented evidence.",
+      "quotes": [
+        {
+          "text": "Google is one of the leaders in driverless cars, and the cars have been able to successfully drive over half a million miles without an accident.",
+          "note": "factual claim, unattributed"
+        },
+        {
+          "text": "even with LIDAR, a laser beam that makes 3-D models of its surroundings, there are some things that technology cannot comprehend.",
+          "note": "technical detail"
+        },
+        {
+          "text": "Electronics short out when exposed to water, and most of the sites that these new cars are being tested at are relatively warm and dry.",
+          "note": "reasoning by analogy"
+        },
+        {
+          "text": "Will these cars work in Chicago were they get heavy snow?",
+          "note": "rhetorical question as support"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, three body paragraphs (pedestrians, passenger distraction, malfunction), and a short conclusion. Body paragraphs follow the order of the thesis list. Few explicit transitions; the entertainment point in paragraph three partly cuts across the argument. Conclusion restates the stance.",
+      "quotes": [
+        {
+          "text": "Also, will they be able to comprehend what is happening when they try to go the speed limit on icy roads?",
+          "note": "transition-like connector within paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by saying driverless cars are not science fiction, gives Google fact, then states concerns about safety.",
+          "quotes": [
+            {
+              "text": "Driverless cars are not science fiction, and they have been around for many years.",
+              "note": "opening sentence"
+            },
+            {
+              "text": "However, there are major safety issues to consider with these cars such as pedestrians, passengers, and system malfunctions.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three main claims: cars may not sense pedestrians, passengers will be distracted when needed, and systems may malfunction in weather. Supported with questions and brief examples.",
+          "quotes": [
+            {
+              "text": "Would the car without a full time driver be able to sense a small human being walking by it and be able to stop?",
+              "note": "pedestrian claim"
+            },
+            {
+              "text": "if a driver is distracted when the car needs it most, it could possibly be fatal to many.",
+              "note": "passenger claim"
+            },
+            {
+              "text": "We have all dealt with a system malfunction, most commonly in cell phones, and what says that these driverless cars will be any different.",
+              "note": "malfunction claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No explicit counterclaim is developed. Two small concessions appear: entertainment systems as a safety feature and usefulness on deserted highways.",
+          "quotes": [
+            {
+              "text": "The entertainment feature in driverless cars could be considered a safety feature if used in the proper way.",
+              "note": "partial concession"
+            },
+            {
+              "text": "Driverless cars could be a good use if you are traveling many miles on a deserted high way",
+              "note": "partial concession"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Short final paragraph restating that cars are unsuitable for everyday use because of unknowns, ending with a closing line about the past and present.",
+          "quotes": [
+            {
+              "text": "There are to many unknowns in the world to be able to put them all in one system and interact with other systems for it to be safe.",
+              "note": "summary reason"
+            },
+            {
+              "text": "Driverless cars were a thing of the future many years ago.",
+              "note": "closing"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and everyday with some topic terms (LIDAR, malfunctions, comprehend, eleviate). Sentences mix simple, compound and some long run-on constructions; rhetorical questions add some variety. Some awkward phrasing.",
+      "quotes": [
+        {
+          "text": "Driverless cars of today still, once again, need assistance from their human load",
+          "note": "awkward phrasing"
+        },
+        {
+          "text": "Manufacturers are trying to eleviate this problem by bringing new entertainment systems that will occupy and get the drivers attention.",
+          "note": "longer sentence with misspelled word"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally plain, appropriate vocabulary with a few topic words; some imprecise choices ('human load', 'a small human being').",
+          "quotes": [
+            {
+              "text": "there are some things that technology cannot comprehend",
+              "note": "more precise word"
+            },
+            {
+              "text": "need assistance from their human load",
+              "note": "imprecise wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mixes short questions with long compound sentences; several long sentences run on or lack punctuation, and many start with subject-first patterns.",
+          "quotes": [
+            {
+              "text": "New things happen all the time when driving on a regular basis in less than optimal conditions and trying to compute all these new things and storing them away for later could be to much for the system to handle.",
+              "note": "long sentence with faulty parallelism"
+            },
+            {
+              "text": "Probably not, even with LIDAR",
+              "note": "short answer to question"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Recurring errors: spelling (eleviate), homophone confusion (were, to much, to many), missing apostrophes (drivers, pasts, presents), compound words split (high way, road ways) and missing punctuation (comma after a conditional clause, no question mark). Meaning is mostly clear.",
+      "quotes": [
+        {
+          "text": "Will these cars work in Chicago were they get heavy snow?",
+          "note": "were for where"
+        },
+        {
+          "text": "There are to many unknowns in the world",
+          "note": "to for too"
+        }
+      ],
+      "count": 11,
+      "examples": [
+        {
+          "text": "eleviate",
+          "note": "spelling (alleviate)"
+        },
+        {
+          "text": "Chicago were they",
+          "note": "were/where"
+        },
+        {
+          "text": "could be to much for the system",
+          "note": "to/too"
+        },
+        {
+          "text": "There are to many unknowns",
+          "note": "to/too"
+        },
+        {
+          "text": "the drivers attention",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "pasts future not in the presents",
+          "note": "apostrophes missing and incorrect plural"
+        },
+        {
+          "text": "If a passenger is not driving what do they do?",
+          "note": "missing comma"
+        },
+        {
+          "text": "and what says that these driverless cars will be any different.",
+          "note": "question ends with period"
+        }
+      ]
+    }
+  }
+}

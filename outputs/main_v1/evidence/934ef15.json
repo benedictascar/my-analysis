@@ -1,0 +1,224 @@
+{
+  "essay_id": "934ef15",
+  "context": "Essay explicitly refers to and quotes the source text \"The Challenge of Exploring Venus\", so the Source-Based rubric applies. It is an analysis of how the author supports the idea that studying Venus is worthwhile.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance that the author strongly and effectively supports studying Venus as worthy. Reasons through three strategies: scientific logic, emotional appeal (not being alone), and hope via a proposed solution. Explains why each strategy works, with some generalisation about human nature and a note that the Venus challenges are acknowledged.",
+      "quotes": [
+        {
+          "text": "the author, despite the many harrowing \"challenges\" metioned, strongly and effectively supports the idea that studying Venus is a worthy pursuit",
+          "note": "thesis"
+        },
+        {
+          "text": "Without scientific backing it would seem like a far-fetched dream, unworthy of any time or effort.",
+          "note": "reasoning about effect of evidence"
+        },
+        {
+          "text": "The question changes from \"Can it be done?\" to \"How should it be done?\"",
+          "note": "analytic point"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses direct quotations from the source on Venus's similarity to Earth, possible past oceans and life, surface temperature and pressure, volcanoes and lightning, and NASA's blimp-like vehicle. Each is followed by explanation of how it supports the worthiness of exploration. One ellipsis and bracket edit used within a quote. Also mentions the Moon exploration analogy and ancient astronomers without sourcing.",
+      "quotes": [
+        {
+          "text": "Venus is the closest planet to Earth in terms of density and size, and occasionally the closest in distance too",
+          "note": "source quote"
+        },
+        {
+          "text": "Venus was probably covered largely with oceans and could have supported various forms of life",
+          "note": "source quote"
+        },
+        {
+          "text": "atmospheric pressure ... 90 times greater than [Earth's]",
+          "note": "altered source quote"
+        },
+        {
+          "text": "blimp-like vehicle hovering 30 or so miles above the roiling Venusian landscape",
+          "note": "source quote on NASA solution"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, three body paragraphs each on one strategy (scientific logic, emotional means, progress and hope), and a conclusion restating the three. Body paragraphs open with transitions such as 'One way', 'also', 'Another way'. Ideas stay on the topic and progress in order.",
+      "quotes": [
+        {
+          "text": "One way he supports this endavor is through scientific logic.",
+          "note": "body paragraph 1 opening"
+        },
+        {
+          "text": "The author also effectively supports the exploration of Venus through emotional means.",
+          "note": "body paragraph 2 opening"
+        },
+        {
+          "text": "Another way the author supports his point is by giving expamples of the progress already made and supplying hope.",
+          "note": "body paragraph 3 opening"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a general statement about human curiosity about space and a historical reference to Greek and Roman astronomers and Galileo, then names the source and states the thesis.",
+          "quotes": [
+            {
+              "text": "Humans have been curious about what is out beyond the sky for a long time.",
+              "note": "opening hook"
+            },
+            {
+              "text": "In the \"The Challenge of Exploring Venus\", the author, despite the many harrowing \"challenges\" metioned, strongly and effectively supports the idea",
+              "note": "thesis sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims, each about a way the author supports exploring Venus: scientific logic, emotional pull of possible life, and hope through a proposed solution. Each is supported by a source quote and explanation.",
+          "quotes": [
+            {
+              "text": "By making clear that Venusian exploration makes logical sense, the author strengthens his argument.",
+              "note": "claim 1 development"
+            },
+            {
+              "text": "By tapping into the basic need and want to not be alone the author makes a strong case",
+              "note": "claim 2 development"
+            },
+            {
+              "text": "In doing so, the author makes the problems seem easier to solve while at the same time providing hope through a possible solution.",
+              "note": "claim 3 development"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No opposing argument is developed. Challenges of Venus (heat, pressure, volcanoes) are mentioned but only as obstacles the author's strategies address, not as a counterposition.",
+          "quotes": [
+            {
+              "text": "These condtions would frighten anyone.",
+              "note": "acknowledges difficulty"
+            },
+            {
+              "text": "Despite the temperature of Venus's surface being \"over 800 degrees Fahernheit\"",
+              "note": "acknowledges difficulty, then dismissed"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Restates the three strategies, says the author turns an impossible endeavour into a worthy adventure, and ends with an analogy to Moon exploration.",
+          "quotes": [
+            {
+              "text": "Through the use of scientific logic, emotional motivation, and inspiring hope, the author of \"The Challenge of Exploring Venus\" is able to take an endavor that seems impossible",
+              "note": "summary of points"
+            },
+            {
+              "text": "In the same way the drive to explore the Moon enabled humans to reach new heights, so to does the author depict the study of Venus an epic mission",
+              "note": "closing analogy"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain with some more advanced words and phrases. Sentences mix simple, compound and complex forms, with introductory 'By...' phrases and 'Despite...' clauses, but many sentences start with 'The author' and repeat 'worthy', 'worthiness' and 'support'.",
+      "quotes": [
+        {
+          "text": "adds a sense of noblitiy, which makes it seem worthy",
+          "note": "abstract vocabulary, misspelled"
+        },
+        {
+          "text": "The author taps into human curiousity and exploits it.",
+          "note": "short sentence"
+        },
+        {
+          "text": "the roiling Venusian landscape",
+          "note": "source-derived descriptive phrase"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly everyday words with some elevated terms (innate, fervor, credibility, harrowing, adverse). Repeated use of 'worthy', 'worthiness', 'support' and 'the author'. A few word choice slips.",
+          "quotes": [
+            {
+              "text": "calling to that innate human want to know",
+              "note": "elevated phrasing"
+            },
+            {
+              "text": "add to the fervor and want to find out",
+              "note": "elevated word"
+            },
+            {
+              "text": "The want on community drives humans to great lengths",
+              "note": "word choice slip"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Combination of short and long sentences, with some complex structures and introductory phrases. Some repeated patterns beginning with 'By ...' and 'The author'. A few run-on or awkward constructions.",
+          "quotes": [
+            {
+              "text": "By showing that the exploration of Venus might indeed be possible that author is able reenforce the worthiness of pursuing Venus.",
+              "note": "long introductory phrase, missing comma"
+            },
+            {
+              "text": "These condtions would frighten anyone.",
+              "note": "short sentence"
+            },
+            {
+              "text": "All in the hopes that humans might not be so alone in this grand universe.",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent misspellings throughout, plus some grammar, usage and punctuation slips. Meaning stays clear.",
+      "quotes": [
+        {
+          "text": "Galielio who proved them wrong",
+          "note": "spelling"
+        },
+        {
+          "text": "The want on community drives humans",
+          "note": "wrong preposition"
+        },
+        {
+          "text": "The author also give the pursuit hope",
+          "note": "subject-verb agreement"
+        }
+      ],
+      "count": 24,
+      "examples": [
+        {
+          "text": "Galielio",
+          "note": "spelling"
+        },
+        {
+          "text": "amoung",
+          "note": "spelling"
+        },
+        {
+          "text": "endavor",
+          "note": "spelling"
+        },
+        {
+          "text": "crediblity",
+          "note": "spelling"
+        },
+        {
+          "text": "eurpting vlocanoes, powerful earthquakes, and frequent lightning strkies",
+          "note": "three spelling errors"
+        },
+        {
+          "text": "The author also give the pursuit hope",
+          "note": "agreement"
+        },
+        {
+          "text": "so to does the author",
+          "note": "usage: to for too"
+        },
+        {
+          "text": "He states,\"Venus was",
+          "note": "missing space after comma"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "essay_id": "c6ec467",
+  "context": "Essay explicitly refers to a source text (\"The author states\", quotes Jim Garvin, 2001 Mars Global Surveyor image, Middle Butte), so the Source-Based rubric applies. Topic: whether the Face on Mars is alien-made.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear position that the Face on Mars is a natural mesa, not alien-made. Reasoning relies on repeated claims about no life on Mars, some circular or weakly linked (no life on Mars therefore no aliens built it). Includes a comparison to Earth mesas. Ends with a rhetorical question and a remark about the internet.",
+      "quotes": [
+        {
+          "text": "Aliens did not build the face on mars.",
+          "note": "thesis restated at end of intro"
+        },
+        {
+          "text": "So if we on earth believe that the mesas in the American West can be made by the earth doing what it does why cant Mars make its own land forms.",
+          "note": "analogy reasoning"
+        },
+        {
+          "text": "looking to every little nook and cranny of the web of lies called the internet",
+          "note": "closing aside"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on the source text by quoting the author and Garvin: a no-alien-monument line, the 2001 image resolution and the Middle Butte comparison. Some quotes are only loosely tied to the claims, and some general claims (100 samples, rovers) are asserted without clear sourcing. Quotation marks are incomplete in places.",
+      "quotes": [
+        {
+          "text": "The author states, \"There was no alien monument after all.\"",
+          "note": "source quote"
+        },
+        {
+          "text": "\"Each pixel in the 2001 image spans 1.56 meters, compared to 43 meters per pixel in the best 1976 Viking photo.\"",
+          "note": "source detail on image resolution"
+        },
+        {
+          "text": "It reminds me most of Middle Butte in the Snake River Plain of Idaho, says Garvin.",
+          "note": "source example, quotation marks missing at the start"
+        },
+        {
+          "text": "The Mars rovers have taken over 100 samples and still have found no signs of life ever being on the planet.",
+          "note": "claim without citation"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five-plus paragraphs: an intro with a hook and thesis, body paragraphs on lack of life, source quotes, and a counterclaim, then a short conclusion. Some paragraphs repeat the same point (no life on Mars). Transitions are basic (\"All in all\", \"Nevertheless\", \"Although\"). Some sentences are unfinished or drift.",
+      "quotes": [
+        {
+          "text": "All in all this is not a creation made by aliens it is a mesa on the Red Planet Mars.",
+          "note": "paragraph 4 opener, transition and restatement"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a hypothetical question, then states the thesis that the face is a mesa. The intro also repeats itself and includes a run-on sentence.",
+          "quotes": [
+            {
+              "text": "What if the Face on Mars was actually created by aliens?",
+              "note": "hook"
+            },
+            {
+              "text": "The face on mars is actually a mesa that happens to be shaped like a face.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: Mars has no visible life; there has never been a sign of life; NASA images show a natural landform; Earth mesas offer a comparison. Support is repetitive and the connection to the thesis is sometimes loose.",
+          "quotes": [
+            {
+              "text": "As far as we know there is no visible life on mars.",
+              "note": "claim in paragraph 2"
+            },
+            {
+              "text": "you can say for sure the Face is a natural land form.",
+              "note": "claim from the image evidence"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One paragraph acknowledges that some people think it is an alien artifact, dismisses it briefly, and answers with the Middle Butte example.",
+          "quotes": [
+            {
+              "text": "Although some people might say this is not a natural land form.",
+              "note": "counterclaim introduction (a fragment)"
+            },
+            {
+              "text": "They might say that it is a alien artifact left by some martians or some garbage like that.",
+              "note": "counterclaim content"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Short final paragraph restates that the face is a natural landform and that there are no signs of life, then closes with a question about the reader's response and the internet.",
+          "quotes": [
+            {
+              "text": "The face of mars is just a natural land form in one of Mars's mesas.",
+              "note": "restatement"
+            },
+            {
+              "text": "So what will you be doing accepting that the Face of Mars or looking to every little nook and cranny of the web of lies called the internet",
+              "note": "closing question, unfinished"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly everyday vocabulary with repeated words (life, mars, mesa, land form). A few informal phrases and some misused words. Sentences are mostly simple or compound, with several long run-ons and some fragments; limited variety, though there are some subordinate clauses.",
+      "quotes": [
+        {
+          "text": "The reason for this is because mars is inhabitable.",
+          "note": "wrong word and repetitive phrasing"
+        },
+        {
+          "text": "a cool looking formation made by a mesa biome",
+          "note": "imprecise word choice"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, repetitive vocabulary with a few informal expressions and imprecise or incorrect words (inhabitable, biome). A few topic words (mesa, butte, pixel, spacecraft) come from the source.",
+          "quotes": [
+            {
+              "text": "or some garbage like that",
+              "note": "informal"
+            },
+            {
+              "text": "mars is inhabitable",
+              "note": "incorrect word"
+            },
+            {
+              "text": "mesa biome",
+              "note": "imprecise term"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple sentences and long run-ons joined by commas or no punctuation; some fragments and unfinished sentences. Starts of sentences repeat (The, There, As far as).",
+          "quotes": [
+            {
+              "text": "The face on mars is actually a mesa that happens to be shaped like a face.",
+              "note": "simple sentence"
+            },
+            {
+              "text": "The reason for this is because the planet has no life on it and if the only exciting thing that the scientists at nasa could find was just a mesa that looks like a face.",
+              "note": "unfinished/run-on"
+            },
+            {
+              "text": "Although some people might say this is not a natural land form.",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors across spelling, capitalisation (mars, nasa), apostrophes, comma splices and run-ons, missing quotation marks and spaces in quoted material, wrong word forms, and sentence fragments. Meaning is mostly clear. Count is an approximate tally of distinct instances.",
+      "quotes": [
+        {
+          "text": "How would have the world reacted?",
+          "note": "verb form"
+        },
+        {
+          "text": "The conditions are mars are to harsh",
+          "note": "wrong words"
+        },
+        {
+          "text": "on April 8, 2001a cloudless summer day in CydoniaMars Global Surveyor",
+          "note": "missing punctuation and spaces in quote"
+        },
+        {
+          "text": "Some people dont under stand that crazy land forms canjus occur naturaly.",
+          "note": "spelling and apostrophe errors"
+        }
+      ],
+      "count": 30,
+      "examples": [
+        {
+          "text": "How would have the world reacted?",
+          "note": "verb form"
+        },
+        {
+          "text": "The conditions are mars are to harsh",
+          "note": "are/of, to/too, capitalisation"
+        },
+        {
+          "text": "expiditons",
+          "note": "spelling"
+        },
+        {
+          "text": "Eventhough",
+          "note": "spelling"
+        },
+        {
+          "text": "small vallys and ridges",
+          "note": "spelling"
+        },
+        {
+          "text": "this peice of information",
+          "note": "spelling"
+        },
+        {
+          "text": "high resoloution picture",
+          "note": "spelling"
+        },
+        {
+          "text": "why cant Mars make its own land forms.",
+          "note": "missing apostrophe and no question mark"
+        }
+      ]
+    }
+  }
+}

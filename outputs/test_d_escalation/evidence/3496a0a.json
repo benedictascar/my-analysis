@@ -1,0 +1,212 @@
+{
+  "essay_id": "3496a0a",
+  "context": "Essay explicitly refers to 'the article' (face on Mars, Viking photos), so the Source-Based rubric applies. Writer adopts a persona of a NASA scientist. Source use is by paraphrase of the article, no direct quotation.",
+  "criteria": {
+    "position": {
+      "summary": "Clear stance that the face on Mars is not an alien artifact but a natural landform. Reasoning: absence of other ruins, scientists would not hide facts, photo quality and shadows explain the face. Writer adopts a NASA scientist persona. Some reasoning is loose or repetitive.",
+      "quotes": [
+        {
+          "text": "The truth is there is no face on Mars.",
+          "note": "thesis statement"
+        },
+        {
+          "text": "And I as a scientist at NASA will give you reason and facts on why it is flase.",
+          "note": "persona and promise of reasons"
+        },
+        {
+          "text": "Scientist love to share facts or truth, it is their second nature.",
+          "note": "rebuttal reasoning"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to the article for three photos (1976, 1998, 2001) and for shadow explanation of the eyes, nose and mouth. Also uses comparison with Earth civilizations (Inca, Maya, Aztec, Egyptian) as general example. Source use is paraphrased, with some vague details.",
+      "quotes": [
+        {
+          "text": "The article state that there were three perfect shot of the picture taken one from 1976, 1998, and 2001.",
+          "note": "explicit source reference"
+        },
+        {
+          "text": "the dark color for the eys and nose plus mouth of the face image was cause by shadow from an angle in Mars",
+          "note": "source detail on shadow"
+        },
+        {
+          "text": "Just like in Earth there were many sign leading to ancient civilization such as the Inca, Maya, Aztec, and Egytian.",
+          "note": "outside example"
+        },
+        {
+          "text": "One of the most vauble reason is that the picture was taken in the 1900s.",
+          "note": "camera-quality argument"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Seven paragraphs-less five-paragraph structure: introduction, paragraph on lack of evidence, counterclaim paragraph, paragraph on photos/shadow, conclusion. Paragraphs are focused and progress logically; transitions are minimal.",
+      "quotes": [
+        {
+          "text": "As one can see here",
+          "note": "transitional phrase"
+        },
+        {
+          "text": "A person might claim that",
+          "note": "counterclaim signal"
+        },
+        {
+          "text": "Thus all these facts and research from scientists",
+          "note": "concluding transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with background on Viking 1 photo and media influence, then states there are many reasons it is false and promises facts as a NASA scientist.",
+          "quotes": [
+            {
+              "text": "due to Viking 1 capturing a picture of what seem to be a face on Mars",
+              "note": "background"
+            },
+            {
+              "text": "There are many reason why this information is false.",
+              "note": "preview of argument"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: no other signs of civilization on Mars; photo technology was less advanced; the three photos differ; shadows created the face look.",
+          "quotes": [
+            {
+              "text": "If there were face on Mars there would be many more sign of life and ancient artifact or buildings from ages ago.",
+              "note": "claim 1"
+            },
+            {
+              "text": "And all these fact are poiting out that the face on Mars is a false information.",
+              "note": "claim summary"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One paragraph raises the idea that scientists could be hiding the truth and rebuts it by saying scientists love to share discoveries.",
+          "quotes": [
+            {
+              "text": "A person might claim that scientists could be hiding fact from people so they don't find out the truth about the face",
+              "note": "counterclaim"
+            },
+            {
+              "text": "And this proof that is it would be pointless for scientist to hide the truths from people.",
+              "note": "rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Restates that the face is a natural landform, says media misled people, and that people increasingly agree with scientists.",
+          "quotes": [
+            {
+              "text": "Now that the facts has been out to public people are agreeing with the scientist more and more.",
+              "note": "closing claim"
+            },
+            {
+              "text": "Thus all these facts and research from scientists leading to that the Face on Mars is FALSE but just a martian landform.",
+              "note": "final restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly plain and repetitive (facts, scientist, false, reason), with some misspelled or misused words. Sentences are mostly simple and compound with some complex ones; several are malformed or run-on.",
+      "quotes": [
+        {
+          "text": "it is their second nature",
+          "note": "idiomatic expression"
+        },
+        {
+          "text": "The media is have a great effect on the people minds",
+          "note": "malformed structure"
+        },
+        {
+          "text": "Hollywood movies, commercial, comics, and etc commercial things have fill the minds of many people with flase accusation.",
+          "note": "awkward word choice"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, repetitive vocabulary; some word choice errors such as 'spark', 'asume', 'vauble', 'disoriented'.",
+          "quotes": [
+            {
+              "text": "people have been spark with the idea",
+              "note": "wrong word form"
+            },
+            {
+              "text": "just an asume face",
+              "note": "misused word"
+            },
+            {
+              "text": "it show a disoriented face or landform",
+              "note": "word choice"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and complex sentences, with openers such as 'Just like', 'With information', 'Now that'; some sentences run-on or fragmentary.",
+          "quotes": [
+            {
+              "text": "There are many reason why this information is false. And I as a scientist at NASA will give you reason and facts on why it is flase.",
+              "note": "fragment-like sentence beginning with And"
+            },
+            {
+              "text": "With information scientist have been gathering and finding an alien being or an acient civilization on Mars is a dead end.",
+              "note": "complex but malformed"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: misspellings, missing plural and verb agreement, tense errors, missing articles, capitalisation, comma splice, spacing. Errors mostly do not block meaning.",
+      "quotes": [
+        {
+          "text": "there is abig difference in each of these shot",
+          "note": "missing space, lowercase start, plural"
+        },
+        {
+          "text": "Now that the facts has been out to public people are agreeing with the scientist more and more.",
+          "note": "agreement, missing comma"
+        }
+      ],
+      "count": 35,
+      "examples": [
+        {
+          "text": "acient",
+          "note": "spelling"
+        },
+        {
+          "text": "flase accusation",
+          "note": "spelling"
+        },
+        {
+          "text": "beleive",
+          "note": "spelling"
+        },
+        {
+          "text": "Egytian",
+          "note": "spelling"
+        },
+        {
+          "text": "technowlogy weren't as advance as nowdays",
+          "note": "spelling, form"
+        },
+        {
+          "text": "many reason",
+          "note": "plural"
+        },
+        {
+          "text": "The media is have a great effect",
+          "note": "verb form"
+        },
+        {
+          "text": "the people minds, Now that",
+          "note": "possessive, comma splice and capital"
+        }
+      ]
+    }
+  }
+}

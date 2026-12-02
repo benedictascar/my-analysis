@@ -1,0 +1,180 @@
+{
+  "essay_id": "671b52e",
+  "context": "Essay explicitly refers to source passages by author and title (Rosenthal, Duffer, Selsky), so the Source-Based rubric applies. Mechanics count is an approximate tally of spelling, capitalisation, punctuation and grammar errors.",
+  "criteria": {
+    "position": {
+      "summary": "Opening names limited car usage as the topic without a clear stance. The essay mostly summarises passages by city. The only explicit opinion comes in the last sentence, agreeing with the statements on the end of car culture. Some evaluative comments on Bogota appear.",
+      "quotes": [
+        {
+          "text": "The advantages of limited car ussage in acouple diffrent places right know.",
+          "note": "opening topic statement, not a full sentence"
+        },
+        {
+          "text": "you may have lost a everyday resorce everybody is used to but it all got replaced by something way better",
+          "note": "evaluative claim about Bogota"
+        },
+        {
+          "text": "i agree with all there statements on the end of car culture.",
+          "note": "final stated position"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on several source passages (Freiburg/Vauban, Paris smog ban, Bogota car-free day, Obama emissions goals), naming authors and giving figures such as percentages, fines and micrograms. Much is close paraphrase or copying of the sources. Little analysis ties the details to a claim.",
+      "quotes": [
+        {
+          "text": "only 70 precent of vaubans families do not own cars, and 57 precent sold there car to move here.",
+          "note": "statistics from source"
+        },
+        {
+          "text": "Almost 4,000 drivers were fined according to reuters, 27 people had their cars impounded for their reaction to the fine.",
+          "note": "Paris detail"
+        },
+        {
+          "text": "paris had 147 micrograms of particulate matter per cubic meter compared with 114 in brussels and 79.7 in londan.",
+          "note": "comparative data"
+        },
+        {
+          "text": "The car-free day is spinning into a big hit in bogota Andrew selsky stated",
+          "note": "source attribution"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Short intro, then paragraphs largely one per source, ordered Germany, US, Paris, Bogota, then a brief closing paragraph. Few transitions link paragraphs. Some paragraphs are single sentences. The final paragraph shifts to a general statement.",
+      "quotes": [
+        {
+          "text": "Robert Duffer states in his passage, \"Paris bans driving due to smog\"",
+          "note": "paragraph opens by naming source"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Introduction states the topic of limited car usage and says the passages show how different places use or avoid cars. No clear thesis.",
+          "quotes": [
+            {
+              "text": "These passages all tell about the diffrent ways of car useage, and how difrent places use cars or dont use cars.",
+              "note": "intro summary of sources"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are mostly source summaries per place. The Bogota paragraph adds a claim that the city improved after cars were stopped.",
+          "quotes": [
+            {
+              "text": "alot of new stuff after stooping all car popoulution.",
+              "note": "Bogota claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim is developed. A brief mention that some people resisted the Paris ban (fines, impounded cars) and that delivery companies complained.",
+          "quotes": [
+            {
+              "text": "delivery companies complained of lost revenue",
+              "note": "only opposing point"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph cites Rosenthal and Obama's goals, then asserts that cities are trying to improve places and states agreement. It is not clearly separated as a conclusion.",
+          "quotes": [
+            {
+              "text": "this proves that all there citys all are trying to make where they live a bettter place and not poluted",
+              "note": "concluding generalisation"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is basic and repetitive (car, cars, ban, fine), with frequent misspellings and some wrong word choices. Sentences are mostly simple or run-on, with some copied from sources and a few compound ones. Little deliberate variety.",
+      "quotes": [
+        {
+          "text": "alot of new stuff after stooping all car popoulution.",
+          "note": "informal or imprecise wording"
+        },
+        {
+          "text": "They are all pretisipated in the no car day or no cars at all.",
+          "note": "misused word"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly everyday words, some topic terms from sources (particulate matter, appropriations, impounded). Informal phrases and misspellings alter word choice.",
+          "quotes": [
+            {
+              "text": "particulate matter",
+              "note": "topic term from source"
+            },
+            {
+              "text": "way better you even got new things built thats alot better than a dirty city",
+              "note": "informal wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short sentences, long run-ons, and one rhetorical question. Several sentences are fused or fragmentary.",
+          "quotes": [
+            {
+              "text": "Did everone go with the rule no, Almost 4,000 drivers were fined",
+              "note": "question followed by comma-spliced answer"
+            },
+            {
+              "text": "Paris enforced a partical driving ban to clear the air of the global city.",
+              "note": "simple declarative"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Pervasive errors in spelling, capitalisation, punctuation, run-ons, and word confusion (there/their, know/now). Some sentences remain readable but many are hard to parse.",
+      "quotes": [
+        {
+          "text": "The advantages of limited car ussage in acouple diffrent places right know.",
+          "note": "spelling and word errors, fragment"
+        },
+        {
+          "text": "that alot right.? ye sthe goal",
+          "note": "punctuation and spacing errors"
+        }
+      ],
+      "count": 55,
+      "examples": [
+        {
+          "text": "Germsn Suburb",
+          "note": "spelling"
+        },
+        {
+          "text": "they all have given up there cars",
+          "note": "there for their, run-on"
+        },
+        {
+          "text": "near the french and swiss boarders",
+          "note": "capitalisation and spelling"
+        },
+        {
+          "text": "there re only two large garages at the edge of th development",
+          "note": "missing letters"
+        },
+        {
+          "text": "this is now a result only 70 precent",
+          "note": "capitalisation, spelling, unclear"
+        },
+        {
+          "text": "Motorists with even-numbered license plates were ordered to leave theier cars",
+          "note": "spelling"
+        },
+        {
+          "text": "states ing her passage",
+          "note": "typo"
+        },
+        {
+          "text": "newerand nicer",
+          "note": "missing space"
+        }
+      ]
+    }
+  }
+}

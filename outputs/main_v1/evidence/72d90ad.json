@@ -1,0 +1,212 @@
+{
+  "essay_id": "72d90ad",
+  "context": "Essay refers once to a source ('Small rules metioned in the article'), describing an even/odd licence plate driving rule, so the Source-Based rubric applies. Otherwise it relies on general claims and analogies.",
+  "criteria": {
+    "position": {
+      "summary": "Argues America should limit car usage for three reasons: air pollution, car accidents and laziness. Position is stated in the introduction and repeated in the conclusion. Reasoning relies on analogies (hamster in a ball, dominoes), rhetorical questions and unsupported generalisations. Some reasoning is questionable, e.g. gases 'break apart the atmosphere'. Briefly engages objections.",
+      "quotes": [
+        {
+          "text": "America should limit car usage for simple reasons like air pollution, car accidents, and lazyness.",
+          "note": "thesis statement"
+        },
+        {
+          "text": "Think of the earth as a hamster in a ball.. The hamster is the earth and the ball is out atmosphere.",
+          "note": "analogy used as reasoning"
+        },
+        {
+          "text": "Yes it's bad for you but it hurts the earth mostly the gases break apart the atmosphere we have around to block other fumes from other places out.",
+          "note": "questionable causal explanation"
+        },
+        {
+          "text": "Think of it like dominos stacked in a line you knock one down and it just starts all tumbling in order.",
+          "note": "analogy for highway accidents"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Only one reference to a source text, the 'article', paraphrasing the even/odd licence plate rule. Other support is general: China smog claim, rhetorical questions, analogies, gas price remark. No statistics or specific facts; the China claim is asserted without citation. Source detail is used to support the accident-reduction claim.",
+      "quotes": [
+        {
+          "text": "Small rules metioned in the article are very interesting like cars with even licence plates were allowed to drive on mondays for example",
+          "note": "only explicit source reference"
+        },
+        {
+          "text": "In places like China there's a huge problem caused by all the cars.. it's called smog.",
+          "note": "general example, no citation"
+        },
+        {
+          "text": "Well China is the most populated country in the world and almost everyone has a car.",
+          "note": "unsupported factual claim"
+        },
+        {
+          "text": "I think if this rules was implemented atleast 2 times a week it would help reduce the amout of accidents.",
+          "note": "applies source rule to claim"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, air pollution, accidents, laziness/walking, conclusion. Transitions are signalled with phrases like 'To kick this off', 'Moving along', 'We're almost there', 'To conclude'. Includes an acknowledged digression and asides addressing the reader. Conclusion restates the three reasons.",
+      "quotes": [
+        {
+          "text": "To kick this off, limiting the usage of cars would reduce the amout of air pollution that we are surrounded in now.",
+          "note": "start of first body paragraph"
+        },
+        {
+          "text": "Altough this is off topic but limiting the amout of cars on a freeway or highway per hour will limit the amout of accidents aswell. Back to the point,",
+          "note": "self-acknowledged digression"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a general claim that almost every American has a car, then a hook about looking around the neighbourhood, notes the car harms the air, and ends with a thesis naming three reasons.",
+          "quotes": [
+            {
+              "text": "Almost every American has a car.",
+              "note": "opening sentence"
+            },
+            {
+              "text": "America should limit car usage for simple reasons like air pollution, car accidents, and lazyness.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three main claims, one per body paragraph: pollution (fumes, China smog), accidents (even/odd plate rule, highway pileups) and laziness (walk or bike short distances, save money). Each is supported by analogies, asides and brief examples.",
+          "quotes": [
+            {
+              "text": "Moving along, Car accidents is a very big thing everywhere it causes thousands of deaths and injuries.",
+              "note": "accident claim"
+            },
+            {
+              "text": "If you live 10 minutes away from a supermarket or small convienience store just walk there..",
+              "note": "laziness claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Brief imagined objections in quoted speech, each answered quickly: that breathing fumes would mean death, and that teens could simply be stopped from driving. Also concedes people may be in a hurry.",
+          "quotes": [
+            {
+              "text": "well yeah you can do that but how will they learn for themselves?",
+              "note": "response to teen-driving objection"
+            },
+            {
+              "text": "I would understand if you're in a hurry but seriously..",
+              "note": "concession"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Begins with 'To conclude', restates the need to limit cars and the three problems, stresses air pollution, calls for more laws on smog and greenhouse gases, and ends with a hope the reader learned something.",
+          "quotes": [
+            {
+              "text": "To conclude, we need to start limiting the usage of cars in order to reduce alot of problems in our enviornment.",
+              "note": "conclusion opening"
+            },
+            {
+              "text": "We need more laws to help reduce the amount of smog and greenhouse gases that we have here today in our world.",
+              "note": "closing call for action"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Conversational, informal register with direct address to the reader, exclamations and rhetorical questions. Vocabulary is mostly basic and repetitive ('really bad', 'very bad', 'a big thing'), with some misused words. Sentences are mix of short simple ones and longer run-ons; frequent sentence starters like 'Think of', 'Now', 'Well'.",
+      "quotes": [
+        {
+          "text": "We need to get our butts up and walk places because our car isn't our only source of transportation!",
+          "note": "informal register"
+        },
+        {
+          "text": "Think of fog all over the place but its black and smells really bad.",
+          "note": "simple descriptive wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly everyday words, repeated phrases (very bad, really bad, alot, everything), colloquial expressions. A few more specific terms such as 'contaminate', 'greenhouse gases', 'revolving'. Some word confusions: effect/affect, there/their.",
+          "quotes": [
+            {
+              "text": "All the fumes coming out of those cars cause all that smog to contaminate everything there.",
+              "note": "more specific word choice"
+            },
+            {
+              "text": "Something people don't see when they're driving there car is what there doing to the enviornment",
+              "note": "word confusion"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mixes short exclamations and questions with longer compound sentences. Several run-ons and comma-splices, and some fragment-like sentences. Frequent use of imperatives and second-person constructions.",
+          "quotes": [
+            {
+              "text": "Think about it millions of cars on and running everyday, sometimes if you look closely thers black gas coming out of the exhaust pipe..",
+              "note": "run-on sentence"
+            },
+            {
+              "text": "Out of millions of cars where do you think all those fumes go? they don't just dissapear!",
+              "note": "question then exclamation"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors throughout: many misspellings, missing or wrong capitalisation and apostrophes, run-on sentences, repeated double periods, subject-verb and word-form errors, effect/affect confusion. Meaning remains mostly clear. Count is an approximate tally of distinct errors.",
+      "quotes": [
+        {
+          "text": "I'm almost positive if you were to look everyone woukd have a car",
+          "note": "misspelling"
+        },
+        {
+          "text": "It reduce alot of problems we have, and stress.",
+          "note": "agreement and spelling"
+        },
+        {
+          "text": "Car accidents is a very big thing everywhere it causes thousands of deaths and injuries.",
+          "note": "agreement, run-on"
+        },
+        {
+          "text": "This is something we should look out for ecause it is a very negative thing we have.",
+          "note": "typo"
+        }
+      ],
+      "count": 50,
+      "examples": [
+        {
+          "text": "woukd",
+          "note": "spelling"
+        },
+        {
+          "text": "aarons",
+          "note": "spelling (errands)"
+        },
+        {
+          "text": "lazyness",
+          "note": "spelling"
+        },
+        {
+          "text": "saftey",
+          "note": "spelling"
+        },
+        {
+          "text": "breating",
+          "note": "spelling"
+        },
+        {
+          "text": "if this rules was implemented",
+          "note": "agreement"
+        },
+        {
+          "text": "These things just don't effect you, if effects everyone including the envornment.",
+          "note": "affect/effect, agreement, spelling"
+        },
+        {
+          "text": "how ever we should stop revolving our selves around our car",
+          "note": "word splits"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "essay_id": "5ce6e6e",
+  "context": "Essay explicitly refers to 'source 2' and 'source 4', so the Source-Based rubric applies. Single-paragraph body after a short intro; no counterclaim section and no separate conclusion paragraph.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the position that cars should not be used in excess, giving three reasons in the thesis: environment damage, money, stress. Body develops environment and cost; stress is never developed. Reasoning includes inferences drawn from source details (Paris ban, falling car purchases).",
+      "quotes": [
+        {
+          "text": "they sould not be used in excess because they could damage our evironment, save people money, and even make people stressed.",
+          "note": "thesis with three reasons"
+        },
+        {
+          "text": "this just proves the point that cars generate so much expense that most every day americans cant even afford one.",
+          "note": "inference drawn from source claim"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Cites two sources by number. Source 2 is quoted directly about the Paris driving ban and smog clearing; source 4 is paraphrased about Americans buying fewer cars during the recession. Some unsupported general claims about cost and first world countries.",
+      "quotes": [
+        {
+          "text": "accroding to source 2 \"after days of poluttion paris enforced a partial driving ban to clear the air of the global city\"",
+          "note": "direct quote from source 2"
+        },
+        {
+          "text": "surprizingly accoring to source 4 americans are no longer bying as much cars due to the recession.",
+          "note": "paraphrase of source 4"
+        },
+        {
+          "text": "many americans spend a large portion of their income filling their cars gas thank.",
+          "note": "general claim without cited source"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Two paragraphs: a short introduction with thesis and one long body paragraph covering environment then cost, joined by 'another reason'. No stress section, no counterclaim, no concluding paragraph; the essay ends on a cost point.",
+      "quotes": [
+        {
+          "text": "another reason why people shouldnt use cars so often is because they are very expensive to maintain.",
+          "note": "transition to second reason, mid-paragraph without a break"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opening paragraph states cars are a necessity, then gives thesis naming three harms.",
+          "quotes": [
+            {
+              "text": "over the years cars have become a necessity in first world countries",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Two claims developed: cars harm the environment, and cars are expensive. A third (stress) is only named in the thesis.",
+          "quotes": [
+            {
+              "text": "Cars are one of the main pollutants in the earth.",
+              "note": "first claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No real counterclaim. The intro concedes cars are useful, and one sentence regrets the French repeal of the ban.",
+          "quotes": [
+            {
+              "text": "although these new innovations in technology are overly useful",
+              "note": "brief concession in intro"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "No separate conclusion; the essay ends with a statement about people driving less and earning more.",
+          "quotes": [
+            {
+              "text": "if people drove there cars less there would be a significant increase in the amount of money they gain each month.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Mostly plain vocabulary with some more advanced words (necessity, pollutants, astonishing, significant). Sentences are mostly medium-length with some subordinate clauses; a few run-on sentences. Little structural variety.",
+      "quotes": [
+        {
+          "text": "it is astonishing to see how just limiting cars has such a good effect on the environment",
+          "note": "more advanced phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Generally everyday words with some stronger choices; many misspellings affect the words.",
+          "quotes": [
+            {
+              "text": "Cars are one of the main pollutants in the earth.",
+              "note": "topic-specific word"
+            },
+            {
+              "text": "a significant increase in the amount of money",
+              "note": "formal phrase"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple and complex sentences, including 'although' and 'because' clauses. Some sentences run together without punctuation.",
+          "quotes": [
+            {
+              "text": "although it isnt a good thing that the french did not keep this law, it is astonishing to see how just limiting cars has such a good effect on the environment another reason why",
+              "note": "run-on joining two sentences"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: many misspellings, missing capitalisation at sentence starts and for proper nouns, missing apostrophes, a comma splice, run-ons, a wrong homophone and a wrong word.",
+      "quotes": [
+        {
+          "text": "alot of people wouldnt even have a job",
+          "note": "spelling and apostrophe"
+        },
+        {
+          "text": "accroding to source 2",
+          "note": "misspelling"
+        },
+        {
+          "text": "there cars",
+          "note": "wrong homophone"
+        }
+      ],
+      "count": 28,
+      "examples": [
+        {
+          "text": "over the years cars have become a necessity in first world countries, they are used every day",
+          "note": "lowercase start and comma splice"
+        },
+        {
+          "text": "sould not be used in excess because they could damage our evironment",
+          "note": "two misspellings"
+        },
+        {
+          "text": "as a mater of fact",
+          "note": "lowercase start, misspelling"
+        },
+        {
+          "text": "poluttion paris",
+          "note": "misspelling, uncapitalised Paris"
+        },
+        {
+          "text": "clearely",
+          "note": "misspelling"
+        },
+        {
+          "text": "recind the ban for odd numbered plated",
+          "note": "misspelling, wrong word"
+        },
+        {
+          "text": "filling their cars gas thank",
+          "note": "wrong word, missing 'with'"
+        },
+        {
+          "text": "bying as much cars",
+          "note": "misspelling, 'many'"
+        }
+      ]
+    }
+  }
+}

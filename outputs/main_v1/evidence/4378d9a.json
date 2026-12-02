@@ -1,0 +1,188 @@
+{
+  "essay_id": "4378d9a",
+  "context": "Essay refers explicitly to 'the article' and quotes it once, so the Source-Based rubric applies. Three short paragraphs; the topic is facial action coding (FACS) reading emotions.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a position that reading expressions would be beneficial, though the opening hedges ('good in so many ways, but at the same time it wouldn't'). Reasoning is asserted with little elaboration; applications named are schools, jail and depression patients. One justification is offered by analogy to a painting.",
+      "quotes": [
+        {
+          "text": "Being able to read the expression's of people would actually be good in so many ways, but at the same time it wouldn't",
+          "note": "opening stance with hedge and no explanation of the 'wouldn't'"
+        },
+        {
+          "text": "this is actually trust worthy because if it worked on a painting it will work on a person",
+          "note": "only explicit reasoning for reliability"
+        },
+        {
+          "text": "facs could really benefit the world a lot more than some people may think",
+          "note": "restated position in conclusion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to 'the article' and includes one direct quotation about a classroom computer detecting confusion or boredom. Other support is general assertion (teachers checking students' feelings, jail guilt, depression). Painting reference is mentioned without explanation. No further source details.",
+      "quotes": [
+        {
+          "text": "The article it's self shows everyone how facs could benefit everything so much more",
+          "note": "general reference to source"
+        },
+        {
+          "text": "says \"A classroom computer could recognize when a student is becoming confused or bored\"",
+          "note": "only direct quotation from source"
+        },
+        {
+          "text": "you could see if they are actually guilty or not",
+          "note": "unsupported claim about jail use"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs: opening statement, one body paragraph on schools and jail, and a short 'In conclusion' paragraph. Ideas progress from schools to other areas, then repeated in the conclusion. The body paragraph is broken mid-sentence by a paragraph break. No counterclaim addressed beyond the opening hedge.",
+      "quotes": [
+        {
+          "text": "In conclusion facs could really benefit the world a lot more than some people may think",
+          "note": "explicit concluding marker"
+        },
+        {
+          "text": "It could really help other things like people that get sent to jail",
+          "note": "transition to second application"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "First paragraph states the general position and previews the school example, in one long sentence.",
+          "quotes": [
+            {
+              "text": "being able to see what a person is feeling could be good for schools in the way that teachers could see if students are enjoying the way they teach or if they just get bored",
+              "note": "school example in intro"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: benefits for schools (teachers gauge student interest), for jail (judging guilt), and for depression patients. Each is stated briefly.",
+          "quotes": [
+            {
+              "text": "teacher need to check how students see their class from it being boring to it being fun",
+              "note": "school claim"
+            },
+            {
+              "text": "people that have patients with depression",
+              "note": "third application, in conclusion"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim is developed. Only the opening phrase 'but at the same time it wouldn't' hints at an opposing view and is not explained.",
+          "quotes": [
+            {
+              "text": "but at the same time it wouldn't",
+              "note": "only hint of an opposing side"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Short final paragraph beginning 'In conclusion' that restates benefits for schools, jail, depression and jobs involving emotions.",
+          "quotes": [
+            {
+              "text": "from schools to other areas like jail or even people that have patients with depression and all of those jobs that involve emotions",
+              "note": "summary of applications"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and repetitive, with 'good', 'benefit' and 'actually' recurring. Sentences are mostly long and joined loosely with 'and', 'because' and 'from...to'. Some word choice issues.",
+      "quotes": [
+        {
+          "text": "could really benefit schools all around the world",
+          "note": "general phrasing"
+        },
+        {
+          "text": "actually trust worthy",
+          "note": "informal word usage"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday vocabulary; repeated 'really', 'actually', 'good', 'benefit'. One topic term ('facs') used. Minimal precise or academic wording.",
+          "quotes": [
+            {
+              "text": "would actually be good in so many ways",
+              "note": "generic wording"
+            },
+            {
+              "text": "could really benefit the world a lot more",
+              "note": "repeated 'really benefit'"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly long, run-on style sentences linked by conjunctions with little punctuation; no clearly short or varied constructions. One embedded quotation.",
+          "quotes": [
+            {
+              "text": "It could really help other things like people that get sent to jail you could see if they are actually guilty or not and this is actually trust worthy because if it worked on a painting it will work on a person",
+              "note": "long run-on sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: apostrophe misuse, subject-verb agreement, spelling or spacing, run-on sentences and comma splices, missing capitalisation of the acronym, missing end punctuation, and a mid-sentence paragraph break. Meaning is mostly understandable.",
+      "quotes": [
+        {
+          "text": "read the expression's of people",
+          "note": "incorrect apostrophe"
+        },
+        {
+          "text": "The article it's self",
+          "note": "it's for itself, and split word"
+        },
+        {
+          "text": "teacher need to check",
+          "note": "agreement"
+        },
+        {
+          "text": "trust worthy",
+          "note": "spacing"
+        }
+      ],
+      "count": 9,
+      "examples": [
+        {
+          "text": "expression's",
+          "note": "apostrophe error"
+        },
+        {
+          "text": "it's self",
+          "note": "wrong form"
+        },
+        {
+          "text": "teacher need",
+          "note": "agreement and plural"
+        },
+        {
+          "text": "trust worthy",
+          "note": "should be one word"
+        },
+        {
+          "text": "facs",
+          "note": "acronym not capitalised"
+        },
+        {
+          "text": "but at the same time it wouldn't, being able to see",
+          "note": "comma splice"
+        },
+        {
+          "text": "from it being boring to it being fun it would always be good",
+          "note": "run-on"
+        },
+        {
+          "text": "on a person",
+          "note": "final sentence of paragraph lacks end punctuation"
+        }
+      ]
+    }
+  }
+}

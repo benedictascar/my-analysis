@@ -1,0 +1,191 @@
+{
+  "essay_id": "a9e55ea",
+  "context": "Essay explicitly cites named source articles (Rosenthal, Selsky), so the Source-Based rubric applies. Topic is limiting car use. Essay has many spelling, grammar and punctuation errors.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the position that limiting car use benefits the world, health and happiness. Reasoning is mostly assertion plus source quotes; some leaps (e.g. US greenhouse share to better place to live). Ends with an open question and no developed resolution.",
+      "quotes": [
+        {
+          "text": "A world with cleaner air is what we would have if everyone limited the use of their cars.",
+          "note": "main claim of body"
+        },
+        {
+          "text": "So if you ask me the would would be better without using cars everyday it's a win win situation.",
+          "note": "stated opinion"
+        },
+        {
+          "text": "So what comes now that the world is limiting the use of cars?",
+          "note": "closing question"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on three named articles: Rosenthal's German suburb and car culture pieces and Selsky's Bogota piece. Uses direct quotes (emissions figures, Heidrun Walter, a businessman, Bogota improvements) and some paraphrase (fine of $25, car-free day). Explanation of how quotes support claims is brief; one quote is followed by an unfinished sentence.",
+      "quotes": [
+        {
+          "text": "Passenger cars are responsible for 12 percent of greenhouse gas emissions in Europe... and up to 50 percent in some car-intensive areas in the united states.",
+          "note": "quoted statistic from Rosenthal"
+        },
+        {
+          "text": "When i had a car i was always tense. I'm much happier this way.",
+          "note": "quote from Heidrun Walter"
+        },
+        {
+          "text": "The violators that drove their car are faced with a fine of $25.",
+          "note": "detail from Bogota article"
+        },
+        {
+          "text": "If a mother of two says that not using her car makes her happier.",
+          "note": "incomplete sentence after quote"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: hook introduction, then body paragraphs on air quality, health and mood, worldwide participation, and a short conclusion. Mostly one idea per paragraph, with some drifting and abrupt source references. Few transitions beyond 'So'.",
+      "quotes": [
+        {
+          "text": "People all around the world are taking part in limiting the use of cars.",
+          "note": "topic sentence of paragraph 4"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with rhetorical questions and an imagined car-free world, ending with a loosely worded statement of view.",
+          "quotes": [
+            {
+              "text": "Have you ever wondered what it would be like to live in a world with not a lot of car usage?",
+              "note": "opening hook"
+            },
+            {
+              "text": "That sound interesting I feel like the world is slowly coming to a stopping point with car use.",
+              "note": "closest thing to thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: cleaner air, better health and mood, and growing worldwide movement away from cars. Each supported by source citations.",
+          "quotes": [
+            {
+              "text": "Limiting the use of you care can greatly help everyone.",
+              "note": "health and mood claim"
+            },
+            {
+              "text": "People all over the word are all trying to help out the world by limiting the use of cars.",
+              "note": "global trend claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is raised or answered.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Short final paragraph restates that limiting cars improves the world, adds a Bogota quote, then ends with a question.",
+          "quotes": [
+            {
+              "text": "The world is on a better path with people trying to limit the use of their cars.",
+              "note": "conclusion opening"
+            },
+            {
+              "text": "So what comes now that the world is limiting the use of cars?",
+              "note": "final line"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Mostly plain, repetitive vocabulary ('limit the use of cars' recurs) with some word-choice slips. Sentences are mostly simple or run-on, with occasional questions and some longer combined sentences.",
+      "quotes": [
+        {
+          "text": "You'd be helping yourself and the world by making you fit and the world's pollution decrees.",
+          "note": "word choice and parallelism problem"
+        },
+        {
+          "text": "it's a win win situation",
+          "note": "idiomatic phrase"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday vocabulary, repeated phrasing, and several wrong or misspelled words.",
+          "quotes": [
+            {
+              "text": "the world's pollution decrees",
+              "note": "wrong word"
+            },
+            {
+              "text": "People all over the word are all trying to help out the world",
+              "note": "repetition of 'world' and wrong word"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of rhetorical questions, short statements, and long run-on sentences; many sentences begin with 'The United States' or 'People'.",
+          "quotes": [
+            {
+              "text": "That would be great right?",
+              "note": "short question"
+            },
+            {
+              "text": "She says that the worlds car culture is slowly coming to a end fewer people are getting their licenses and more are organizing their social lives and summer jobs around where they could was or take a buss to.",
+              "note": "run-on"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, agreement, word forms, capitalization, missing punctuation, run-ons and fragments. Meaning is mostly clear.",
+      "quotes": [
+        {
+          "text": "walking or ridding a bike",
+          "note": "spelling"
+        },
+        {
+          "text": "Having limited the use of your car it would as help you mentally.",
+          "note": "word order/omission"
+        },
+        {
+          "text": "In the articel",
+          "note": "spelling"
+        }
+      ],
+      "count": 22,
+      "examples": [
+        {
+          "text": "ridding a bike",
+          "note": "spelling"
+        },
+        {
+          "text": "pollution decrees",
+          "note": "wrong word"
+        },
+        {
+          "text": "That sound interesting I feel",
+          "note": "agreement, missing punctuation"
+        },
+        {
+          "text": "in the united states",
+          "note": "capitalization"
+        },
+        {
+          "text": "you care",
+          "note": "spelling"
+        },
+        {
+          "text": "it would as help",
+          "note": "word order"
+        },
+        {
+          "text": "When i had a car",
+          "note": "capitalization"
+        },
+        {
+          "text": "coming to a end",
+          "note": "article/run-on"
+        }
+      ]
+    }
+  }
+}

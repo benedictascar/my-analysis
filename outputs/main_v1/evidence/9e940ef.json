@@ -1,0 +1,196 @@
+{
+  "essay_id": "9e940ef",
+  "context": "Essay refers once to a source text (\"like said in the story\") and to NASA, so the Source-Based rubric may apply; no specific source details are cited. Topic is the Face on Mars.",
+  "criteria": {
+    "position": {
+      "summary": "States the Face on Mars is a landform, not made by aliens, and restates this as a final opinion. Reasons are personal speculation: no hair or details, size, holes on forehead, no big hole nearby. Includes a speculative claim that scientists spoke for taxpayer money. Closing concedes people could see eyes, nose and lips.",
+      "quotes": [
+        {
+          "text": "I think the face on mars is a land form becasue.",
+          "note": "opening position; sentence breaks off after 'because'"
+        },
+        {
+          "text": "And I also think they said whatever they could just to have the chance for tax payers.",
+          "note": "speculative motive claim"
+        },
+        {
+          "text": "it looks like a bunny or dog dont mean someone made it look like one somethings just happen that way.",
+          "note": "reasoning by analogy for chance resemblance"
+        },
+        {
+          "text": "So my final opinion on this is that it is fake",
+          "note": "restated position"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Little explicit source use: one reference to 'the story' and one to NASA photos being a coincidence. Evidence is mostly the writer's own reasoning plus a few facts that may come from the text (two miles long, lava dome in a mesa, Snake River in Idaho). No direct quotation or detailed attribution.",
+      "quotes": [
+        {
+          "text": "I tink it is a huge rock formation like said in the story.",
+          "note": "only explicit reference to source"
+        },
+        {
+          "text": "A lave dome in a mesa is the same hight as the face of marrs also.",
+          "note": "possible source fact, not attributed"
+        },
+        {
+          "text": "nasa said after they took pitures it was just a quensedence that it looked like a humans head.",
+          "note": "reference to NASA conclusion"
+        },
+        {
+          "text": "there is landfroms in the united states like the snake river of Idaho",
+          "note": "example of landform"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three body paragraphs with no formal introduction; the first paragraph opens with a position and a fragment. Ideas come in a loose list joined by 'And I think'. The second paragraph continues the reasoning, and the last begins 'So my final opinion'. Counterclaim appears only in the last sentence.",
+      "quotes": [
+        {
+          "text": "So I physicaly think it would be inpossible to make soemthing that huge of a human.",
+          "note": "start of second paragraph, 'So' transition"
+        },
+        {
+          "text": "And I alsp thought it was fake cause the other mountain by it.",
+          "note": "tacked-on point at end of paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Position stated in the first sentence, followed by a fragment about a few scientists and aliens. No background or preview of reasons.",
+          "quotes": [
+            {
+              "text": "Only a few scientist thought it had something to do with aleins.",
+              "note": "fragment following the position"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are a series of short personal reasons: lack of detail, size, forehead holes, no excavation hole, chance resemblance. Often introduced with 'And I think' and loosely connected.",
+          "quotes": [
+            {
+              "text": "And I think it it was real it would be more detailed by maybe making hair eyebrow's or mustache.",
+              "note": "claim about missing detail"
+            },
+            {
+              "text": "And I think there would be a giant hole around the face",
+              "note": "claim about missing excavation"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "The aliens view is mentioned briefly at the start; the only acknowledgement of the other side is the last sentence conceding why people see a face. No rebuttal developed.",
+          "quotes": [
+            {
+              "text": "I could see why people say that cause I see eyes a nose and lips.",
+              "note": "concession in final sentence"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph begins with 'So my final opinion', restates the position, adds the NASA point, and ends with a concession rather than a summary.",
+          "quotes": [
+            {
+              "text": "So my final opinion on this is that it is fake and noone could make this unless you had thoulsands and thoulsands of people.",
+              "note": "restated position"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly everyday vocabulary with some repeated 'I think'. Some word-choice problems ('fake' for natural, 'physicaly', 'quensedence'). Sentences are mostly short or simple, with fragments beginning with 'And' or 'To'; a few longer compound sentences strung with 'and'.",
+      "quotes": [
+        {
+          "text": "its like a cloud kinda just because it looks like a bunny or dog",
+          "note": "informal phrasing"
+        },
+        {
+          "text": "if they can fly a space ship to mars they have to be pretty smart.",
+          "note": "conditional sentence"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday words; 'I think' repeated many times; a few attempts at less common words are misspelled.",
+          "quotes": [
+            {
+              "text": "it was just a quensedence that it looked like a humans head",
+              "note": "attempt at 'coincidence'"
+            },
+            {
+              "text": "I physicaly think it would be inpossible",
+              "note": "adverb attempt"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of fragments, short statements and a few long run-ons; many sentences begin with 'And' or 'I think'. Some conditional and causal structures.",
+          "quotes": [
+            {
+              "text": "To pay to help build the rocket or rover to get pictures of mars and study the surface.",
+              "note": "fragment"
+            },
+            {
+              "text": "And it is two miles lonf I dont think something would do that.",
+              "note": "run-on"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, missing apostrophes, sentence fragments, run-ons, wrong word choice (were/where, mad/made, oh/of), and inconsistent capitalisation of proper nouns. Meaning is mostly clear but a few sentences are hard to follow. Count is approximate.",
+      "quotes": [
+        {
+          "text": "I think the face on mars is a land form becasue. Only a few scientist",
+          "note": "misspelling, fragment, no capitals on Mars"
+        },
+        {
+          "text": "And I think it it was real",
+          "note": "repeated word, 'it' for 'if'"
+        },
+        {
+          "text": "because were they needed the rock",
+          "note": "wrong word 'were'"
+        }
+      ],
+      "count": 30,
+      "examples": [
+        {
+          "text": "becasue",
+          "note": "spelling"
+        },
+        {
+          "text": "aleins",
+          "note": "spelling"
+        },
+        {
+          "text": "eyebrow's",
+          "note": "incorrect apostrophe"
+        },
+        {
+          "text": "lonf",
+          "note": "spelling"
+        },
+        {
+          "text": "dont",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "landfroms",
+          "note": "spelling"
+        },
+        {
+          "text": "we never mad that",
+          "note": "wrong word"
+        },
+        {
+          "text": "thoulsands and thoulsands",
+          "note": "spelling twice"
+        }
+      ]
+    }
+  }
+}

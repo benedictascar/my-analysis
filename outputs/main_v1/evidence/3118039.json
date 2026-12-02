@@ -1,0 +1,159 @@
+{
+  "essay_id": "3118039",
+  "context": "Essay explicitly refers to the article \"The Challenge of Exploring Venus\", quotes it and cites paragraph 8, so the Source-Based rubric applies. Mechanics count is my tally of spelling, punctuation, capitalisation and grammar errors.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the position that the author supports studying Venus despite dangers. Mostly summarises the article and restates the author's view; the writer's own opinion appears briefly in the last paragraph. Little original reasoning; one interpretive sentence about exploring being important in life.",
+      "quotes": [
+        {
+          "text": "I think the author supports the idea that studying venus is a worthy pursuit despite the dangesrs",
+          "note": "stated position, closing paragraph"
+        },
+        {
+          "text": "In this paragraph the author is telling us that exploring things is important in life in order to se what else is out there",
+          "note": "the essay's interpretation of the quote"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws directly on the article with three direct quotations, one cited by paragraph number (paragraph 8). Also paraphrases article details on heat, pressure and floating 30 miles above Venus. Quotes are largely left with brief explanation.",
+      "quotes": [
+        {
+          "text": "Venus was probably covered largely with oceans and could have supported various forms of life, just like earth.",
+          "note": "quoted from article"
+        },
+        {
+          "text": "In paragraph 8 the author states",
+          "note": "explicit source citation"
+        },
+        {
+          "text": "the temperatures are so hot they melt most of the space crafts and the pressure so high that a submarine would be crushed",
+          "note": "paraphrase of article details"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Four paragraphs: summary of article, author's support with quotes, paragraph 8 quote and comment, short conclusion. Stays on topic; progression is mostly sequential summary with some repetition of the same claim.",
+      "quotes": [
+        {
+          "text": "The author also thinks its a good idea to keep studying venus because",
+          "note": "additive transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by summarising the article's topic (NASA exploring Venus) rather than stating a thesis; position comes later.",
+          "quotes": [
+            {
+              "text": "The Challenge of Exploring Venus is about NASA wanting to figure out a way to get to venus",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims that the author supports studying Venus because of its earth-like past and features, and that exploration has value; each backed by a quotation.",
+          "quotes": [
+            {
+              "text": "The author thinks it important to get to Venus but also want to be safe about it.",
+              "note": "claim in paragraph 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No explicit counterclaim or rebuttal; dangers of Venus are mentioned in the introduction as description only.",
+          "quotes": [
+            {
+              "text": "Venus however is not a planet where you can just go to",
+              "note": "acknowledges difficulty, not framed as counterargument"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Single sentence restating the position and noting the article gives many examples.",
+          "quotes": [
+            {
+              "text": "by giving us so many examples as to why it might be a good idea to work through the dangers",
+              "note": "closing restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly general vocabulary with some repetition (venus, author, dangers, get to). A few more specific words from the article appear. Sentences are mostly simple or long and run-on with loosely joined clauses.",
+      "quotes": [
+        {
+          "text": "a submarine would be crushed",
+          "note": "concrete image"
+        },
+        {
+          "text": "not because something is wrong ,but because the are facinated by the so called",
+          "note": "long run-on construction"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday vocabulary with repetition; some words like facinated and analogus appear but misspelled; the sophisticated phrases come from quoted article text.",
+          "quotes": [
+            {
+              "text": "get a close up to the planet",
+              "note": "informal phrasing"
+            },
+            {
+              "text": "worthy persuit",
+              "note": "misspelled vocabulary"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of very long run-on sentences with many clauses and shorter plain sentences; limited use of subordination beyond 'because' and 'despite'.",
+          "quotes": [
+            {
+              "text": "Venus however is not a planet where you can just go to, the temperatures are so hot they melt most of the space crafts",
+              "note": "comma splice"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent misspellings, missing apostrophes, lowercase proper noun, comma misplacement, comma splice, wrong word forms, and misplaced punctuation around a quotation. Meaning stays understandable.",
+      "quotes": [],
+      "count": 19,
+      "examples": [
+        {
+          "text": "thingking",
+          "note": "spelling"
+        },
+        {
+          "text": "so the have to keep",
+          "note": "'they' wrong word"
+        },
+        {
+          "text": "because the are facinated",
+          "note": "'they' and spelling"
+        },
+        {
+          "text": "space craft ,but",
+          "note": "comma spacing"
+        },
+        {
+          "text": "their might have been a time",
+          "note": "their/there"
+        },
+        {
+          "text": "analogus",
+          "note": "spelling"
+        },
+        {
+          "text": "to se what else",
+          "note": "spelling"
+        },
+        {
+          "text": "whats found out there",
+          "note": "missing apostrophe"
+        }
+      ]
+    }
+  }
+}

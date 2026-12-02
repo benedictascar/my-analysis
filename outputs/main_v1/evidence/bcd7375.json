@@ -1,0 +1,159 @@
+{
+  "essay_id": "bcd7375",
+  "context": "Essay explicitly cites the source article '(Making Mona Lisan smile)', so the Source-Based rubric applies. Mechanics count is an approximate tally of spelling, punctuation, capitalisation and usage errors.",
+  "criteria": {
+    "position": {
+      "summary": "States that the Facial Action Coding System in classrooms is valuable. Reasons: students need not ask for help, teachers learn how students feel, saves time. Adds personal experience. Reasoning is mostly asserted; one claim about detecting 'oneself emotions' is loosely linked to the argument.",
+      "quotes": [
+        {
+          "text": "The Facial Action Coding System to read the emotional expressions of students in a classroom is valuable.",
+          "note": "opening position"
+        },
+        {
+          "text": "This matters because I personally think this new system will make a huge difference because I'm one of those kikds that feel afraid or embarred to ask a teacher for help.",
+          "note": "personal reasoning"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Two direct quotations from the source article, cited as Making Mona Lisa Smile: one on a computer recognising confusion and modifying lessons, one on false smiles and facial muscles. The second quote is only loosely tied to the classroom claim. Later paragraphs give unsourced reasons and a personal example.",
+      "quotes": [
+        {
+          "text": "A classroom computer could recognize when a studeny is becoming confused or bored,''Dr Huang predicts.",
+          "note": "first source quote"
+        },
+        {
+          "text": "But in a false smile,the mouth is stretched sideways using the zygomatic major and a different muscle,the risorius.",
+          "note": "second source quote"
+        },
+        {
+          "text": "Sometimes kids are afraid of asking their teachers for help because they feel embarrased",
+          "note": "unsourced reason"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Opens with a thesis and a source quote, then a second quote paragraph, then a series of short one to three sentence paragraphs on student help and teacher benefits. Ends with a personal statement and a brief closing sentence. Transitions are limited to 'Also', 'This is important because', 'This matters because'.",
+      "quotes": [
+        {
+          "text": "Also this new system can help teachers know how students are feeling towards a subject",
+          "note": "added claim with simple transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "The first paragraph states the position and immediately gives a source quote; no separate background or preview.",
+          "quotes": [
+            {
+              "text": "The Facial Action Coding System to read the emotional expressions of students in a classroom is valuable.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: system helps students get help without asking, helps teachers gauge understanding, saves time. Each is stated briefly with little elaboration.",
+          "quotes": [
+            {
+              "text": "Students are actually going to get help without having to ask a teacher",
+              "note": "claim"
+            },
+            {
+              "text": "The new system will make it easier for teachers and will also save them a huge time",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is raised or addressed.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Ends with a short closing paragraph restating that the system helps students by giving needed help and making them feel secure.",
+          "quotes": [
+            {
+              "text": "This will help alot with students education by helping them with what they need help and by making them feel more secure.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, repetitive vocabulary with frequent 'new system', 'help', 'really', 'huge', 'actually'. Sentences are mostly simple or compound, with some 'because' clauses and a few awkward or unclear constructions.",
+      "quotes": [
+        {
+          "text": "This new system is also really smart in detecting oneself emotions",
+          "note": "imprecise wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic and repetitive; informal intensifiers; one misused phrase ('oneself emotions').",
+          "quotes": [
+            {
+              "text": "will also save them a huge time",
+              "note": "imprecise word choice"
+            },
+            {
+              "text": "really smart",
+              "note": "informal"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly simple declarative sentences, several beginning 'This'; some longer sentences joined by 'because' or 'and'. Little structural variation.",
+          "quotes": [
+            {
+              "text": "Students are actually going to get help without having to ask a teacher because the Facial Action Coding System will be able to recognize if a student is confused or bored and then it's going to come in with help.",
+              "note": "long compound-complex sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Recurring misspellings, missing spaces and commas around quotations, doubled quotation marks, capitalisation slips, and some usage errors. Meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "I'm one of those kikds that feel afraid or embarred to ask a teacher for help",
+          "note": "two misspellings"
+        }
+      ],
+      "count": 16,
+      "examples": [
+        {
+          "text": "studeny",
+          "note": "spelling"
+        },
+        {
+          "text": "(Making Mona Lisan smile)",
+          "note": "title error and lowercase"
+        },
+        {
+          "text": "Dr Huang",
+          "note": "missing period"
+        },
+        {
+          "text": "like an effective human instructor''(Making Mona Lisa",
+          "note": "quotation and spacing punctuation"
+        },
+        {
+          "text": "embarrased",
+          "note": "spelling"
+        },
+        {
+          "text": "kikds",
+          "note": "spelling"
+        },
+        {
+          "text": "embarred",
+          "note": "spelling"
+        },
+        {
+          "text": "alot",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

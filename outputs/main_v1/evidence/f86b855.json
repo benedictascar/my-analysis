@@ -1,0 +1,212 @@
+{
+  "essay_id": "f86b855",
+  "context": "Essay explicitly refers to the article \"Making Mona Lisa Smile\" and the Facial Action Coding System, so the Source-Based rubric applies. Source use is paraphrase of the article, with no direct quotations from it.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance that the Facial Action Coding System is not valuable in classrooms. Supports it with three lines of reasoning: humans already read emotions, the system relies only on muscle data and detects few emotions, and student privacy concerns. Briefly acknowledges possible benefits and a possible use in investigative work.",
+      "quotes": [
+        {
+          "text": "the Facial Action Coding System's presence is not valuable in classrooms.",
+          "note": "thesis in introduction"
+        },
+        {
+          "text": "Many factors other than emotion, such as fatigue, can alter a student's appearance or behavior.",
+          "note": "reasoning about limits of the technology"
+        },
+        {
+          "text": "While this program would have little to no value in classes, it could provide help to investigative work.",
+          "note": "qualification in conclusion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to the article by title and to its author. Paraphrases article points: 3D model analysing facial muscles, reliance on muscle behaviour, and use in regulating personalised ads. Uses these to support arguments against classroom use. No direct quotation. Other support is general reasoning, such as teachers noticing changes and parents objecting.",
+      "quotes": [
+        {
+          "text": "The article \"Making Mona Lisa Smile,\" introduces information regarding a technology which is able to detect the most common emotions.",
+          "note": "names the source"
+        },
+        {
+          "text": "the system is able, from a 3D model it has built, to analyze the msucles of the face, matching their activity to certain basic emotions",
+          "note": "paraphrase of article"
+        },
+        {
+          "text": "As the author states in the article, the Facial Action Coding System could be implemented in computers with the purpose of regulating ads and personalizing them to someone's preferences, likes, and dislikes.",
+          "note": "article detail used for privacy argument"
+        },
+        {
+          "text": "relies purely on the muscle behavior and structure, as mentioned in the article",
+          "note": "source reference"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction with thesis, three body paragraphs each on one reason, and a conclusion restating them. Body paragraphs open with topic sentences and use transitions such as Similarly. Each ends with a sentence restating that the technology is not valuable.",
+      "quotes": [
+        {
+          "text": "Similarly, the purely scientific origin of the Facial Action Coding System decreases the value this technological innovation would have for students in a classroom.",
+          "note": "transition and topic sentence"
+        },
+        {
+          "text": "The lack of privacy this new technology brings makes the invention unvaluable.",
+          "note": "topic sentence of third body paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a general statement on emotions, names the article, and gives the thesis after a concession about the invention being seen as incredible.",
+          "quotes": [
+            {
+              "text": "Emotions are a vital part of human life.",
+              "note": "opening sentence"
+            },
+            {
+              "text": "While this invention is widely seen as incredible, if not revolutionary, the Facial Action Coding System's presence is not valuable in classrooms.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three main claims, one per body paragraph: humans can already read emotions, the system is limited by relying on muscles and few emotions, and it raises privacy problems.",
+          "quotes": [
+            {
+              "text": "The Facial Action Coding System does not have much value when it comes to using this technology to read students' emotinal expressions.",
+              "note": "claim 1"
+            },
+            {
+              "text": "The generalization of emotions detected would produce false or unaccurate results, rendering the program useless in classrooms.",
+              "note": "claim 2"
+            },
+            {
+              "text": "this facial recognition would raise many questions and controversy regarding student privacy",
+              "note": "claim 3"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Brief concessions in several paragraphs that the technology is advanced, may be quicker, or may bring attention to students' feelings. Each is answered immediately. No separate counterclaim section.",
+          "quotes": [
+            {
+              "text": "Although this might be quicker, the technology would not have much value for classroom situations",
+              "note": "concession and rebuttal"
+            },
+            {
+              "text": "While some may think this to be a good way to improve student's lives throughout the school day",
+              "note": "opposing view acknowledged"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Restates the thesis and the three reasons in one sentence, adds a possible investigative use, and ends with a general statement about emotions varying by person and circumstance.",
+          "quotes": [
+            {
+              "text": "The technology, although it could properly analyze the muscles and facial structure of students in classrooms, could easily be matched by a teacher, does not take in all possible factors, and would conjure up many questions regarding privacy in schools.",
+              "note": "summary of reasons"
+            },
+            {
+              "text": "Emotions are extremely versatile and human expressions, although they share some similarities, widely vary based off of each person and circumstance.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly topical and formal, with some more advanced items, but repeats \"valuable\"/\"unvaluable\" and \"classrooms\" many times. Sentences are mostly long and complex with embedded clauses and concessive openers, with some word choice problems.",
+      "quotes": [
+        {
+          "text": "would conjure up many questions regarding privacy in schools",
+          "note": "figurative phrasing"
+        },
+        {
+          "text": "The technology itself, while advanced in certain ways, is not that much more effective than a teacher's or students's abiltiy to distinguish feelings.",
+          "note": "complex sentence with inserted clause"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Uses terms like revolutionary, intrusion, generalization, and versatile. Repeats \"valuable\" and the non-standard \"unvaluable\" several times. Some imprecise word choices.",
+          "quotes": [
+            {
+              "text": "this to be an intrusion of privacy",
+              "note": "more advanced vocabulary"
+            },
+            {
+              "text": "would render this technology rather unvaluable in classrooms",
+              "note": "non-standard word"
+            },
+            {
+              "text": "Emotions are extremely versatile and human expressions",
+              "note": "imprecise word use"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple and long complex sentences. Frequent openers with While/Although and inserted interrupting clauses. Several sentences are long and some have awkward structure.",
+          "quotes": [
+            {
+              "text": "Many factors other than emotion, such as fatigue, can alter a student's appearance or behavior.",
+              "note": "shorter sentence"
+            },
+            {
+              "text": "The coding system would most likely, as a result of these underlying factors, as well as the very limited amount of emotions it can perceive, make the technolgy unvaluable when comes times to read student's emotional expressions.",
+              "note": "long sentence with awkward ending"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling errors, a missing word and agreement error, apostrophe misuse, and non-standard word forms. Meaning stays clear throughout.",
+      "quotes": [
+        {
+          "text": "students's abiltiy",
+          "note": "apostrophe and spelling"
+        },
+        {
+          "text": "analyze the msucles of the face",
+          "note": "spelling"
+        },
+        {
+          "text": "when comes times to read",
+          "note": "missing subject and wrong form"
+        }
+      ],
+      "count": 11,
+      "examples": [
+        {
+          "text": "emotinal",
+          "note": "spelling"
+        },
+        {
+          "text": "abiltiy",
+          "note": "spelling"
+        },
+        {
+          "text": "students's",
+          "note": "incorrect possessive form"
+        },
+        {
+          "text": "msucles",
+          "note": "spelling"
+        },
+        {
+          "text": "technolgy",
+          "note": "spelling"
+        },
+        {
+          "text": "as their use show noticeable changes",
+          "note": "subject-verb agreement"
+        },
+        {
+          "text": "when comes times to read",
+          "note": "ungrammatical"
+        },
+        {
+          "text": "unaccurate results",
+          "note": "non-standard word; also unvaluable repeated about five times"
+        }
+      ]
+    }
+  }
+}

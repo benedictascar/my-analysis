@@ -1,0 +1,192 @@
+{
+  "essay_id": "dff0c49",
+  "context": "Essay explicitly refers to the article \"The Challenge of Exploring Venus\", so the Source-Based rubric applies. It is a critique of the author's argument and organisation rather than an argument about whether to explore Venus.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the position that the article's author was unclear and contradictory about his own view. Argues he included dangers and then solutions, and strayed off topic. Ends by saying the author likely supports exploring Venus. Reasoning is mostly assertion about the author's clarity, not about the issue.",
+      "quotes": [
+        {
+          "text": "The author created confusion to what he actually believes.",
+          "note": "main claim of the essay"
+        },
+        {
+          "text": "It was hard to tell which way he sided.",
+          "note": "repeated claim of unclear stance"
+        },
+        {
+          "text": "he supports the idea that Venus is worthy of being explored",
+          "note": "inferred author view in conclusion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers repeatedly to the source article and paraphrases it (Venus as Earth's twin, dangers, NASA blimp-like vehicles, mechanical computers). Includes two direct quotations from the article. Uses them to support claims about the author's inconsistency and off-topic material.",
+      "quotes": [
+        {
+          "text": "\"Venusian geolegy and weather present additional impediments like erupting volcanoes, powerful earthquakes, and frequent lighting strikes to probes...\"",
+          "note": "direct quote on dangers"
+        },
+        {
+          "text": "\"The thought of computers existing in those days may sound shocking, but these devices make calculations by using gears and levers...\"",
+          "note": "direct quote used as off-topic example"
+        },
+        {
+          "text": "He later stated that NASA has a possible idea to send blimp-like vehicles to travel the surface of Venus, but that would not provide a detailed enough view of the ground.",
+          "note": "paraphrase of source"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs. Each paragraph takes up one criticism of the author in turn: contradiction, the twin comparison, dangers followed by solutions, off-topic facts, and a closing restatement. Ideas stay on the one theme of the author's clarity. Transitions are simple.",
+      "quotes": [
+        {
+          "text": "The author also brought up the dangers of visiting Venus multiple times.",
+          "note": "paragraph start"
+        },
+        {
+          "text": "The author went off topic throughout the article.",
+          "note": "paragraph start"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens by naming the article and summarising its stated value of exploring Venus. Then states the author contradicts himself and confuses the reader.",
+          "quotes": [
+            {
+              "text": "It is contradictive that he decided to include facts and data that went against his own thoughts",
+              "note": "thesis-like statement in intro"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Body paragraphs make claims that the author was unclear, contradicted himself, and included irrelevant facts. Each is supported by a paraphrase or quote from the article.",
+          "quotes": [
+            {
+              "text": "In order to get his point across to the audience, he should not have kept going agianst information.",
+              "note": "claim in paragraph 3"
+            },
+            {
+              "text": "It was hard to understand why computers were important to the article at all.",
+              "note": "claim in paragraph 4"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No explicit counterclaim or rebuttal. The essay briefly offers two possible readings of the twin statement.",
+          "quotes": [
+            {
+              "text": "The statement could make people curious about how close Venus really is to Earth, or it could make them wonder why we should bother risking people's safety",
+              "note": "two possible readings, not a rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates that the author was not clear and gives conditional advice. Ends with a statement that the message should be supported by the author.",
+          "quotes": [
+            {
+              "text": "The message of the article should be obviously supported by the author.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly everyday vocabulary with some repeated words such as author, stated, confusion. Includes a few word-choice slips. Sentences are mostly simple and compound, with some complex and one rhetorical question.",
+      "quotes": [
+        {
+          "text": "It is contradictive that he decided to include facts and data",
+          "note": "nonstandard word choice"
+        },
+        {
+          "text": "If Venus is Earth's \"twin,\" doesn't mean that it is extremely similar to Earth?",
+          "note": "rhetorical question, awkward structure"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly general vocabulary, with repetition of 'the author stated'. Some less common words such as impediments appear only inside quoted source text. Contradictive is a nonstandard form.",
+          "quotes": [
+            {
+              "text": "The author stated many dangers and doubts of exploring the planet",
+              "note": "repeated 'stated' pattern"
+            },
+            {
+              "text": "less contradictive",
+              "note": "nonstandard word"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Many sentences begin with 'The author' or 'He'. Some use subordinate clauses, conditionals, and a question. Several sentences are structurally awkward.",
+          "quotes": [
+            {
+              "text": "The different information created slight confusion as to what the message he was trying to convey.",
+              "note": "awkward structure"
+            },
+            {
+              "text": "If he would been more clear and less contradictive, then it would have been more obvious",
+              "note": "conditional with error"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several spelling, usage and grammar errors, though meaning stays clear. Count is approximate, about 11 instances.",
+      "quotes": [
+        {
+          "text": "such as it's density and size",
+          "note": "its/it's"
+        },
+        {
+          "text": "agianst",
+          "note": "spelling"
+        },
+        {
+          "text": "extremly",
+          "note": "spelling"
+        },
+        {
+          "text": "If he would been more clear",
+          "note": "verb form"
+        }
+      ],
+      "count": 11,
+      "examples": [
+        {
+          "text": "such as it's density and size",
+          "note": "its/it's"
+        },
+        {
+          "text": "Venusian geolegy",
+          "note": "spelling in quote (geology)"
+        },
+        {
+          "text": "frequent lighting strikes",
+          "note": "spelling (lightning)"
+        },
+        {
+          "text": "agianst information",
+          "note": "spelling"
+        },
+        {
+          "text": "did not make it extremly obvious",
+          "note": "spelling"
+        },
+        {
+          "text": "curious to how much about Venus",
+          "note": "preposition/structure"
+        },
+        {
+          "text": "created confusion to what he actually believes",
+          "note": "preposition"
+        },
+        {
+          "text": "If he would been more clear",
+          "note": "missing 'have'"
+        }
+      ]
+    }
+  }
+}

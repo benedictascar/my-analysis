@@ -1,0 +1,187 @@
+{
+  "essay_id": "f9e4d16",
+  "context": "Essay explicitly refers to the Facial Action System technology and Dr. Huang from a source text, so the Source-Based rubric applies. Source use is brief and mostly in the last paragraph.",
+  "criteria": {
+    "position": {
+      "summary": "States disagreement with the emotion-reading technology. Argues only family or parents can know one's emotions, that smiles can hide feelings, and that mirrors cannot tell emotions. Reasoning relies on personal experience and is repetitive; some claims are unclear. The final paragraph shifts to restating Dr. Huang's ideas without clear link to the position.",
+      "quotes": [
+        {
+          "text": "For me I'm not okay by techonology called the Facial Action System",
+          "note": "opening statement of position"
+        },
+        {
+          "text": "The only people who can read or tell what's are emotion is no other than are parents because they know us better than other people.",
+          "note": "central claim"
+        },
+        {
+          "text": "Dr. Huang said computer should understand that too becuase its really hard and different.",
+          "note": "final point, unclear link to position"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Evidence is mainly personal anecdote about hiding feelings behind a smile and a reasoning about mirrors. Source is named (Facial Action System, mirror passage, Dr. Huang) with a quoted fragment and a paraphrase in the last paragraph; source details are not clearly tied to the argument.",
+      "quotes": [
+        {
+          "text": "Like me sometime's if im with other people even l'm sad or angry, l don't what to show what's my real emotion",
+          "note": "personal example"
+        },
+        {
+          "text": "\"While looking in the mirror \"",
+          "note": "reference to source text heading or phrase"
+        },
+        {
+          "text": "\"Dr. Huang predict that it could be modify the lesson, like an effective human instructor.",
+          "note": "source reference, awkwardly phrased"
+        },
+        {
+          "text": "We been on their tummy for nine months so they are the only one who can really read or tell what are emotion.",
+          "note": "reasoning for parents"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs: personal opinion on the technology and family/parents, the mirror, then Dr. Huang's views. Paragraphs have some topical focus, but the first is long and loops back on itself. No explicit conclusion. Few transitions.",
+      "quotes": [
+        {
+          "text": "Mirror just copying what were doing in front of the mirror",
+          "note": "second paragraph focus"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens directly with an opinion on the technology; no background or preview of points.",
+          "quotes": [
+            {
+              "text": "For me I'm not okay by techonology called the Facial Action System because that can't tell that you can describe people's emotion,",
+              "note": "opening sentence"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: only family/parents can know emotions; people can hide emotions with smiles; mirrors cannot tell emotions. Supported by repeated restatement and brief examples.",
+          "quotes": [
+            {
+              "text": "because mirror is just a piece of a glass that can't describe what's people's emotion.",
+              "note": "mirror claim"
+            },
+            {
+              "text": "because they don't want to see other people's worrying for them so they're just choosing to smile in front of them.",
+              "note": "smile claim reason"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is stated or addressed.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "No separate concluding statement or paragraph; essay ends with a paraphrase of Dr. Huang's view.",
+          "quotes": [
+            {
+              "text": "Dr. Huang said computer should understand that too becuase its really hard and different.",
+              "note": "last sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is simple and often repeated (read or tell, emotion, only one). Several word choices are incorrect or unclear. Sentences are mostly long, run-on with 'because' and 'like'; a few short sentences. Little variety in structure.",
+      "quotes": [
+        {
+          "text": "we're the only one and are family who can tell what's are emotion",
+          "note": "unclear wording"
+        },
+        {
+          "text": "the only one who can really read or tell what are emotion",
+          "note": "repeated phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, repetitive vocabulary with some source terms (nonverbal, emotional communication, expressive); several wrong words (are for our, red for read).",
+          "quotes": [
+            {
+              "text": "because of of human is nonverbal, including emotional communication",
+              "note": "source-derived phrase, garbled"
+            },
+            {
+              "text": "can't really say or red what's their emotions",
+              "note": "wrong word"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly long sentences joined by because/like and commas; some run-ons and fragments. Few simple or short sentences.",
+          "quotes": [
+            {
+              "text": "Like example even we smile in front of people that doesn't express that we're really happy etc",
+              "note": "fragmentary construction"
+            },
+            {
+              "text": "Mirror can copy what were doing but can't say what are emotion or feeling.",
+              "note": "shorter sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors in spelling, capitalisation, apostrophes, subject-verb agreement, word usage (are/our), comma splices, and l for I. Meaning is at times unclear.",
+      "quotes": [
+        {
+          "text": "techonology",
+          "note": "spelling"
+        },
+        {
+          "text": "becuase mirror don't speak and it doens't tell your emotions",
+          "note": "spelling and agreement"
+        },
+        {
+          "text": "People use mirro just becuase",
+          "note": "spelling"
+        },
+        {
+          "text": "amke computer-animated faces",
+          "note": "spelling"
+        }
+      ],
+      "count": 40,
+      "examples": [
+        {
+          "text": "techonology",
+          "note": "spelling"
+        },
+        {
+          "text": "becuase",
+          "note": "spelling, repeated"
+        },
+        {
+          "text": "doens't",
+          "note": "spelling"
+        },
+        {
+          "text": "ofcorse",
+          "note": "spelling/spacing"
+        },
+        {
+          "text": "mirror don't speak",
+          "note": "agreement"
+        },
+        {
+          "text": "what's are emotion",
+          "note": "usage"
+        },
+        {
+          "text": "l'm sad or angry, l don't what to show",
+          "note": "l for I, missing word"
+        },
+        {
+          "text": "sometime's if im with other people",
+          "note": "apostrophe, capitalisation"
+        }
+      ]
+    }
+  }
+}

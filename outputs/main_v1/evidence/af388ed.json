@@ -1,0 +1,192 @@
+{
+  "essay_id": "af388ed",
+  "context": "Topic is the Seagoing Cowboys program. The essay never names, cites or quotes a source text; it restates general program details. Written as a first-person recruitment pitch. Scorer must decide whether Source-Based or Independent rubric applies.",
+  "criteria": {
+    "position": {
+      "summary": "Takes the stance that readers should join the Seagoing Cowboys, as a persuasive recruitment appeal. Reasoning is simple: travel, helping animals, seeing new places. Cautions that those prone to seasickness or homesickness should not join. Reasoning is mostly assertion and personal anecdote.",
+      "quotes": [
+        {
+          "text": "If you are interested in any of those things then you should join the Seagoing Cowboys!",
+          "note": "thesis at end of introduction"
+        },
+        {
+          "text": "If you get sea sick or homesick easy then it is not a good idea to join!",
+          "note": "qualification of the position"
+        },
+        {
+          "text": "Well I hope that you join because we need sone extras hands!",
+          "note": "closing appeal"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No explicit reference to a source text. Details are general: caring for horses, young cows and mules, about 2 weeks travel, bad weather, Europe and China. Includes a vague first-person anecdote about a cattle-boat trip. Practical advice about gear and medicine is given without specific support.",
+      "quotes": [
+        {
+          "text": "they take care of horses, young cows, and mules that were shipped over seas",
+          "note": "program detail, no attribution"
+        },
+        {
+          "text": "Usually it takes about 2 weeks to get to the place we want to go.",
+          "note": "specific detail without attribution"
+        },
+        {
+          "text": "I remember one time we had to ride a cattle-boat.",
+          "note": "personal anecdote"
+        },
+        {
+          "text": "we also got to see Europe and China!",
+          "note": "specific places"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Opens with question hook, then paragraphs on what the group does, an anecdote, travel conditions and advice, health warnings, and a closing call to action. Order is mostly sequential, but some paragraphs repeat points and the anecdote paragraph is loosely connected. No counterclaims section.",
+      "quotes": [
+        {
+          "text": "You are wondering what the Seagoing Cowboys are, right?",
+          "note": "transition into explanation"
+        },
+        {
+          "text": "So, if you do join the Seagoing Cowboys make sure you have the right gear and you dress for the weather.",
+          "note": "advice linked to previous point"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Three rhetorical questions followed by the thesis inviting readers to join.",
+          "quotes": [
+            {
+              "text": "Are you interested in traveling? Are you interested in meeting new people?",
+              "note": "repeated question hook"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: the work is fun, involves seeing the world and helping animals, and requires preparation (gear, medicine). Supported by anecdote and assertion.",
+          "quotes": [
+            {
+              "text": "It is a fun thing to do because you can be helping animals but also see all over the world",
+              "note": "main reason"
+            },
+            {
+              "text": "It might be smart to bring medicine with you so you do not have too buy it somewhere else where it is expensive.",
+              "note": "practical claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No opposing view argued or rebutted. Only mentions that people were initially mad about the cattle-boat and that seasick or homesick people should not join.",
+          "quotes": [
+            {
+              "text": "people were alittle mad that they had to ride on a cattle-boat with a bunch of cattle.",
+              "note": "brief mention of reluctance, then dropped"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Short closing paragraph restating hope readers join and urging them to sign up soon.",
+          "quotes": [
+            {
+              "text": "If you would like to sign up then PLEASE DO SO as soon as possible!",
+              "note": "call to action"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Informal, conversational register with simple vocabulary and repetition. Sentences are mostly short and simple with some compound and conditional forms. Many sentences begin with If or use direct address. Some word repetition and awkward phrasing.",
+      "quotes": [
+        {
+          "text": "it will go by super, super fast!",
+          "note": "informal repetition"
+        },
+        {
+          "text": "Just make sure that you are always perpared and never not perpared!",
+          "note": "repetitive phrasing"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Common, informal words such as cool, stuff, super, pretty amazing. Repeats words and phrases. Little specific or advanced vocabulary.",
+          "quotes": [
+            {
+              "text": "get to see cool and new stuff!",
+              "note": "informal wording"
+            },
+            {
+              "text": "The bad weather can be bad that is why we have to take as much protection as we can!",
+              "note": "repeated word"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of questions, exclamations, conditionals (If...then) and some compound sentences; many openings repeat the same pattern. Some run-ons and an awkward construction.",
+          "quotes": [
+            {
+              "text": "If you get sick when we are there then you can't go home you have to stay with us at all times!",
+              "note": "run-on"
+            },
+            {
+              "text": "What we do is they take care of horses",
+              "note": "mixed construction"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: repeated words, misspellings, missing capital, run-together words, wrong homophone, subject-verb and word-form errors, run-ons. Meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "animals that would would typically would would find in a barn",
+          "note": "repeated words"
+        },
+        {
+          "text": "if you just relax an denjoy it it will go by",
+          "note": "run-together words, repeated it"
+        },
+        {
+          "text": "people were alittle mad",
+          "note": "lowercase start, alittle"
+        }
+      ],
+      "count": 17,
+      "examples": [
+        {
+          "text": "would would typically would would",
+          "note": "repeated words"
+        },
+        {
+          "text": "over seas",
+          "note": "should be oversees"
+        },
+        {
+          "text": "alittle",
+          "note": "spacing"
+        },
+        {
+          "text": "founf",
+          "note": "misspelling"
+        },
+        {
+          "text": "an denjoy it it",
+          "note": "spacing and repeated word"
+        },
+        {
+          "text": "perpared and never not perpared",
+          "note": "misspelling twice"
+        },
+        {
+          "text": "Sometime it can be very cold",
+          "note": "missing s"
+        },
+        {
+          "text": "so you do not have too buy it",
+          "note": "wrong homophone"
+        }
+      ]
+    }
+  }
+}

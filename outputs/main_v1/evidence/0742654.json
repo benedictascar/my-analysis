@@ -1,0 +1,167 @@
+{
+  "essay_id": "0742654",
+  "context": "Essay explicitly refers to source text by paragraph number and a named person (Dr. Haung) on the Facial Action Coding System, so the Source-Based rubric applies. Three paragraphs.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear position that using FACS in schools would benefit students and teachers. Reasoning: detects hidden sadness, detects genuine versus forced smiles, and flags student confusion to teachers. Reasoning is brief and mostly restates the benefit; no weighing of drawbacks.",
+      "quotes": [
+        {
+          "text": "Having a Facial Action Coding System inside of schools would benefit many schools and people.",
+          "note": "thesis"
+        },
+        {
+          "text": "This could benefit kids greatly because sometimes kids are afraid to ask questions in front of the class",
+          "note": "reason for confusion detection"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to the source by paragraph number twice (paragraphs 6 and 7) and names Dr. Haung. Details are paraphrased: FACS tells forced from genuine smiles, and a computer could recognize confusion or boredom. Applied with a hypothetical classroom example. No direct quotations from the source.",
+      "quotes": [
+        {
+          "text": "in paragraph 7 the FACS can detect the difference between a forced smile and a genuine smile",
+          "note": "source reference"
+        },
+        {
+          "text": "In paragraph 6 Dr. Haung says that if a child was on a computer the computer could recognize if the student was confused or bored.",
+          "note": "source reference"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Three paragraphs: introduction with thesis, a body paragraph with two points, and a short conclusion. Ideas progress from emotional help to academic help. Transitions are limited; the body paragraph combines both claims.",
+      "quotes": [
+        {
+          "text": "The FACS does not always have to be used to see if a child feels bad and needs help.",
+          "note": "transition between claims"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a general observation about depressed kids who say they are fine, then states the thesis and a hypothetical use of the system.",
+          "quotes": [
+            {
+              "text": "Kids across America probably know someone who looks or acts like they are depressed",
+              "note": "opening"
+            },
+            {
+              "text": "Having a Facial Action Coding System inside of schools would benefit many schools and people.",
+              "note": "thesis"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Two claims in one body paragraph: FACS detects genuine versus fake smiles, and it can detect student confusion so teachers can help.",
+          "quotes": [
+            {
+              "text": "The child will not be able to slide past the system with a fake smile either",
+              "note": "claim 1"
+            },
+            {
+              "text": "the teacher could just walk over to the child and ask what they were confused about",
+              "note": "claim 2"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim or opposing view is present.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Short concluding paragraph beginning with 'In conclusion' that restates the benefit to kids and teachers in general terms.",
+          "quotes": [
+            {
+              "text": "In conclusion having the FACS in schools would benefit kids and teachers greatly",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and repetitive (benefit, kid, confused, system). Sentences are mostly long compound or complex ones joined with because, but and if; some are run-on or awkward. Little variation in sentence openings.",
+      "quotes": [
+        {
+          "text": "making it harder for you to slip passed the system",
+          "note": "word choice and shift to 'you'"
+        },
+        {
+          "text": "they could see what the problem is and how they could fix it whenever they need to",
+          "note": "vague wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday vocabulary with repeated words; a few specific terms from the source (Facial Action Coding System, forced smile, genuine smile).",
+          "quotes": [
+            {
+              "text": "a forced smile and a genuine smile",
+              "note": "more specific wording"
+            },
+            {
+              "text": "would benefit kids and teachers greatly",
+              "note": "repeated benefit/greatly"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of long sentences with subordinate clauses and a few short ones; many sentences have similar structure, and some are long and loosely strung.",
+          "quotes": [
+            {
+              "text": "The FACS does not always have to be used to see if a child feels bad and needs help.",
+              "note": "shorter sentence"
+            },
+            {
+              "text": "This could benefit kids greatly because sometimes kids are afraid to ask questions in front of the class, but if this was set up to where the teachers were alerted when a kid was confused the teacher could just walk over to the child",
+              "note": "long, loosely joined sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Several errors in word usage, spelling and punctuation, mostly not blocking meaning. Missing commas after introductory phrases and in long sentences, and a pronoun shift.",
+      "quotes": [
+        {
+          "text": "slip passed the system",
+          "note": "passed for past"
+        },
+        {
+          "text": "asses the problem",
+          "note": "spelling, assess"
+        }
+      ],
+      "count": 7,
+      "examples": [
+        {
+          "text": "slip passed the system",
+          "note": "passed for past"
+        },
+        {
+          "text": "asses the problem",
+          "note": "spelling, assess"
+        },
+        {
+          "text": "in anyway",
+          "note": "any way"
+        },
+        {
+          "text": "In conclusion having the FACS",
+          "note": "missing comma"
+        },
+        {
+          "text": "making it harder for you to slip",
+          "note": "pronoun shift to 'you'"
+        },
+        {
+          "text": "if this was set up to where the teachers were alerted when a kid was confused the teacher could",
+          "note": "missing comma, awkward 'to where'"
+        },
+        {
+          "text": "Kids across America probably know someone who looks or acts like they are depressed, but when they ask what is wrong they usually say",
+          "note": "missing comma, unclear pronoun reference"
+        }
+      ]
+    }
+  }
+}

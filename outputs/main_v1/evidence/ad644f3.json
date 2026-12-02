@@ -1,0 +1,175 @@
+{
+  "essay_id": "ad644f3",
+  "context": "Essay explicitly refers to 'the author' and quotes passages about Venus exploration, so the Source-Based rubric applies. Essay is a summary of the author's argument; the writer's own stance is only implied.",
+  "criteria": {
+    "position": {
+      "summary": "Writer says the author defends exploring Venus well and restates three supports. Writer's own view is implied by approval of the author's case. Interpretive comments follow each quote (for example, hope, similarities). Little independent evaluation or counterargument.",
+      "quotes": [
+        {
+          "text": "The author defends the need for exploration well, and in many ways.",
+          "note": "thesis-like statement"
+        },
+        {
+          "text": "By telling the reader this, the author gives hope that even though Venus's atmosphere is violent, it is not impossible to explore.",
+          "note": "interpretation of source"
+        },
+        {
+          "text": "With this knowledge, the author implies that there could be more similarities than just terrain.",
+          "note": "inference"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Three direct quotations from the source text, each introduced and followed by a sentence of explanation. Quotes cover survivable conditions at altitude, NASA silicon carbide electronics, and Earth-Venus similarities. No source is named by title; evidence is all from the source.",
+      "quotes": [
+        {
+          "text": "At thirty-plus miles above the surface, temperatures would still be toasty at around 170 degrees Fahrenheit, but the air pressure would be close to that of sea level on Earth.",
+          "note": "first source quote"
+        },
+        {
+          "text": "NASA is working on other approaches to studying Venus.",
+          "note": "second source quote start"
+        },
+        {
+          "text": "Long ago, Venus was probably covered largely with oceans and could have supported various forms of life, just like Earth.",
+          "note": "third source quote"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, three body paragraphs each on one point, and a conclusion. Transitions are First, Next, Last, In conclusion. The conclusion restates the three points. Counterclaims are not addressed.",
+      "quotes": [
+        {
+          "text": "First, the author appeals to human nature's need for exploration",
+          "note": "body 1 opener"
+        },
+        {
+          "text": "Next, the author explains how scientists are working on a solution",
+          "note": "body 2 opener"
+        },
+        {
+          "text": "Last, the author gives facts on how Earth and Venus are similar.",
+          "note": "body 3 opener"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a general sentence on Venus, states that the author defends exploration, and previews three points.",
+          "quotes": [
+            {
+              "text": "Venus has been a challenge to navigate over the years.",
+              "note": "opening sentence"
+            },
+            {
+              "text": "They explain that in certain conditions, humans could survive there, give a possible solution to the problem, and explain how Venus is closely related to Earth.",
+              "note": "preview of points"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims about the author's points: Venus is habitable in conditions, scientists are working on solutions, and Venus resembles Earth. Each is supported by a quote and a brief comment.",
+          "quotes": [
+            {
+              "text": "This shows that the author wanted the reader to know that living on Venus is not far fetched.",
+              "note": "claim 1 comment"
+            },
+            {
+              "text": "By telling the reader this, the author gives hope that even though Venus's atmosphere is violent, it is not impossible to explore.",
+              "note": "claim 2 comment"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or opposing views are presented. Only passing mention of harsh conditions.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Begins with In conclusion, says the author backs up their claims, and restates the three points in a single sentence.",
+          "quotes": [
+            {
+              "text": "In conclusion, the author fully backs up their claims as to why exploring Venus is worth the risk, and they do it well.",
+              "note": "conclusion opening"
+            },
+            {
+              "text": "They do this by explaining how humans could survive there, giving a possible solution, and comparing it to Earth.",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly appropriate vocabulary with some repetition of 'the author' and 'explain'. Sentences are mostly simple or compound, with some subordinate clauses and repeated openings.",
+      "quotes": [
+        {
+          "text": "By telling the reader this, the author gives hope that even though Venus's atmosphere is violent, it is not impossible to explore.",
+          "note": "complex sentence"
+        },
+        {
+          "text": "They explain that in certain conditions, humans could survive there, give a possible solution to the problem, and explain how Venus is closely related to Earth.",
+          "note": "series structure"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "General vocabulary; repeated verbs (explain, explaining, gives) and 'the author'. A few more specific words such as appeals, inhabited, analogous (quoted).",
+          "quotes": [
+            {
+              "text": "the author appeals to human nature's need for exploration by explaining how Venus is capable of being inhabited",
+              "note": "more specific wording"
+            },
+            {
+              "text": "the author fully backs up their claims",
+              "note": "informal phrasal verb"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of simple, compound and complex sentences. Body paragraphs follow a repeated pattern: transition, claim, quote, comment. Sentence openings repeat 'the author' and 'They'.",
+          "quotes": [
+            {
+              "text": "They do this by saying,",
+              "note": "repeated pattern"
+            },
+            {
+              "text": "They describe this by explaining how",
+              "note": "repeated pattern"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "A few errors: missing hyphen, a missing word in a sentence, an ambiguous pronoun reference, and a comma splice-like comma use. Meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "not far fetched",
+          "note": "should be far-fetched"
+        },
+        {
+          "text": "simulating the chaos Venus's surface",
+          "note": "missing word 'of' (inside a quotation, may be source or transcription)"
+        }
+      ],
+      "count": 4,
+      "examples": [
+        {
+          "text": "living on Venus is not far fetched",
+          "note": "missing hyphen"
+        },
+        {
+          "text": "that have kept them from properly gaining much knowledge on the planet",
+          "note": "unclear pronoun 'them'"
+        },
+        {
+          "text": "The author defends the need for exploration well, and in many ways.",
+          "note": "unnecessary comma"
+        },
+        {
+          "text": "simulating the chaos Venus's surface",
+          "note": "missing word 'of'"
+        }
+      ]
+    }
+  }
+}

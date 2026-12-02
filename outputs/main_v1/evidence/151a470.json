@@ -1,0 +1,203 @@
+{
+  "essay_id": "151a470",
+  "context": "Essay explicitly refers to a source story (\"Unmasking The Face on Mars\"), quotes it with page numbers, and mentions Viking 1, Mars Global Surveyor, MOC team and JPL. The Source-Based rubric applies.",
+  "criteria": {
+    "position": {
+      "summary": "States the view that the face on Mars is just a landform, in the introduction and again in the conclusion. Reasoning is a three-step sequence (shadow, rock formation, alien markings) that is partly confused with the order of events. Some claims are asserted, such as that people wanted attention for Mars. No counterview is developed.",
+      "quotes": [
+        {
+          "text": "this story really showed me that the face on mars is just a landform",
+          "note": "thesis in the introduction"
+        },
+        {
+          "text": "Therefor this shows this it really was just a illision and that people really just wanted attention for mars.",
+          "note": "inference drawn from a quoted line"
+        },
+        {
+          "text": "Therefore with this proof it is a landform not a face or a alien monument after all.",
+          "note": "restated position in the conclusion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Draws on the source text with several direct quotations and page citations (3), (3), (7). Includes details on Viking 1, the Mars Global Surveyor and the photos being ten times sharper. Some quotes are explained only briefly. One quote is attributed to \"the passage\" and used to claim people wanted attention. The conclusion says it gave \"facts and statistics\".",
+      "quotes": [
+        {
+          "text": "\"...the illusion of eyes nose, and mouth.\" (3)",
+          "note": "quote with page cite"
+        },
+        {
+          "text": "\"huge rock formation... which resembles a human head...\" (3)",
+          "note": "quote used to support the rock formation claim"
+        },
+        {
+          "text": "These pictures were ten times sharper than the Viking 1 photos shot twenty five years ago.",
+          "note": "source detail on the Surveyor photos"
+        },
+        {
+          "text": "After these pictures were taken they were then posted on the JPL web site that revealed it was just a natural landform.",
+          "note": "source detail used as proof"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Has an introduction with a thesis and a three-point preview, then three body paragraphs using First/Second/Finally and Next/Finally transitions, and a short conclusion. The body paragraphs follow the preview in order. Ideas stay on the topic. The chronology of shadow, rock and alien markings is somewhat muddled.",
+      "quotes": [
+        {
+          "text": "First, it was just a shadow that caught NASA's eye. Second, it was shown has a huge rock formation. Finally, they thought it was a alien markings.",
+          "note": "preview of the points"
+        },
+        {
+          "text": "Next the illision of the face was really just a rock formation.",
+          "note": "paragraph transition"
+        },
+        {
+          "text": "Finally, the main thought of as a alien momument.",
+          "note": "paragraph transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a rhetorical question, names the source story, states the thesis and previews three points.",
+          "quotes": [
+            {
+              "text": "Do you ever wonder if the face on mars is just a landform?",
+              "note": "opening hook"
+            },
+            {
+              "text": "I've thought about it and I have read this story called \"Unmasking The Face on Mars\"",
+              "note": "names the source"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three body paragraphs each make a claim: the face was an illusion seen by NASA, a rock formation, and the alien monument idea disproved by the Surveyor photos. Each claim has a quote or detail attached.",
+          "quotes": [
+            {
+              "text": "When NASA first saw this they thought it looked like a face.",
+              "note": "first claim"
+            },
+            {
+              "text": "This was proved wrong by the Mars Global Surveyor when it flew over Cydonia snappining a picture.",
+              "note": "third claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim is stated or answered. The alien-monument idea is mentioned only as something that was proved wrong.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "Short closing paragraph that restates the thesis and says facts and statistics were given. It adds no new ideas.",
+          "quotes": [
+            {
+              "text": "After all of this you can conclude that the 'Face of Mars\" is just a landform.",
+              "note": "restates thesis"
+            },
+            {
+              "text": "I've given you facts and statistics showing that this is true.",
+              "note": "summary claim"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and repetitive (landform, illusion, just, rock), with some topic terms from the source. Some word choice and spelling problems. Sentences are mostly simple or compound, with a few complex ones. Many open with transition words.",
+      "quotes": [
+        {
+          "text": "which means it plays tricks on your mind to make you think that's what you saw",
+          "note": "longer explanatory sentence"
+        },
+        {
+          "text": "This states that the Viking photos weren't good enough because it didn't show as much.",
+          "note": "plain wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Plain, repeated words, with occasional topic vocabulary such as \"formation\" and \"resembles\" (from the source). Word choice errors include \"has\" for \"as\" and \"Qouted\".",
+          "quotes": [
+            {
+              "text": "it was shown has a huge rock formation",
+              "note": "word choice error"
+            },
+            {
+              "text": "the main thought of as a alien momument",
+              "note": "awkward phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short simple sentences and some complex sentences with because, when, which. Several sentences begin with First, Next, Finally, Therefore. A few run-ons or fragments.",
+          "quotes": [
+            {
+              "text": "Finally, the main thought of as a alien momument.",
+              "note": "fragment"
+            },
+            {
+              "text": "I've thought about it and I have read this story called \"Unmasking The Face on Mars\" this story really showed me",
+              "note": "run-on"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors (illision, Qouted, momument, snappining), a/an errors, subject-verb and word errors, missing or mismatched punctuation and capitalization (mars). Meaning is understandable throughout.",
+      "quotes": [
+        {
+          "text": "But as it say it is a illision",
+          "note": "agreement and a/an and spelling"
+        },
+        {
+          "text": "Qouted from the passage",
+          "note": "spelling"
+        },
+        {
+          "text": "snappining a picture",
+          "note": "spelling"
+        },
+        {
+          "text": "the 'Face of Mars\"",
+          "note": "mismatched quote marks"
+        }
+      ],
+      "count": 18,
+      "examples": [
+        {
+          "text": "illision",
+          "note": "spelling (twice)"
+        },
+        {
+          "text": "a illision",
+          "note": "a/an"
+        },
+        {
+          "text": "a alien markings",
+          "note": "a/an and agreement"
+        },
+        {
+          "text": "a alien monument",
+          "note": "a/an"
+        },
+        {
+          "text": "Therefor",
+          "note": "spelling"
+        },
+        {
+          "text": "momument",
+          "note": "spelling"
+        },
+        {
+          "text": "it was shown has a huge rock formation",
+          "note": "has for as"
+        },
+        {
+          "text": "\"...the illusion of eyes nose, and mouth.\"",
+          "note": "missing comma"
+        }
+      ]
+    }
+  }
+}

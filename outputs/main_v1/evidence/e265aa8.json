@@ -1,0 +1,176 @@
+{
+  "essay_id": "e265aa8",
+  "context": "Essay does not explicitly cite or refer to a source text, though content (Seagoing Cowboys, UNRRA) appears drawn from one. Written in first person as a persuasive/narrative piece. Independent rubric wording may apply since no explicit source reference.",
+  "criteria": {
+    "position": {
+      "summary": "Opens with a direct stance urging the reader to join the program. Later paragraphs are mostly personal narrative; reasoning is limited to a closing claim that the experience is worth the danger and work. Little analysis of why the reader should join.",
+      "quotes": [
+        {
+          "text": "You should join the Seagoing Cowboys program.",
+          "note": "opening position"
+        },
+        {
+          "text": "Even though being in the UNRRA could be dangours it is all woth it.",
+          "note": "concession plus judgement in conclusion"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Evidence is first-person anecdotes and details about the trips: sights, animal care, night watch, near fall. One factual statement about UNRRA's 44 nations. No explicit citation or quotation of a source text.",
+      "quotes": [
+        {
+          "text": "44 nations joined together to form the United Nations Relief and Rehabilitation Administration (UNRRA).",
+          "note": "only factual detail, unattributed"
+        },
+        {
+          "text": "I had to feed and water them three times a day.",
+          "note": "specific detail"
+        },
+        {
+          "text": "Once I slid down a slipery lader and almost fell overbord.",
+          "note": "anecdote"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Short essay with an opening statement, paragraphs on sights, animal care and night watch, and a brief closing paragraph. Paragraphs are on distinct topics with few transitions; the sights paragraph contains fragments.",
+      "quotes": [
+        {
+          "text": "Caring for the animals while crossing the oceans kept me busy.",
+          "note": "topic sentence of paragraph"
+        },
+        {
+          "text": "Also in Venice, Itily.",
+          "note": "fragment in sights paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "States the position, describes the program, and mentions UNRRA formation.",
+          "quotes": [
+            {
+              "text": "This program is where people like me help rcover other countries with their food supplies, animals, and more.",
+              "note": "program description"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims are experiential: the trips were an opportunity, caring for animals kept him busy, the job involved danger. Support is by anecdote.",
+          "quotes": [
+            {
+              "text": "I belive that the cattle-boat trips were an unbelievable opportunity for a small-town boy.",
+              "note": "main claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim is addressed. The conclusion briefly acknowledges danger and work as drawbacks.",
+          "quotes": [
+            {
+              "text": "It could also be a lot of work.",
+              "note": "acknowledges drawback"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph concedes danger and work then says the sights outweigh them; ends informally, with no restatement of the call to join.",
+          "quotes": [
+            {
+              "text": "But when you get to see abunch of special stuff it is like all of the hard and dangours worck wasn't even that hard.",
+              "note": "closing sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Plain, mostly simple vocabulary with some informal phrasing. Sentences are mostly short and simple declaratives, with a few longer ones and some fragments.",
+      "quotes": [
+        {
+          "text": "The streets were water!",
+          "note": "short exclamatory sentence"
+        },
+        {
+          "text": "special stuff",
+          "note": "informal wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Everyday words; a few more specific terms such as cattle-boat and night watchman; informal phrases like 'a lot of' and 'stuff'.",
+          "quotes": [
+            {
+              "text": "unbelievable opportunity for a small-town boy",
+              "note": "more descriptive phrase"
+            },
+            {
+              "text": "special stuff",
+              "note": "vague informal wording"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short simple sentences beginning with I or Once; occasional complex sentence with subordinate clause; fragments appear.",
+          "quotes": [
+            {
+              "text": "Once I served as night watchman.",
+              "note": "short simple sentence"
+            },
+            {
+              "text": "To me seeing the Acropolis in Greece.",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, plus a lowercase 'i', article error, sentence fragments and a missing comma after an introductory clause.",
+      "quotes": [
+        {
+          "text": "i had to check on the animals every hour.",
+          "note": "lowercase i"
+        },
+        {
+          "text": "I was cought by an pice of metal.",
+          "note": "spelling and article"
+        }
+      ],
+      "count": 20,
+      "examples": [
+        {
+          "text": "rcover",
+          "note": "spelling"
+        },
+        {
+          "text": "frist",
+          "note": "spelling"
+        },
+        {
+          "text": "belive",
+          "note": "spelling"
+        },
+        {
+          "text": "Itily",
+          "note": "spelling"
+        },
+        {
+          "text": "claen",
+          "note": "spelling"
+        },
+        {
+          "text": "slipery lader",
+          "note": "spelling x2"
+        },
+        {
+          "text": "overbord",
+          "note": "spelling"
+        },
+        {
+          "text": "dangours it is all woth it",
+          "note": "spelling x2, missing comma"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "essay_id": "823226d",
+  "context": "Letter to a Senator. The essay quotes phrases from a source text and cites a fact about the 2000 campaign, so it explicitly draws on a source and the Source-Based rubric applies.",
+  "criteria": {
+    "position": {
+      "summary": "Argues for replacing the Electoral College with popular vote. Reasons are stated repeatedly (unknown electors, unfairness, accuracy) with little development. Briefly acknowledges an opposing quoted point and dismisses it. Some reasoning is unclear.",
+      "quotes": [
+        {
+          "text": "I think that Electoral College is not the way to vote in the future.",
+          "note": "stated position"
+        },
+        {
+          "text": "Popular vote is more accurate.",
+          "note": "claim repeated without development"
+        },
+        {
+          "text": "I still think that the people will cofide more in popular vote",
+          "note": "response to opposing quote"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses two short quoted phrases from the source and two specific facts (2000 campaign, House vote on ties). Quotes are explained only briefly. The claim about electors not being known is asserted without support.",
+      "quotes": [
+        {
+          "text": "\"Can voters control whom their electors vote for? Not always.\"",
+          "note": "direct source quote"
+        },
+        {
+          "text": "In the 2000 campaign 17 states didn't even see the people running in the election.",
+          "note": "specific fact"
+        },
+        {
+          "text": "Also in an Electoral College ties exist so then it has to be thrown into the House of Represenatives",
+          "note": "source-based fact"
+        },
+        {
+          "text": "\"...that trust is rarerly betrayed.\"",
+          "note": "quote of opposing source point"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Opens with a letter greeting and thesis, then short paragraphs on electors, unfairness, popular vote accuracy, and a conclusion. Paragraphs are focused, but the ideas are repetitive and transitions are limited.",
+      "quotes": [
+        {
+          "text": "First of all we don't know who picks the electors.",
+          "note": "sequencing marker"
+        },
+        {
+          "text": "Also in an Electoral College ties exist",
+          "note": "additive transition"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Letter salutation, thesis, and a list of three short reasons.",
+          "quotes": [
+            {
+              "text": "For these reasons we should make changes. We don't know who the electors vote for. The Electoral College is unfair. Popular vote is more accurate.",
+              "note": "reasons previewed"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims: electors unknown, Electoral College unfair, popular vote accurate. Each gets a paragraph with some support.",
+          "quotes": [
+            {
+              "text": "The Electoral College is not fair.",
+              "note": "paragraph claim"
+            },
+            {
+              "text": "There's no electors invovled causing you to fall in doubt.",
+              "note": "claim for popular vote"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One opposing point is quoted from the source in the fourth paragraph and answered in one sentence.",
+          "quotes": [
+            {
+              "text": "Even though it says that Electoral College electors \"...that trust is rarerly betrayed.\"",
+              "note": "counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates earlier reasons almost word for word, adds that the system is complicated.",
+          "quotes": [
+            {
+              "text": "Electoral College is irrational and not accurate.",
+              "note": "closing line"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is plain and repetitive, with the words fair, accurate, and vote recurring. A few words are used inexactly. Sentences are mostly short and simple, with some fragments and run-ons.",
+      "quotes": [
+        {
+          "text": "Making our votes worthless because the people in the goverment get to chose whos next to become president.",
+          "note": "fragment"
+        },
+        {
+          "text": "By me saying this is that everyones vote counts.",
+          "note": "awkward construction"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic and repetitive vocabulary; a few more topical terms (delagations, irrational, requirments) appear, some misspelled.",
+          "quotes": [
+            {
+              "text": "Electoral College is irrational and not accurate.",
+              "note": "one more elevated word"
+            },
+            {
+              "text": "not letting him choose who ever he's going for",
+              "note": "loose phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mostly short declaratives, with a few longer sentences using because or so then. Repeated Electoral College is unfair pattern. Several fragments.",
+          "quotes": [
+            {
+              "text": "The Electoral College is unfair.",
+              "note": "short repeated sentence"
+            },
+            {
+              "text": "As in of showing that he took everyones vote and made them all count.",
+              "note": "fragment"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, missing apostrophes, comma and article omissions, some fragments and wrong word choices, and extra spaces. Meaning is mostly understandable.",
+      "quotes": [
+        {
+          "text": "We should make a change in our goverment",
+          "note": "spelling"
+        },
+        {
+          "text": "If we are going to have Electoral College lets at least know",
+          "note": "missing apostrophe, comma"
+        }
+      ],
+      "count": 18,
+      "examples": [
+        {
+          "text": "goverment",
+          "note": "spelling, appears twice"
+        },
+        {
+          "text": "lets at least know",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "who ever",
+          "note": "should be whoever"
+        },
+        {
+          "text": "everyones",
+          "note": "missing apostrophe, twice"
+        },
+        {
+          "text": "We don't know if there truthful",
+          "note": "there/they're"
+        },
+        {
+          "text": "requirments",
+          "note": "spelling"
+        },
+        {
+          "text": "chosing",
+          "note": "spelling"
+        },
+        {
+          "text": "Represenatives, delagations",
+          "note": "spelling"
+        }
+      ]
+    }
+  }
+}

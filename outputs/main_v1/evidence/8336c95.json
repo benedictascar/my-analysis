@@ -1,0 +1,179 @@
+{
+  "essay_id": "8336c95",
+  "context": "The essay refers to Vauban, car-free suburbs and Obama's emissions goal, and copies phrases that appear drawn from a source text, without naming it. It appears to be source-based. The draft is one short block of three paragraphs, with sentence-level errors throughout.",
+  "criteria": {
+    "position": {
+      "summary": "The opening names a purpose, to inform citizens about the advantage of limited car usage. This implies support for limited car use. The closing restates it as a personal view and adds that cities and counties differ in cost. No reasoning links the quoted material to a claim.",
+      "quotes": [
+        {
+          "text": "First of all to imform fellow citizens about the advantage of limited car usage.",
+          "note": "opening statement of purpose, implied stance"
+        },
+        {
+          "text": "that what i think advantage of limited car like i said every city and county are different and have different cost.",
+          "note": "closing restatement of view"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "The essay mostly strings together statistics and phrases that look copied from a source text (Vauban, greenhouse gas figures, Obama's goal). It does not name the source or explain how the material supports a point. One paragraph adds unsupported generalisations about gasoline cost.",
+      "quotes": [
+        {
+          "text": "70 percernt of vaubans families do not own car and 57 percent sold a car to move here",
+          "note": "statistic from the source, quoted without attribution"
+        },
+        {
+          "text": "passenger car are responsible for 12 percent of greenhouse gas emissions in europe.",
+          "note": "source statistic, unexplained"
+        },
+        {
+          "text": "paris typically has more smog than other european capital.",
+          "note": "source detail, not linked to the argument"
+        },
+        {
+          "text": "some county and city tht have higher cost of the gasoline and some county and city have lower cost but evrything it different in all the world",
+          "note": "unsupported generalisation"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "The essay uses ordinal transitions (First of all, Second of all, Finally) across three short paragraphs. Each paragraph consists largely of quoted material, and the ideas are not developed or connected. The ending has no distinct conclusion.",
+      "quotes": [
+        {
+          "text": "Second of all,",
+          "note": "transition"
+        },
+        {
+          "text": "Finally there are some county and city tht have higher cost",
+          "note": "transition leading to an off-topic final paragraph"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "There is no separate introduction. The first sentence is a fragment stating a purpose and is followed directly by quotes.",
+          "quotes": [
+            {
+              "text": "First of all to imform fellow citizens about the advantage of limited car usage.",
+              "note": "first sentence, a fragment"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "The claims are implicit. Each paragraph presents quoted facts about limited car use, with no explicit claim sentences.",
+          "quotes": [
+            {
+              "text": "vauban,home to 5,500 resident within a rectangular square mile,may be the most advanced experiment in low-car suburban life",
+              "note": "quoted material in place of a claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaim is addressed. The last paragraph only notes that costs differ between places.",
+          "quotes": []
+        },
+        "conclusion": {
+          "summary": "The essay ends with a short personal restatement. It has no summing up.",
+          "quotes": [
+            {
+              "text": "that what i think advantage of limited car like i said every city and county are different and have different cost.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "The vocabulary is basic and the essay relies heavily on copied phrasing. Sentences are fragmentary or run-on. There is little deliberate variation, and the copied sentences are longer than the writer's own.",
+      "quotes": [
+        {
+          "text": "First of all to imform fellow citizens about the advantage of limited car usage.",
+          "note": "fragment"
+        },
+        {
+          "text": "will get a fortuitous.",
+          "note": "incomplete phrase"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Most words are everyday ones, and several are misspelled. Terms such as linchpin, fortuitous and curb come from the source text. In the writer's own words, 'fortuitous' is left without a noun.",
+          "quotes": [
+            {
+              "text": "Automobiles are the linchpin of suburbs",
+              "note": "advanced word, apparently copied"
+            },
+            {
+              "text": "will get a fortuitous.",
+              "note": "word used without a noun"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "The writer's own sentences are fragments or run-ons joined by 'and' or 'but'. Longer sentences come from the source.",
+          "quotes": [
+            {
+              "text": "but evrything it different in all the world.",
+              "note": "run-on structure with a grammar problem"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Errors are frequent and appear in nearly every sentence. They include misspellings, missing capitals, missing or misplaced punctuation, doubled quotation marks, number disagreement, missing articles and fragments.",
+      "quotes": [
+        {
+          "text": "imform",
+          "note": "spelling"
+        },
+        {
+          "text": "percernt",
+          "note": "spelling"
+        },
+        {
+          "text": "tht",
+          "note": "spelling"
+        },
+        {
+          "text": "greendhouse gas emissiom",
+          "note": "two spelling errors"
+        }
+      ],
+      "count": 35,
+      "examples": [
+        {
+          "text": "70 percernt of vaubans families do not own car",
+          "note": "spelling, apostrophe, missing article"
+        },
+        {
+          "text": "passenger car are responsible",
+          "note": "number agreement"
+        },
+        {
+          "text": "in the united state",
+          "note": "capitalisation and number"
+        },
+        {
+          "text": "vauban,home to 5,500 resident",
+          "note": "capitalisation, spacing and number"
+        },
+        {
+          "text": "unveiled las week,will get",
+          "note": "spelling and spacing"
+        },
+        {
+          "text": "evrything it different",
+          "note": "spelling and grammar"
+        },
+        {
+          "text": "paris typically has more smog than other european capital.",
+          "note": "capitalisation and number"
+        },
+        {
+          "text": "that what i think",
+          "note": "capitalisation and grammar"
+        }
+      ]
+    }
+  }
+}

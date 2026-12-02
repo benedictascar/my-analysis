@@ -1,0 +1,184 @@
+{
+  "essay_id": "3496a0a",
+  "context": "Essay refers explicitly to a source article (three photos 1976, 1998, 2001; shadow explanation), so the Source-Based rubric applies. Topic: whether the Face on Mars is real. Writer adopts a NASA scientist persona.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear stance that the Face on Mars is false and a natural landform. Reasons: no ruins or artifacts like on Earth, scientists would not hide facts, photo quality and shadows. Addresses a hiding-truth objection. Some reasoning is loose or circular, and the scientist persona is invented.",
+      "quotes": [
+        {
+          "text": "The truth is there is no face on Mars.",
+          "note": "thesis statement"
+        },
+        {
+          "text": "I as a scientist would have already known report or leaked if some scientist were hiding something.",
+          "note": "reasoning on the counterclaim, uses invented persona"
+        },
+        {
+          "text": "Scientist love to share facts or truth, it is their second nature.",
+          "note": "assertion offered as support"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Refers to the article for three photos (1976, 1998, 2001) and the shadow explanation for the eyes, nose and mouth. Also uses an Earth comparison with ancient civilizations. Source details are paraphrased with no direct quotation. Some claims are general, such as the media effect.",
+      "quotes": [
+        {
+          "text": "The article state that there were three perfect shot of the picture taken one from 1976, 1998, and 2001.",
+          "note": "explicit source reference"
+        },
+        {
+          "text": "as state in the article that the dark color for the eys and nose plus mouth of the face image was cause by shadow from an angle in Mars",
+          "note": "source detail on shadows"
+        },
+        {
+          "text": "Just like in Earth there were many sign leading to ancient civilization such as the Inca, Maya, Aztec, and Egytian.",
+          "note": "outside example"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs plus a title. Order is introduction, claim about no signs of life, counterclaim about hiding facts, claim about photo quality and shadows, then conclusion. Paragraphs are focused on the thesis. Transitions are limited, and some sentences in the conclusion are repetitive.",
+      "quotes": [
+        {
+          "text": "A person might claim that scientists could be hiding fact from people",
+          "note": "counterclaim paragraph opening"
+        },
+        {
+          "text": "One of the most vauble reason is that the picture was taken in the 1900s.",
+          "note": "claim paragraph opening"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Gives background on Viking 1 and the face, mentions media influence, and states the intent to give reasons why the face is false.",
+          "quotes": [
+            {
+              "text": "And I as a scientist at NASA will give you reason and facts on why it is flase.",
+              "note": "purpose statement"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Two main claims. First, no ruins or artifacts exist as on Earth. Second, photo technology was weaker and shadows distorted the image, with the three photos compared.",
+          "quotes": [
+            {
+              "text": "If there were face on Mars there would be many more sign of life and ancient artifact or buildings from ages ago.",
+              "note": "claim 1"
+            },
+            {
+              "text": "And all these fact are poiting out that the face on Mars is a false information.",
+              "note": "claim 2 wrap-up"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "One counterclaim paragraph. It raises the idea that scientists hide the truth and rebuts it by saying scientists like to share discoveries.",
+          "quotes": [
+            {
+              "text": "And it is our responsibility to tell you guys about new fascinating discover we made not hide it.",
+              "note": "rebuttal"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates that the face is a natural landform and that public opinion is shifting toward scientists. Contains some repetition and a comma splice.",
+          "quotes": [
+            {
+              "text": "Thus all these facts and research from scientists leading to that the Face on Mars is FALSE but just a martian landform.",
+              "note": "closing restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is mostly basic and repetitive, with words like fact, sign and false repeated. A few attempts at more advanced words, such as disoriented and fascinating. Sentences are mostly simple or compound, with some complex ones and several malformed constructions.",
+      "quotes": [
+        {
+          "text": "it is their second nature",
+          "note": "idiom"
+        },
+        {
+          "text": "a disoriented face or landform",
+          "note": "more advanced word"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Repeated use of fact, sign, false. Some wrong word forms and word choices, such as asume and vauble. Some topical vocabulary like landform, civilization and artifact.",
+          "quotes": [
+            {
+              "text": "an asume face",
+              "note": "unclear word choice"
+            },
+            {
+              "text": "fascinating discover",
+              "note": "wrong word form"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of short declaratives, conditionals and longer sentences with relative or subordinate clauses. Several run-ons or fragments. Starts with similar subject patterns often.",
+          "quotes": [
+            {
+              "text": "There are many reason why this information is false.",
+              "note": "short declarative"
+            },
+            {
+              "text": "The media is have a great effect on the people minds leading them to not see the truth that the face on Mars is a very false idea coming from the people minds,",
+              "note": "long malformed sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, missing plurals, subject-verb and tense errors, missing articles, a comma splice and capitalization or spacing errors. Meaning is mostly understandable. Count is approximate.",
+      "quotes": [
+        {
+          "text": "people have been spark with the idea of an acient civilization",
+          "note": "verb form and spelling"
+        },
+        {
+          "text": "there is abig difference in each of these shot",
+          "note": "spacing, capitalization, plural"
+        }
+      ],
+      "count": 45,
+      "examples": [
+        {
+          "text": "acient",
+          "note": "spelling"
+        },
+        {
+          "text": "flase accusation",
+          "note": "spelling"
+        },
+        {
+          "text": "don't always beleive",
+          "note": "spelling"
+        },
+        {
+          "text": "There are many reason",
+          "note": "plural missing"
+        },
+        {
+          "text": "Egytian",
+          "note": "spelling"
+        },
+        {
+          "text": "technowlogy weren't as advance as nowdays",
+          "note": "spelling and form"
+        },
+        {
+          "text": "The media is have a great effect",
+          "note": "verb error"
+        },
+        {
+          "text": "idea coming from the people minds, Now that",
+          "note": "comma splice and capital"
+        }
+      ]
+    }
+  }
+}

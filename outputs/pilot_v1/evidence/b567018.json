@@ -1,0 +1,184 @@
+{
+  "essay_id": "b567018",
+  "context": "No source text is referred to, so the Independent rubric applies. Essay is a short argument for replacing the Electoral College with popular vote.",
+  "criteria": {
+    "position": {
+      "summary": "Takes a clear position: the president should be chosen by popular vote, not the electoral college. Reasoning is repetitive and asserted, mainly that the electoral college removes the citizen's vote and makes voting pointless. No engagement with other views or consequences.",
+      "quotes": [
+        {
+          "text": "But I don't think we should vote for a president like this.",
+          "note": "stated position"
+        },
+        {
+          "text": "Your basically voting for nothing because the Electoral College is basically the vote that counts twords the election.",
+          "note": "main reasoning"
+        },
+        {
+          "text": "This should be a real democracy and let the people vote.",
+          "note": "appeal to democracy"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "No source text is used. Support is limited to personal anecdote and general assertions. There are no facts, statistics or specific examples beyond the figure of 538 electors.",
+      "quotes": [
+        {
+          "text": "I didn't know what it was or what it did until the seventh grade.",
+          "note": "personal anecdote"
+        },
+        {
+          "text": "it's a group of 538 people who vote for the next president of the United States",
+          "note": "only factual detail"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Five paragraphs: introduction, three paragraphs each opened with a sequencing phrase (First of all, Another thing, Finally), and a conclusion. Stays on topic, but ideas are repeated across paragraphs and linked loosely.",
+      "quotes": [
+        {
+          "text": "First of all I think it removes our voting right as an American citizen.",
+          "note": "first point"
+        },
+        {
+          "text": "Another thing I would want to change is if the Electoral College is the main vote we should just not vote.",
+          "note": "second point"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with a rhetorical question and a personal anecdote, defines the electoral college, states opposition, and announces the writer will explain.",
+          "quotes": [
+            {
+              "text": "Do you know what the electoral college is?",
+              "note": "opening hook"
+            },
+            {
+              "text": "Let me tell what I think it should be.",
+              "note": "transition to the body"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Three claims: the electoral college removes citizens' voting rights, voting is pointless if the electors decide, and popular vote lets people choose their leader. Each is stated with little elaboration.",
+          "quotes": [
+            {
+              "text": "I thi9nk voting should be by popular vote because it lets the citizens choose who they want there leader to be.",
+              "note": "claim"
+            },
+            {
+              "text": "Finally I think If we could choose the president it would be better becuse the people would get what they want.",
+              "note": "claim"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "No counterclaims or opposing views are presented. The only addressed voices are imagined reader questions.",
+          "quotes": [
+            {
+              "text": "Some of you are probably asking yourselfe, \"how does this remove your right to vote?\"",
+              "note": "imagined question, not a counterclaim"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph restates the preference for popular vote and appeals to citizens keeping their voting rights.",
+          "quotes": [
+            {
+              "text": "In general I think voting should be by popular choice and not by the electoral college.",
+              "note": "restatement"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Vocabulary is simple and repetitive, with 'basically' and 'vote' repeated. Conversational tone with direct address. Sentences are mostly short and simple, some compound or complex, with frequent 'I think' openings.",
+      "quotes": [
+        {
+          "text": "Well you see if the Electoral college votes and whoever they vote for wins.",
+          "note": "conversational, incomplete sentence"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Basic, conversational word choice with repetition and some misused words.",
+          "quotes": [
+            {
+              "text": "Your basically voting for nothing because the Electoral College is basically the vote that counts",
+              "note": "repeated 'basically'"
+            },
+            {
+              "text": "Whats the point in wasting our time to vote if it doesent even count.",
+              "note": "informal phrasing"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of questions, short declaratives and some subordinate clauses. Many sentences begin with 'I think' or similar. One fragment-like sentence.",
+          "quotes": [
+            {
+              "text": "Now your wondering, why dosent this guy like the way voting is set up?",
+              "note": "question form"
+            },
+            {
+              "text": "If they dont get to choose there leader than there is no point in doing this stuff at all.",
+              "note": "conditional sentence"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent spelling errors, apostrophe omissions, homophone confusions (your/you're, there/their, than/then), a typo with a digit, a missing word, a stray capital and some missing commas.",
+      "quotes": [
+        {
+          "text": "why dosent this guy like",
+          "note": "spelling"
+        },
+        {
+          "text": "thi9nk",
+          "note": "typo"
+        },
+        {
+          "text": "Let me tell what I think it should be.",
+          "note": "missing word"
+        }
+      ],
+      "count": 16,
+      "examples": [
+        {
+          "text": "Now your wondering",
+          "note": "your for you're"
+        },
+        {
+          "text": "dosent",
+          "note": "spelling"
+        },
+        {
+          "text": "yourselfe",
+          "note": "spelling"
+        },
+        {
+          "text": "twords",
+          "note": "spelling"
+        },
+        {
+          "text": "Whats the point",
+          "note": "missing apostrophe and question mark"
+        },
+        {
+          "text": "doesent",
+          "note": "spelling"
+        },
+        {
+          "text": "becuse",
+          "note": "spelling"
+        },
+        {
+          "text": "choose there leader than there is",
+          "note": "there for their; than for then"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "essay_id": "c4deb2e",
+  "context": "The essay refers to source material (Vauban Germany, a quoted resident, France congestion, a named author), so the Source-Based rubric appears to apply. Source use is partial and mostly paraphrased; no source is named as a text.",
+  "criteria": {
+    "position": {
+      "summary": "Argues for limiting car usage. Supports it with suggestions such as biking, carpooling and one car per family, and a call to try. Reasoning is mostly personal appeal and hypothetical arithmetic. Anticipates one objection (no way to get anywhere without a car) and answers it with alternatives.",
+      "quotes": [
+        {
+          "text": "limiting car usage doesnt mean we all have to walk to our destinations",
+          "note": "clarifies position"
+        },
+        {
+          "text": "instead of two hundred cars on their way to work, there would only be about fourty cars going to the same place",
+          "note": "hypothetical carpool reasoning"
+        },
+        {
+          "text": "The invention of the car was not to see who can get the most miles or whos car gets better horse power.",
+          "note": "argument about purpose of cars"
+        }
+      ]
+    },
+    "evidence_sources": {
+      "summary": "Uses details apparently from a source: Vauban car-free zone with $40,000 parking space, a quote from Heidren Walter, France congestion down sixty percent, and a diesel statistic attributed to Robert Duffer. The diesel statistic is not clearly tied to the argument. Also uses personal and hypothetical examples (carpooling, biking). Sources are not named as texts.",
+      "quotes": [
+        {
+          "text": "In Vauban Germany they are most of the time a car free zone.",
+          "note": "source detail"
+        },
+        {
+          "text": "Heidren Walter said,\" When I had a car I was always tense. I'm much happier this way.\"",
+          "note": "quoted resident"
+        },
+        {
+          "text": "In France Congestion was down sixty percent after reducing cars.",
+          "note": "statistic stated without explanation"
+        },
+        {
+          "text": "\"Diesel makes up 67 percent of vehicles in France, compared to a 53.3 percent average of diesel engines in the rest of Westurn Europe..\" ,according to Robert Duffer.",
+          "note": "quoted statistic, relevance not explained"
+        }
+      ]
+    },
+    "organisation": {
+      "summary": "Opens with a hook, then a Vauban paragraph, a paragraph on alternatives (biking, carpooling), a paragraph on France statistics and car purpose, and a call-to-action closing. Paragraphs are mostly focused, though the diesel quote and the line about jobs and insurance interrupt the flow. Transitions are simple.",
+      "quotes": [
+        {
+          "text": "Now, limiting car usage doesnt mean we all have to walk to our destinations.",
+          "note": "transition to paragraph 3"
+        }
+      ],
+      "parts": {
+        "introduction": {
+          "summary": "Opens with an imagined objection in quotation marks and a rhetorical question about cars. Ends by imagining a world without car problems. No explicit thesis statement.",
+          "quotes": [
+            {
+              "text": "Just imagine a world where thats not a problem.",
+              "note": "last line of introduction"
+            }
+          ]
+        },
+        "claims": {
+          "summary": "Claims include that car-free living makes people happier, that biking gives exercise, that carpooling reduces traffic, and that people worry too much about cars. Support is brief and some claims are loosely connected.",
+          "quotes": [
+            {
+              "text": "That would clear up our roads and ruduce traffic.",
+              "note": "carpool claim"
+            },
+            {
+              "text": "People today are now worrying to much on their cars and how much it will cost them.",
+              "note": "claim with little support"
+            }
+          ]
+        },
+        "counterclaims": {
+          "summary": "Addresses objections briefly: the introduction's no-car objection, sweatiness from biking, and a final reference to people who see limiting cars as a waste of time. Each is answered in a sentence or two.",
+          "quotes": [
+            {
+              "text": "Sure it might make you all sweaty and gross.",
+              "note": "objection to biking"
+            },
+            {
+              "text": "There are many people out here who will think that limiting car use is a waste of time and like to keep things the same.",
+              "note": "opposing view in conclusion"
+            }
+          ]
+        },
+        "conclusion": {
+          "summary": "Final paragraph addresses opponents, urges the reader to be the generation that changes things, and ends with repeated calls to try.",
+          "quotes": [
+            {
+              "text": "It doesnt hurt to try, so try to start.",
+              "note": "final sentence"
+            }
+          ]
+        }
+      }
+    },
+    "language": {
+      "summary": "Conversational, informal register with direct address to the reader and some repetition. Vocabulary is mostly everyday, with a few more specific words. Sentences are mostly simple and compound, with several fragments and a few longer sentences.",
+      "quotes": [
+        {
+          "text": "Doesnt a car make you all tired?",
+          "note": "rhetorical question"
+        },
+        {
+          "text": "getting stuck in torturous traffic",
+          "note": "more specific wording"
+        }
+      ],
+      "parts": {
+        "vocabulary": {
+          "summary": "Mostly common, informal words; some word choice errors (here for hear, there for their, whos). A few more specific terms appear.",
+          "quotes": [
+            {
+              "text": "getting stuck in torturous traffic",
+              "note": "stronger word choice"
+            },
+            {
+              "text": "but here me out",
+              "note": "word choice error"
+            }
+          ]
+        },
+        "sentence_variety": {
+          "summary": "Mix of questions, imperatives, short fragments and some longer compound sentences. Several sentences start with conjunctions or are fragments.",
+          "quotes": [
+            {
+              "text": "Doesnt a car make you all tired?",
+              "note": "question"
+            },
+            {
+              "text": "Not worrying about jobs and insurance.",
+              "note": "fragment"
+            },
+            {
+              "text": "Try walking to the super market.",
+              "note": "imperative"
+            }
+          ]
+        }
+      }
+    },
+    "mechanics": {
+      "summary": "Frequent errors: missing apostrophes, misspellings, there/their confusion, run-on or fragment sentences, lowercase sentence starts, and an inconsistent verb form. Meaning is generally clear.",
+      "quotes": [
+        {
+          "text": "Theres no way i'm able to get to my destination",
+          "note": "missing apostrophe, lowercase i"
+        },
+        {
+          "text": "make a plan to get five people in a car",
+          "note": "lowercase sentence start after a period"
+        }
+      ],
+      "count": 24,
+      "examples": [
+        {
+          "text": "would'nt",
+          "note": "misplaced apostrophe"
+        },
+        {
+          "text": "here me out",
+          "note": "hear/here"
+        },
+        {
+          "text": "in there garage",
+          "note": "there/their"
+        },
+        {
+          "text": "she can actual listen to the communtity",
+          "note": "adverb form and misspelling"
+        },
+        {
+          "text": "benifit",
+          "note": "misspelling"
+        },
+        {
+          "text": "all two hundred employes",
+          "note": "misspelling"
+        },
+        {
+          "text": "ruduce",
+          "note": "misspelling"
+        },
+        {
+          "text": "Westurn Europe..",
+          "note": "misspelling and double period"
+        }
+      ]
+    }
+  }
+}
