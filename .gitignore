@@ -10,7 +10,8 @@ wheels/
 .venv
 
 # Not part of the repository
-data/
+/data/*
+!/data/demo/
 .DS_Store
 .codex/
 .agents/

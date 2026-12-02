@@ -1,0 +1,12 @@
+Stability: pilot_v1 vs pilot_v2
+Made by: src/08_stability.py
+
+Score rows: pilot_v1 24, pilot_v2 84; matched on essay, pipeline and judge: 24 (rows only in one run are not compared)
+
+Pipeline A (judge-a-sonnet): 12 essays
+  identical: 11 (92%); differ by 1: 1; differ by 2+: 0; mean difference (pilot_v2 - pilot_v1): -0.08
+  changed: 66209d0: 3 -> 2
+
+Pipeline B (judge-b-sonnet): 12 essays
+  identical: 12 (100%); differ by 1: 0; differ by 2+: 0; mean difference (pilot_v2 - pilot_v1): +0.00
+

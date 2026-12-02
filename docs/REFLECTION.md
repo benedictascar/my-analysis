@@ -1,13 +1,9 @@
 # Reflection
 
-> Draft outline. Target: one page. Written last, from [`ERROR_ANALYSIS.md`](ERROR_ANALYSIS.md) and the results. Follows the course rubric: what went wrong, why it went wrong, and what it implies for relying on the agent next time; plus what I did, how, why, and how it connects.
+I wanted to know whether giving an AI judge better evidence or adding more judges would improve agreement with human essay scores enough to justify the extra work. I used Claude Code to build a system that compares a judge reading the full essay, a judge reading a structured evidence summary, and panels of judges. All setups use the same rubric. The human scores are kept separate until evaluation. Comparing these setups made context engineering concrete for me. A judge can only use the evidence it receives, so what the extractor leaves out matters as much as how the judge is prompted. [Effective Context Engineering for AI Agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
 
-**What I did and why.** *(2–3 sentences: the question, the six pipelines, and why each component was added: prompt → context → harness.)*
+One of the clearest mistakes was an early completeness check. It passed before any essays had been graded because it only checked whether the number of saved scores matched the number of usage records. Both were zero. I asked Claude Code to change the check so it also requires every expected score and evidence file. The quotation check showed a different problem. Comparing flagged passages against the original essays revealed encoding differences in the first pilot and small edits, such as omitted words, in the second. Even a small edit can change the evidence a judge sees. I would keep the automatic check and inspect the flagged cases before drawing a conclusion from the mismatch count.
 
-**How I did it.** *(2–3 sentences: Claude Code as builder, subagents and MCP server, AGENTS.md as guides, checks as sensors, plan.md and mistakes.md as state outside the window.)*
+The full pilot also hit Claude’s usage limit partway through. The saved scores and usage records made it possible to resume from the missing tasks. Next time, I would build that record and test what happens when the agent stops halfway before starting a large run.
 
-**What went wrong and why.** *(The 2–3 most important lessons from the error analysis, not a list of every error.)*
-
-**What it implies for relying on an agent next time.** *(What I would trust, what I would always check, and what I would design differently.)*
-
-**Connecting the dots.** *(Link the findings to the course readings: Building Effective Agents (workflows vs agents), Effective Context Engineering (clean context per subagent), Huyen's Agents (errors compound, tool risk levels), and the point that pooling closed models does not reliably cancel bias, which applies to the mixed panel.)*
+The project also helped me connect the course distinction between fixed workflows and conditional routing to a concrete decision. The escalation rule uses a stronger judge’s score when the panel’s scores differ by at least two points. In the full pilot, the judges gave only 2s, 3s and 4s on a six-point scale, and no panel reached that threshold. A panel can agree while sharing a tendency to avoid extreme scores. In a future project, I would compare errors at each human score level and independently recompute the main agreement metric before relying on the panel’s grades. [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)

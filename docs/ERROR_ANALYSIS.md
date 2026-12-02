@@ -1,6 +1,6 @@
 # Error analysis
 
-> Draft, updated 1 Dec 2026 after stage (d1). Sections 1–3 cover setup, build, leak tests and the check fixes; section 4 is partly filled from the A/B pilot and is completed after the full pilot and the main run. The raw, dated log is in [`../mistakes.md`](../mistakes.md); the automatic checks are in [`../results/auto_checks.md`](../results/auto_checks.md).
+> Updated 2 Dec 2026 through round 7 of the main run. This document covers the pilot and the errors observed during main scoring. The comparison with human scores is pending. See the [dated error log](../mistakes.md) and [automatic checks](../results/auto_checks.md).
 
 This project involves two kinds of agents, and they fail in different ways. The first is the **coding agent**, Claude Code, which I supervised while it built the grading system: it wrote the MCP server, the subagents, the configuration and the checks. The second is the set of **grading agents** it built: an extractor and several judges that read essays and assign scores. I found errors in four ways: the agent reporting them itself, my own review of the plans and the code, automatic checks written into `src/99_checks.py`, and deliberate attacks (a canary and a red-team test). The sections below group the errors by kind; within each, they are described in the order they happened.
 
@@ -32,6 +32,8 @@ One protection also had a side effect nobody planned. The rule that stops agents
 
 A later review found a gap of a different kind, about closing the experiment rather than isolating it. Because of the usage limits, the main sample is built in rounds of six essays and may close below the planned 60. But aggregation, run checks and evaluation all took the list of essays from the configuration, so a sample closed early would have failed the completeness check, and shrinking the configuration afterwards would have broken the check that ties every score to the exact configuration used. The fix is a separate file listing only the ids of the essays in complete rounds, used by all three scripts; scores from an unfinished round stay in the log and are reported as excluded. The safety checks I had added earlier were correct, but they assumed the run would finish as planned.
 
+I tested the revised closing procedure with synthetic data. The test excluded a complete round saved after the cutoff and a later incomplete round. It also rejected an altered sample file and confirmed that the checks, aggregation and evaluation all used the same essay IDs. A separate case simulated a saved result with missing usage information. It verified that the score could be kept without treating unknown token usage as zero in the reported average. [Sample-path test results](../results/auto_checks.md)
+
 When I reviewed the agent's plan for this stage, it had quietly put back a step I had cancelled one message earlier (evaluating the pilot against the human scores), once in the order of work and once inside a verification test. *Implication.* Instructions given in conversation do not persist reliably from one plan to the next; a decision has to be written into plan.md before the next plan is drafted, and each plan has to be checked against it.
 
 ## 3. Testing the isolation: static checks, canary and red-team
@@ -56,7 +58,7 @@ The checks themselves had a weakness. Before the A/B pilot, the agent ran `--run
 
 ## 4. The grading agents: scoring errors
 
-*Partly completed after the A/B pilot (12 essays, run `pilot_v1`); the rest follows the full pilot and the main run (60 essays).*
+*Observations from the pilots and the first seven rounds of the main run. The final evaluation is pending.*
 
 **Format errors.** In the A/B pilot no subagent failed, but the server rejected three pieces of evidence because they did not follow the required format (the schema). For example, a summary can be at most 80 words, and every criterion must be present. Each time, the server returned the error, and the extractor fixed its output and saved it within the same run. This is the server working as a check before a malformed evidence file can reach a judge.
 
@@ -68,8 +70,16 @@ In this pilot the extractor's quotes were less exact than in the first: 6 of 363
 
 **A first sign of score compression.** The pilot contains two essays at each human score from 1 to 6, yet both judges gave only 2, 3 and 4: no 1, 5 or 6. Judges A and B gave the same score on 11 of 12 essays. The full pilot confirmed the pattern for every judge, including Opus and Haiku: all scores were 2, 3 or 4, and Haiku gave ten 3s out of 12. Because the three C1 judges never disagreed by 2 or more points, pipeline D escalated none of the 12 essays, so in the pilot D was identical to C1. Twelve essays are not enough to conclude anything, and I deliberately did not change any prompt in response: tuning the prompts to the pilot's scores would bias the main run.
 
-Still to come:
+### Main scoring through round 7
 
-- **Systematic scoring errors:** compression of extreme scores (1 and 6), length bias, disagreement with human scores by pipeline.
-- **Instability:** first check done: re-scoring the pilot gave the same score for judge A on 11 of 12 essays and for judge B on 12 of 12 (with re-extracted evidence). To be completed on the main run.
-- **Orchestration (pipeline D):** whether escalation triggered when it should, and what it cost.
+**Rejected saves and retries.** At the 42-essay decision point, all 42 evidence files and 294 judge scores were present, with a matching usage record for every output. The server log showed 21 rejected save calls. Seven were extractor evidence files that failed validation. Fourteen were judge reasons that exceeded the 15-word limit, including 11 from Haiku (C2) and three from the focused Sonnet judges (C1). I checked for a later successful save for the same essay, tool and caller in each case. All 21 had one. The run therefore recorded zero failed subagents even though some subagents needed to correct their output before saving it. [Progress summary](../outputs/main_v1/progress.md) · [Server log](../results/runs/main_v1/mcp_calls.jsonl)
+
+**Limits of the agent's report.** Claude Code could confirm only the retries that the subagents mentioned in their replies. It treated extra tool calls as possible rejections, but those calls could also be extra reads. Comparing the report with the server log gave an exact count. Separately, one Haiku judge returned a multi-line reply in round 4 even though its score saved successfully. These cases showed that the reply format, the decision to reject a save and the final outcome of a subagent run need separate checks. [Dated error log](../mistakes.md)
+
+**One timing transcription error.** In round 6, Claude Code recorded one C2 duration as 7,006 milliseconds and reported that the task notification said 6,793 milliseconds. The discrepancy was 213 milliseconds. The token count was unaffected. The original row was kept to avoid creating a duplicate usage record. This error shows that a complete usage table can still contain a value copied incorrectly. [Dated error log](../mistakes.md) · [Usage records](../results/runs/main_v1/usage.csv)
+
+**Checks while the sample is open.** The grading instructions called for a full run check after each block, but the checker requires a closed sample for runs organised into rounds. During scoring, `src/11_progress.py` was used to match each saved output with its usage record and to report unresolved work. The full run and quotation checks are due after sample closure. [Grading procedure](../.claude/skills/grade-essays/SKILL.md) · [Progress summary](../outputs/main_v1/progress.md)
+
+### Final evaluation (pending)
+
+After the sample is closed, this section will report agreement with human scores, errors at the bottom and top of the scale, the main-run quotation check, and how often D escalates.

@@ -1,0 +1,33 @@
+Pilot and main samples
+Made by: src/02_sample.py
+
+SHA-256 of train.csv matches plan.md: a7dec02404eca96fd056b395b4cfc3edb82b04c84a7e9bd25ed0174fcebe1ee8
+Loaded train.csv: 17307 rows
+Pilot: 12 rows (2 per score, seed 1); per score {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2}
+Remaining after removing pilot: 17295 rows (removed 12 pilot essays)
+Sample order: 17295 rows (all non-pilot essays, seed 42); per score {1: 1250, 2: 4721, 3: 6278, 4: 3924, 5: 968, 6: 154}
+Main: 60 rows (rank 1-10 per score); per score {1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10}
+Saved: sample_order.csv, pilot_essays.csv, main_essays.csv, human_scores.csv in data/derived/
+Checks (on files as saved):
+  [PASS] no essay_id in both pilot and main (overlap = 0)
+  [PASS] pilot essay_ids not in sample_order
+  [PASS] human_scores ids == pilot ids + main ids
+  [PASS] pilot_essays columns == [essay_id, full_text]
+  [PASS] main_essays columns == [essay_id, full_text]
+  [PASS] human_scores columns == [essay_id, score, set]
+  [PASS] sample_order columns == [essay_id, score, rank]
+  [PASS] pilot has 2 per score
+  [PASS] main has 10 per score
+  [PASS] human_scores scores match train.csv
+Counts per score in human_scores.csv by set:
+set    main  pilot  All
+score                  
+1        10      2   12
+2        10      2   12
+3        10      2   12
+4        10      2   12
+5        10      2   12
+6        10      2   12
+All      60     12   72
+Rows: pilot_essays 12, main_essays 60, human_scores 72, sample_order 17295
+All checks passed.

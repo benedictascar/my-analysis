@@ -1,0 +1,33 @@
+First data report
+Made by: src/01_data_report.py
+Source: data/raw/train.csv
+
+Number of rows: 17307
+Number of columns: 3
+Columns (name: dtype):
+  essay_id: str
+  full_text: str
+  score: int64
+
+Score column used: 'score'
+
+Essays per score:
+  1: 1252
+  2: 4723
+  3: 6280
+  4: 3926
+  5: 970
+  6: 156
+  missing: 0
+  check: counts + missing = 17307 (rows = 17307)
+
+Topic/prompt column: none found by name (searched for prompt, topic, task, assignment, question).
+
+Essay column used: 'full_text' (longest mean character length among text columns: essay_id=7, full_text=2072)
+Essay length in words (whitespace split, missing essays excluded):
+  mean:   368.3
+  median: 345.0
+  min:    150
+  max:    1656
+  missing essays: 0
+  empty essays:   0

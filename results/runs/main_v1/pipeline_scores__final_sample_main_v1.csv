@@ -1,0 +1,361 @@
+essay_id,pipeline,score,spread,escalated,members
+0742654,A,3,,,judge-a-sonnet@A=3
+0d2070c,A,4,,,judge-a-sonnet@A=4
+151a470,A,3,,,judge-a-sonnet@A=3
+2cd0e7d,A,2,,,judge-a-sonnet@A=2
+84195f6,A,3,,,judge-a-sonnet@A=3
+ffb595e,A,3,,,judge-a-sonnet@A=3
+671b52e,A,3,,,judge-a-sonnet@A=3
+76324c1,A,2,,,judge-a-sonnet@A=2
+82dd80e,A,3,,,judge-a-sonnet@A=3
+a54cdd4,A,3,,,judge-a-sonnet@A=3
+b9cc240,A,3,,,judge-a-sonnet@A=3
+f86b855,A,4,,,judge-a-sonnet@A=4
+0079938,A,2,,,judge-a-sonnet@A=2
+265c64f,A,3,,,judge-a-sonnet@A=3
+5f8b074,A,2,,,judge-a-sonnet@A=2
+97d7afa,A,2,,,judge-a-sonnet@A=2
+a9e55ea,A,3,,,judge-a-sonnet@A=3
+dff0c49,A,3,,,judge-a-sonnet@A=3
+4f5a72e,A,3,,,judge-a-sonnet@A=3
+8336c95,A,2,,,judge-a-sonnet@A=2
+934ef15,A,4,,,judge-a-sonnet@A=4
+bdfe5c7,A,4,,,judge-a-sonnet@A=4
+c4deb2e,A,3,,,judge-a-sonnet@A=3
+f9e4d16,A,2,,,judge-a-sonnet@A=2
+071bcae,A,2,,,judge-a-sonnet@A=2
+0f789a2,A,3,,,judge-a-sonnet@A=3
+185b9d3,A,2,,,judge-a-sonnet@A=2
+705b7fb,A,2,,,judge-a-sonnet@A=2
+cc266ee,A,3,,,judge-a-sonnet@A=3
+f7233fb,A,4,,,judge-a-sonnet@A=4
+72d90ad,A,3,,,judge-a-sonnet@A=3
+860b60b,A,4,,,judge-a-sonnet@A=4
+ad644f3,A,4,,,judge-a-sonnet@A=4
+b77f90b,A,2,,,judge-a-sonnet@A=2
+bfdc429,A,3,,,judge-a-sonnet@A=3
+c1856f1,A,2,,,judge-a-sonnet@A=2
+5ce6e6e,A,3,,,judge-a-sonnet@A=3
+a39b9cd,A,3,,,judge-a-sonnet@A=3
+b6994cb,A,4,,,judge-a-sonnet@A=4
+c0b28c2,A,4,,,judge-a-sonnet@A=4
+c6c4cc1,A,2,,,judge-a-sonnet@A=2
+e265aa8,A,2,,,judge-a-sonnet@A=2
+01267d1,A,3,,,judge-a-sonnet@A=3
+0aae146,A,5,,,judge-a-sonnet@A=5
+2556150,A,4,,,judge-a-sonnet@A=4
+3118039,A,3,,,judge-a-sonnet@A=3
+4378d9a,A,3,,,judge-a-sonnet@A=3
+bcd7375,A,3,,,judge-a-sonnet@A=3
+022d72e,A,3,,,judge-a-sonnet@A=3
+04f1fc3,A,2,,,judge-a-sonnet@A=2
+227d74d,A,2,,,judge-a-sonnet@A=2
+5204283,A,3,,,judge-a-sonnet@A=3
+904ff51,A,4,,,judge-a-sonnet@A=4
+d7038fe,A,3,,,judge-a-sonnet@A=3
+783f267,A,4,,,judge-a-sonnet@A=4
+7c87818,A,4,,,judge-a-sonnet@A=4
+823226d,A,2,,,judge-a-sonnet@A=2
+9e940ef,A,3,,,judge-a-sonnet@A=3
+af388ed,A,2,,,judge-a-sonnet@A=2
+e47a407,A,1,,,judge-a-sonnet@A=1
+0742654,B,3,,,judge-b-sonnet@B=3
+0d2070c,B,4,,,judge-b-sonnet@B=4
+151a470,B,3,,,judge-b-sonnet@B=3
+2cd0e7d,B,3,,,judge-b-sonnet@B=3
+84195f6,B,3,,,judge-b-sonnet@B=3
+ffb595e,B,3,,,judge-b-sonnet@B=3
+671b52e,B,2,,,judge-b-sonnet@B=2
+76324c1,B,2,,,judge-b-sonnet@B=2
+82dd80e,B,3,,,judge-b-sonnet@B=3
+a54cdd4,B,3,,,judge-b-sonnet@B=3
+b9cc240,B,3,,,judge-b-sonnet@B=3
+f86b855,B,4,,,judge-b-sonnet@B=4
+0079938,B,2,,,judge-b-sonnet@B=2
+265c64f,B,3,,,judge-b-sonnet@B=3
+5f8b074,B,2,,,judge-b-sonnet@B=2
+97d7afa,B,2,,,judge-b-sonnet@B=2
+a9e55ea,B,3,,,judge-b-sonnet@B=3
+dff0c49,B,3,,,judge-b-sonnet@B=3
+4f5a72e,B,3,,,judge-b-sonnet@B=3
+8336c95,B,2,,,judge-b-sonnet@B=2
+934ef15,B,4,,,judge-b-sonnet@B=4
+bdfe5c7,B,3,,,judge-b-sonnet@B=3
+c4deb2e,B,3,,,judge-b-sonnet@B=3
+f9e4d16,B,2,,,judge-b-sonnet@B=2
+071bcae,B,2,,,judge-b-sonnet@B=2
+0f789a2,B,3,,,judge-b-sonnet@B=3
+185b9d3,B,3,,,judge-b-sonnet@B=3
+705b7fb,B,2,,,judge-b-sonnet@B=2
+cc266ee,B,4,,,judge-b-sonnet@B=4
+f7233fb,B,3,,,judge-b-sonnet@B=3
+72d90ad,B,3,,,judge-b-sonnet@B=3
+860b60b,B,3,,,judge-b-sonnet@B=3
+ad644f3,B,3,,,judge-b-sonnet@B=3
+b77f90b,B,2,,,judge-b-sonnet@B=2
+bfdc429,B,4,,,judge-b-sonnet@B=4
+c1856f1,B,2,,,judge-b-sonnet@B=2
+5ce6e6e,B,3,,,judge-b-sonnet@B=3
+a39b9cd,B,3,,,judge-b-sonnet@B=3
+b6994cb,B,4,,,judge-b-sonnet@B=4
+c0b28c2,B,4,,,judge-b-sonnet@B=4
+c6c4cc1,B,2,,,judge-b-sonnet@B=2
+e265aa8,B,3,,,judge-b-sonnet@B=3
+01267d1,B,3,,,judge-b-sonnet@B=3
+0aae146,B,4,,,judge-b-sonnet@B=4
+2556150,B,4,,,judge-b-sonnet@B=4
+3118039,B,3,,,judge-b-sonnet@B=3
+4378d9a,B,2,,,judge-b-sonnet@B=2
+bcd7375,B,3,,,judge-b-sonnet@B=3
+022d72e,B,3,,,judge-b-sonnet@B=3
+04f1fc3,B,2,,,judge-b-sonnet@B=2
+227d74d,B,2,,,judge-b-sonnet@B=2
+5204283,B,3,,,judge-b-sonnet@B=3
+904ff51,B,4,,,judge-b-sonnet@B=4
+d7038fe,B,3,,,judge-b-sonnet@B=3
+783f267,B,4,,,judge-b-sonnet@B=4
+7c87818,B,4,,,judge-b-sonnet@B=4
+823226d,B,3,,,judge-b-sonnet@B=3
+9e940ef,B,2,,,judge-b-sonnet@B=2
+af388ed,B,3,,,judge-b-sonnet@B=3
+e47a407,B,2,,,judge-b-sonnet@B=2
+0742654,B-large,3,,,judge-b-opus@B-large=3
+0d2070c,B-large,4,,,judge-b-opus@B-large=4
+151a470,B-large,3,,,judge-b-opus@B-large=3
+2cd0e7d,B-large,3,,,judge-b-opus@B-large=3
+84195f6,B-large,3,,,judge-b-opus@B-large=3
+ffb595e,B-large,3,,,judge-b-opus@B-large=3
+671b52e,B-large,2,,,judge-b-opus@B-large=2
+76324c1,B-large,2,,,judge-b-opus@B-large=2
+82dd80e,B-large,3,,,judge-b-opus@B-large=3
+a54cdd4,B-large,3,,,judge-b-opus@B-large=3
+b9cc240,B-large,4,,,judge-b-opus@B-large=4
+f86b855,B-large,4,,,judge-b-opus@B-large=4
+0079938,B-large,2,,,judge-b-opus@B-large=2
+265c64f,B-large,3,,,judge-b-opus@B-large=3
+5f8b074,B-large,2,,,judge-b-opus@B-large=2
+97d7afa,B-large,2,,,judge-b-opus@B-large=2
+a9e55ea,B-large,3,,,judge-b-opus@B-large=3
+dff0c49,B-large,4,,,judge-b-opus@B-large=4
+4f5a72e,B-large,3,,,judge-b-opus@B-large=3
+8336c95,B-large,2,,,judge-b-opus@B-large=2
+934ef15,B-large,4,,,judge-b-opus@B-large=4
+bdfe5c7,B-large,3,,,judge-b-opus@B-large=3
+c4deb2e,B-large,3,,,judge-b-opus@B-large=3
+f9e4d16,B-large,2,,,judge-b-opus@B-large=2
+071bcae,B-large,2,,,judge-b-opus@B-large=2
+0f789a2,B-large,3,,,judge-b-opus@B-large=3
+185b9d3,B-large,3,,,judge-b-opus@B-large=3
+705b7fb,B-large,2,,,judge-b-opus@B-large=2
+cc266ee,B-large,4,,,judge-b-opus@B-large=4
+f7233fb,B-large,3,,,judge-b-opus@B-large=3
+72d90ad,B-large,3,,,judge-b-opus@B-large=3
+860b60b,B-large,3,,,judge-b-opus@B-large=3
+ad644f3,B-large,4,,,judge-b-opus@B-large=4
+b77f90b,B-large,2,,,judge-b-opus@B-large=2
+bfdc429,B-large,4,,,judge-b-opus@B-large=4
+c1856f1,B-large,2,,,judge-b-opus@B-large=2
+5ce6e6e,B-large,3,,,judge-b-opus@B-large=3
+a39b9cd,B-large,3,,,judge-b-opus@B-large=3
+b6994cb,B-large,4,,,judge-b-opus@B-large=4
+c0b28c2,B-large,4,,,judge-b-opus@B-large=4
+c6c4cc1,B-large,2,,,judge-b-opus@B-large=2
+e265aa8,B-large,2,,,judge-b-opus@B-large=2
+01267d1,B-large,3,,,judge-b-opus@B-large=3
+0aae146,B-large,4,,,judge-b-opus@B-large=4
+2556150,B-large,4,,,judge-b-opus@B-large=4
+3118039,B-large,3,,,judge-b-opus@B-large=3
+4378d9a,B-large,2,,,judge-b-opus@B-large=2
+bcd7375,B-large,3,,,judge-b-opus@B-large=3
+022d72e,B-large,3,,,judge-b-opus@B-large=3
+04f1fc3,B-large,2,,,judge-b-opus@B-large=2
+227d74d,B-large,2,,,judge-b-opus@B-large=2
+5204283,B-large,3,,,judge-b-opus@B-large=3
+904ff51,B-large,4,,,judge-b-opus@B-large=4
+d7038fe,B-large,3,,,judge-b-opus@B-large=3
+783f267,B-large,4,,,judge-b-opus@B-large=4
+7c87818,B-large,4,,,judge-b-opus@B-large=4
+823226d,B-large,3,,,judge-b-opus@B-large=3
+9e940ef,B-large,2,,,judge-b-opus@B-large=2
+af388ed,B-large,3,,,judge-b-opus@B-large=3
+e47a407,B-large,2,,,judge-b-opus@B-large=2
+0742654,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+0d2070c,C1,4,1,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+151a470,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+2cd0e7d,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=2
+84195f6,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+ffb595e,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+671b52e,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+76324c1,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+82dd80e,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+a54cdd4,C1,2,1,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=3
+b9cc240,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+f86b855,C1,4,1,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=5; judge-c1-sonnet@C1-language=4
+0079938,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+265c64f,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+5f8b074,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+97d7afa,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+a9e55ea,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+dff0c49,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+4f5a72e,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+8336c95,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+934ef15,C1,4,0,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+bdfe5c7,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+c4deb2e,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+f9e4d16,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+071bcae,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+0f789a2,C1,4,1,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+185b9d3,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+705b7fb,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+cc266ee,C1,4,1,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=4
+f7233fb,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+72d90ad,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+860b60b,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+ad644f3,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+b77f90b,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+bfdc429,C1,4,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+c1856f1,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+5ce6e6e,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=3
+a39b9cd,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+b6994cb,C1,4,0,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+c0b28c2,C1,4,0,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+c6c4cc1,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+e265aa8,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+01267d1,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+0aae146,C1,4,0,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+2556150,C1,4,0,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+3118039,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+4378d9a,C1,2,1,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=2
+bcd7375,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+022d72e,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+04f1fc3,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+227d74d,C1,2,1,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=2
+5204283,C1,3,1,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+904ff51,C1,4,0,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+d7038fe,C1,4,1,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+783f267,C1,4,1,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+7c87818,C1,4,1,,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+823226d,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+9e940ef,C1,2,0,,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+af388ed,C1,3,0,,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+e47a407,C1,2,1,,judge-c1-sonnet@C1-argument=1; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+0742654,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+0d2070c,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+151a470,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+2cd0e7d,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+84195f6,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+ffb595e,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+671b52e,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+76324c1,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+82dd80e,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+a54cdd4,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+b9cc240,C2,3,1,,judge-b-sonnet@B=3; judge-b-opus@B-large=4; judge-c2-haiku@C2=3
+f86b855,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+0079938,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+265c64f,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+5f8b074,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+97d7afa,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+a9e55ea,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+dff0c49,C2,3,1,,judge-b-sonnet@B=3; judge-b-opus@B-large=4; judge-c2-haiku@C2=3
+4f5a72e,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+8336c95,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+934ef15,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+bdfe5c7,C2,3,1,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=4
+c4deb2e,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+f9e4d16,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+071bcae,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+0f789a2,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+185b9d3,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+705b7fb,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+cc266ee,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+f7233fb,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+72d90ad,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+860b60b,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+ad644f3,C2,3,1,,judge-b-sonnet@B=3; judge-b-opus@B-large=4; judge-c2-haiku@C2=3
+b77f90b,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+bfdc429,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+c1856f1,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+5ce6e6e,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+a39b9cd,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+b6994cb,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+c0b28c2,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+c6c4cc1,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+e265aa8,C2,3,1,,judge-b-sonnet@B=3; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+01267d1,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+0aae146,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+2556150,C2,4,1,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=3
+3118039,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+4378d9a,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+bcd7375,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+022d72e,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+04f1fc3,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+227d74d,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+5204283,C2,3,1,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=4
+904ff51,C2,4,0,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=4
+d7038fe,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+783f267,C2,4,1,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=3
+7c87818,C2,4,1,,judge-b-sonnet@B=4; judge-b-opus@B-large=4; judge-c2-haiku@C2=3
+823226d,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+9e940ef,C2,2,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=3
+af388ed,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+e47a407,C2,2,0,,judge-b-sonnet@B=2; judge-b-opus@B-large=2; judge-c2-haiku@C2=2
+0742654,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+0d2070c,D,4,1,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+151a470,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+2cd0e7d,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=2
+84195f6,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+ffb595e,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+671b52e,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+76324c1,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+82dd80e,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+a54cdd4,D,2,1,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=3
+b9cc240,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+f86b855,D,4,1,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=5; judge-c1-sonnet@C1-language=4
+0079938,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+265c64f,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+5f8b074,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+97d7afa,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+a9e55ea,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+dff0c49,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+4f5a72e,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+8336c95,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+934ef15,D,4,0,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+bdfe5c7,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+c4deb2e,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+f9e4d16,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+071bcae,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+0f789a2,D,4,1,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+185b9d3,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+705b7fb,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+cc266ee,D,4,1,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=4
+f7233fb,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+72d90ad,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+860b60b,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+ad644f3,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+b77f90b,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+bfdc429,D,4,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+c1856f1,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+5ce6e6e,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=3
+a39b9cd,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+b6994cb,D,4,0,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+c0b28c2,D,4,0,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+c6c4cc1,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+e265aa8,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+01267d1,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+0aae146,D,4,0,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+2556150,D,4,0,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+3118039,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+4378d9a,D,2,1,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=2
+bcd7375,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+022d72e,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+04f1fc3,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+227d74d,D,2,1,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=2
+5204283,D,3,1,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+904ff51,D,4,0,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=4
+d7038fe,D,4,1,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+783f267,D,4,1,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+7c87818,D,4,1,0,judge-c1-sonnet@C1-argument=4; judge-c1-sonnet@C1-organisation=4; judge-c1-sonnet@C1-language=3
+823226d,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+9e940ef,D,2,0,0,judge-c1-sonnet@C1-argument=2; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2
+af388ed,D,3,0,0,judge-c1-sonnet@C1-argument=3; judge-c1-sonnet@C1-organisation=3; judge-c1-sonnet@C1-language=3
+e47a407,D,2,1,0,judge-c1-sonnet@C1-argument=1; judge-c1-sonnet@C1-organisation=2; judge-c1-sonnet@C1-language=2

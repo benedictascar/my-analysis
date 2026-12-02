@@ -38,17 +38,45 @@ A reusable system of AI agents that grades **any essays against any rubric**. He
 └── docs/                  error analysis, reflection, results
 ```
 
-## Data
+## Reproduce the main analysis
 
-The essays are not included in this repository. *(To confirm against the Kaggle competition rules.)* To reproduce:
+Run these commands from the repository root in a terminal. The analysis uses the saved grading run `main_v1` and runs locally with Python.
 
-1. Download `train.csv` from the Kaggle competition page and put it in `data/raw/`. Its SHA-256 is recorded in `plan.md`.
-2. Run `uv run python src/02_sample.py` to draw the same pilot (12) and main (60) samples. The seeds are fixed.
+1. Install the locked dependencies with `uv sync --locked`.
+2. Download `train.csv` from the [AES 2.0 competition data page](https://www.kaggle.com/competitions/learning-agency-lab-automated-essay-scoring-2/data) and place it in `data/raw/`. Run `uv run python src/02_sample.py` to recreate the essay files, round order and human reference scores in `data/derived/`. The script verifies the dataset's SHA-256 against [the project plan](plan.md).
+3. Use the archived `main_v1` files from the original run. The full checks require `scores.csv`, `usage.csv` and `mcp_calls.jsonl` in `results/runs/main_v1/`, plus the evidence files in `outputs/main_v1/evidence/`. The evidence can contain essay excerpts, so use an authorised copy for these checks. Keep [the original run configuration](configs/aes2_main.yaml) byte-for-byte unchanged.
+4. Use the archived `data/derived/final_sample_main_v1.csv` and its matching `.json` file. If you have the original run files and need to regenerate that pair, run `uv run python src/12_close_sample.py main_v1` and confirm that the regenerated sample matches the one identified in the report.
 
-## Using the system on other essays
+```sh
+uv run python src/99_checks.py --run main_v1 --sample data/derived/final_sample_main_v1.csv
+uv run python src/05_aggregate.py main_v1 --sample data/derived/final_sample_main_v1.csv
+uv run python src/06_evaluate.py main_v1 --sample data/derived/final_sample_main_v1.csv
+```
 
-*(To be completed after the out-of-dataset test: write a config for the new essays and rubric, copy it to `config.yaml`, reconnect the `grader` server, and run the subagents. No code or prompt changes are needed.)*
+Continue to the next command only after the previous one succeeds. The evaluation writes `report.md`, `metrics.csv`, `differences.csv` and the confusion tables under `results/evaluation/main_v1__final_sample_main_v1/`. The report identifies the sample and its SHA-256. Check that the essay count in `metrics.csv` matches the sample size for every pipeline. The report and aggregate tables can also be inspected on their own when you only have the shared results.
+
+## Grade your own essays with a different rubric
+
+Use a separate copy of the repository for a new grading run. Install the locked dependencies with `uv sync --locked` and prepare a CSV with a unique ID and the full text for each essay. Use at least two essays for the setup checks. IDs can contain letters, numbers, underscores and hyphens, with a maximum length of 64 characters. Save your rubric as a Markdown file that describes the criteria and what earns each overall score.
+
+1. Copy [`configs/aes2_main.yaml`](configs/aes2_main.yaml) to `configs/my_essays.yaml` and set `run_id: my_essays`. In `essays`, set the CSV path, ID column and text column. Set `rubric_file` to the new rubric and `score_scale` to its minimum and maximum integer scores. Paths are relative to the repository root.
+2. Replace `criteria` with the criteria from the new rubric. Each needs a unique `id`, a `label` and a `description`. Update `focus_groups` so they refer to the new criterion IDs. Keep the existing judge names and pipeline definitions to run the same grading setups.
+3. Remove the experiment's `evaluation` section for a grading-only run. If you have human reference scores, configure `evaluation.reference_scores`, `reference_id_column` and `reference_score_column` for the new dataset and remove the experiment's `rounds` and `stop_rule`. Store the human scores in a separate CSV and use the same essay IDs.
+4. Copy the completed `configs/my_essays.yaml` to `config.yaml` and run `uv run python src/99_checks.py --static` to validate the setup. Open Claude Code from the repository root, then use `/mcp` to reconnect `grader` after switching configurations.
+5. Ask Claude Code to follow the [`grade-essays` skill](.claude/skills/grade-essays/SKILL.md) for run `my_essays` and specify how many essays to grade in the next block. After an interruption, give it the same run ID so it resumes from the progress file and keeps the saved scores.
+
+When grading is done, close the sample and use that same file for checks and aggregation.
+
+```sh
+uv run python src/12_close_sample.py my_essays
+uv run python src/99_checks.py --run my_essays --sample data/derived/final_sample_my_essays.csv
+uv run python src/05_aggregate.py my_essays --sample data/derived/final_sample_my_essays.csv
+```
+
+Evidence and progress are saved under `outputs/my_essays/`, and scores and usage under `results/runs/my_essays/`. If you configured human scores, run `uv run python src/06_evaluate.py my_essays --sample data/derived/final_sample_my_essays.csv` after aggregation.
+
+The out-of-dataset demo is pending validation.
 
 ## Requirements
 
-Claude Code (models: haiku, sonnet, opus only), `uv`, Python packages in `pyproject.toml` (`mcp`, `pyyaml`, `jsonschema`, `pandas`).
+Python 3.14 or newer and `uv` for local checks and analysis. For live grading, use Claude Code with access to the Haiku, Sonnet and Opus models. The Python dependencies are listed in [`pyproject.toml`](pyproject.toml) and pinned in [`uv.lock`](uv.lock).

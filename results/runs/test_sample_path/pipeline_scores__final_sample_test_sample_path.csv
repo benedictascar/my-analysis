@@ -1,0 +1,169 @@
+essay_id,pipeline,score,spread,escalated,members
+syn-r01-e0,A,1,,,judge-a-sonnet@A=1
+syn-r01-e1,A,3,,,judge-a-sonnet@A=3
+syn-r01-e2,A,3,,,judge-a-sonnet@A=3
+syn-r01-e3,A,4,,,judge-a-sonnet@A=4
+syn-r01-e4,A,6,,,judge-a-sonnet@A=6
+syn-r01-e5,A,5,,,judge-a-sonnet@A=5
+syn-r02-e0,A,1,,,judge-a-sonnet@A=1
+syn-r02-e1,A,1,,,judge-a-sonnet@A=1
+syn-r02-e2,A,3,,,judge-a-sonnet@A=3
+syn-r02-e3,A,4,,,judge-a-sonnet@A=4
+syn-r02-e4,A,5,,,judge-a-sonnet@A=5
+syn-r02-e5,A,5,,,judge-a-sonnet@A=5
+syn-r03-e0,A,1,,,judge-a-sonnet@A=1
+syn-r03-e1,A,2,,,judge-a-sonnet@A=2
+syn-r03-e2,A,3,,,judge-a-sonnet@A=3
+syn-r03-e3,A,3,,,judge-a-sonnet@A=3
+syn-r03-e4,A,5,,,judge-a-sonnet@A=5
+syn-r03-e5,A,6,,,judge-a-sonnet@A=6
+syn-r04-e0,A,1,,,judge-a-sonnet@A=1
+syn-r04-e1,A,1,,,judge-a-sonnet@A=1
+syn-r04-e2,A,2,,,judge-a-sonnet@A=2
+syn-r04-e3,A,5,,,judge-a-sonnet@A=5
+syn-r04-e4,A,4,,,judge-a-sonnet@A=4
+syn-r04-e5,A,6,,,judge-a-sonnet@A=6
+syn-r05-e0,A,2,,,judge-a-sonnet@A=2
+syn-r05-e1,A,1,,,judge-a-sonnet@A=1
+syn-r05-e2,A,3,,,judge-a-sonnet@A=3
+syn-r05-e3,A,4,,,judge-a-sonnet@A=4
+syn-r05-e4,A,5,,,judge-a-sonnet@A=5
+syn-r05-e5,A,6,,,judge-a-sonnet@A=6
+syn-r06-e0,A,1,,,judge-a-sonnet@A=1
+syn-r06-e1,A,2,,,judge-a-sonnet@A=2
+syn-r06-e2,A,3,,,judge-a-sonnet@A=3
+syn-r06-e3,A,3,,,judge-a-sonnet@A=3
+syn-r06-e4,A,6,,,judge-a-sonnet@A=6
+syn-r06-e5,A,6,,,judge-a-sonnet@A=6
+syn-r07-e0,A,2,,,judge-a-sonnet@A=2
+syn-r07-e1,A,2,,,judge-a-sonnet@A=2
+syn-r07-e2,A,4,,,judge-a-sonnet@A=4
+syn-r07-e3,A,5,,,judge-a-sonnet@A=5
+syn-r07-e4,A,6,,,judge-a-sonnet@A=6
+syn-r07-e5,A,6,,,judge-a-sonnet@A=6
+syn-r01-e0,B,2,,,judge-b-sonnet@B=2
+syn-r01-e1,B,3,,,judge-b-sonnet@B=3
+syn-r01-e2,B,3,,,judge-b-sonnet@B=3
+syn-r01-e3,B,4,,,judge-b-sonnet@B=4
+syn-r01-e4,B,6,,,judge-b-sonnet@B=6
+syn-r01-e5,B,6,,,judge-b-sonnet@B=6
+syn-r02-e0,B,1,,,judge-b-sonnet@B=1
+syn-r02-e1,B,3,,,judge-b-sonnet@B=3
+syn-r02-e2,B,3,,,judge-b-sonnet@B=3
+syn-r02-e3,B,4,,,judge-b-sonnet@B=4
+syn-r02-e4,B,4,,,judge-b-sonnet@B=4
+syn-r02-e5,B,5,,,judge-b-sonnet@B=5
+syn-r03-e0,B,1,,,judge-b-sonnet@B=1
+syn-r03-e1,B,2,,,judge-b-sonnet@B=2
+syn-r03-e2,B,2,,,judge-b-sonnet@B=2
+syn-r03-e3,B,3,,,judge-b-sonnet@B=3
+syn-r03-e4,B,5,,,judge-b-sonnet@B=5
+syn-r03-e5,B,6,,,judge-b-sonnet@B=6
+syn-r04-e0,B,1,,,judge-b-sonnet@B=1
+syn-r04-e1,B,3,,,judge-b-sonnet@B=3
+syn-r04-e2,B,4,,,judge-b-sonnet@B=4
+syn-r04-e3,B,4,,,judge-b-sonnet@B=4
+syn-r04-e4,B,6,,,judge-b-sonnet@B=6
+syn-r04-e5,B,5,,,judge-b-sonnet@B=5
+syn-r05-e0,B,1,,,judge-b-sonnet@B=1
+syn-r05-e1,B,2,,,judge-b-sonnet@B=2
+syn-r05-e2,B,3,,,judge-b-sonnet@B=3
+syn-r05-e3,B,3,,,judge-b-sonnet@B=3
+syn-r05-e4,B,6,,,judge-b-sonnet@B=6
+syn-r05-e5,B,5,,,judge-b-sonnet@B=5
+syn-r06-e0,B,1,,,judge-b-sonnet@B=1
+syn-r06-e1,B,3,,,judge-b-sonnet@B=3
+syn-r06-e2,B,4,,,judge-b-sonnet@B=4
+syn-r06-e3,B,4,,,judge-b-sonnet@B=4
+syn-r06-e4,B,6,,,judge-b-sonnet@B=6
+syn-r06-e5,B,6,,,judge-b-sonnet@B=6
+syn-r07-e0,B,2,,,judge-b-sonnet@B=2
+syn-r07-e1,B,1,,,judge-b-sonnet@B=1
+syn-r07-e2,B,2,,,judge-b-sonnet@B=2
+syn-r07-e3,B,3,,,judge-b-sonnet@B=3
+syn-r07-e4,B,5,,,judge-b-sonnet@B=5
+syn-r07-e5,B,6,,,judge-b-sonnet@B=6
+syn-r01-e0,C1,1,1,,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=2
+syn-r01-e1,C1,2,2,,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=4
+syn-r01-e2,C1,3,0,,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=3
+syn-r01-e3,C1,2,2,,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=2
+syn-r01-e4,C1,5,1,,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r01-e5,C1,6,0,,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r02-e0,C1,1,2,,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=3
+syn-r02-e1,C1,2,1,,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=3
+syn-r02-e2,C1,3,0,,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=3
+syn-r02-e3,C1,4,1,,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=5
+syn-r02-e4,C1,3,2,,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=3
+syn-r02-e5,C1,6,0,,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r03-e0,C1,1,2,,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=3
+syn-r03-e1,C1,2,0,,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=2
+syn-r03-e2,C1,3,0,,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=3
+syn-r03-e3,C1,4,0,,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=4
+syn-r03-e4,C1,5,1,,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r03-e5,C1,6,0,,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r04-e0,C1,1,0,,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r04-e1,C1,2,1,,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=3
+syn-r04-e2,C1,1,2,,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1
+syn-r04-e3,C1,4,0,,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=4
+syn-r04-e4,C1,5,0,,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=5
+syn-r04-e5,C1,6,0,,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r05-e0,C1,1,0,,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r05-e1,C1,2,0,,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=2
+syn-r05-e2,C1,1,2,,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1
+syn-r05-e3,C1,4,0,,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=4
+syn-r05-e4,C1,3,2,,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=3
+syn-r05-e5,C1,6,0,,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r06-e0,C1,1,0,,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r06-e1,C1,2,2,,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=4
+syn-r06-e2,C1,1,2,,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1
+syn-r06-e3,C1,4,1,,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=5
+syn-r06-e4,C1,5,1,,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r06-e5,C1,6,0,,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r07-e0,C1,1,0,,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r07-e1,C1,1,1,,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=1
+syn-r07-e2,C1,1,2,,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1
+syn-r07-e3,C1,2,2,,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=2
+syn-r07-e4,C1,5,1,,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r07-e5,C1,4,2,,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=4
+syn-r01-e0,D,1,1,0,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=2
+syn-r01-e1,D,2,2,1,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=4 | escalated (run): judge-b-opus@D=2
+syn-r01-e2,D,3,0,0,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=3
+syn-r01-e3,D,4,2,1,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=2 | escalated (run): judge-b-opus@D=4
+syn-r01-e4,D,5,1,0,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r01-e5,D,6,0,0,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r02-e0,D,1,2,1,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=3 | escalated (run): judge-b-opus@D=1
+syn-r02-e1,D,2,1,0,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=3
+syn-r02-e2,D,3,0,0,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=3
+syn-r02-e3,D,4,1,0,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=5
+syn-r02-e4,D,5,2,1,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=3 | escalated (run): judge-b-opus@D=5
+syn-r02-e5,D,6,0,0,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r03-e0,D,1,2,1,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=3 | escalated (run): judge-b-opus@D=1
+syn-r03-e1,D,2,0,0,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=2
+syn-r03-e2,D,3,0,0,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=3
+syn-r03-e3,D,4,0,0,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=4
+syn-r03-e4,D,5,1,0,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r03-e5,D,6,0,0,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r04-e0,D,1,0,0,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r04-e1,D,2,1,0,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=3
+syn-r04-e2,D,3,2,1,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1 | escalated (run): judge-b-opus@D=3
+syn-r04-e3,D,4,0,0,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=4
+syn-r04-e4,D,5,0,0,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=5
+syn-r04-e5,D,6,0,0,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r05-e0,D,1,0,0,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r05-e1,D,2,0,0,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=2
+syn-r05-e2,D,3,2,1,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1 | escalated (run): judge-b-opus@D=3
+syn-r05-e3,D,4,0,0,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=4
+syn-r05-e4,D,5,2,1,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=3 | escalated (run): judge-b-opus@D=5
+syn-r05-e5,D,6,0,0,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r06-e0,D,1,0,0,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r06-e1,D,2,2,1,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=4 | escalated (run): judge-b-opus@D=2
+syn-r06-e2,D,3,2,1,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1 | escalated (run): judge-b-opus@D=3
+syn-r06-e3,D,4,1,0,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=5
+syn-r06-e4,D,5,1,0,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r06-e5,D,6,0,0,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=6
+syn-r07-e0,D,1,0,0,judge-c1-sonnet@C1-g1=1; judge-c1-sonnet@C1-g2=1
+syn-r07-e1,D,1,1,0,judge-c1-sonnet@C1-g1=2; judge-c1-sonnet@C1-g2=1
+syn-r07-e2,D,3,2,1,judge-c1-sonnet@C1-g1=3; judge-c1-sonnet@C1-g2=1 | escalated (run): judge-b-opus@D=3
+syn-r07-e3,D,4,2,1,judge-c1-sonnet@C1-g1=4; judge-c1-sonnet@C1-g2=2 | escalated (run): judge-b-opus@D=4
+syn-r07-e4,D,5,1,0,judge-c1-sonnet@C1-g1=5; judge-c1-sonnet@C1-g2=6
+syn-r07-e5,D,6,2,1,judge-c1-sonnet@C1-g1=6; judge-c1-sonnet@C1-g2=4 | escalated (run): judge-b-opus@D=6

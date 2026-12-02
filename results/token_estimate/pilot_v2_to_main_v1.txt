@@ -1,0 +1,14 @@
+Token estimate for run main_v1 (60 essays, config configs/aes2_main.yaml) from measured run pilot_v2
+Made by: src/09_token_estimate.py
+
+Measured: 96 saved subagent runs in pilot_v2 (4 failed runs without token counts excluded).
+
+agent              runs/essay  mean tokens   runs   est. tokens  mean s    est. s
+extractor                   1       17,605     60     1,056,275    27.1     1,624
+judge-a-sonnet              1       14,640     60       878,420     9.1       549
+judge-b-opus                1       16,542     60       992,500     7.8       467
+judge-b-sonnet              1       16,547     60       992,825     8.2       494
+judge-c1-sonnet             3       16,670    180     3,000,660     8.3     1,485
+judge-c2-haiku              1       16,939     60     1,016,340     7.6       459
+
+Total: 480 subagent runs, 7,937,020 tokens, 5,078 subagent-seconds (~21 min wall time at 4 in parallel), plus retries and the main agent's orchestration tokens (not measured).

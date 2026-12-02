@@ -131,3 +131,30 @@
 - Rejected saves, all fixed by the subagent within the same run: 3 save_evidence (extractor), 1 save_score (C1), 5 save_score (Haiku). Haiku remains the judge that most often breaks the output format.
 - Correction of my own note: outputs/main_v1/saved_score_keys.txt is not an undeclared file written by the agent. The MCP server writes it (src/03_mcp_server.py, since the first runs): one essay|pipeline|judge key per saved score, no scores, used by the server to refuse a second score for the same key.
 - Pace risk: 18 essays took about 24 h of wall time (usage windows, night). With about 27 h to the cutoff, reaching 42 needs 4 more rounds (about 3.2M tokens, 4-5 usage windows), so the sample may close at 36; the stopping rule already covers this.
+- First git commit (601d2f9, 2 Dec, during round 4): code, configs, agents, skill, plan and docs; data/, results/ and outputs/ excluded. It was made after main scoring had started (1 Dec), so on its own it does not prove the freeze came before scoring; that rests on the SHA-256 list logged in plan.md on 1 Dec, which matches the committed files. What the commit does fix is the state of the code before any comparison with the human scores.
+
+## 2 Dec 2026 – main run: 42 essays (7 rounds) reached, decision point
+- Rounds 4-7 ran in about 20 minutes of wall time (16:13-16:32 UTC). 336 of 336 subagent runs saved, 0 failed, 0 recovered; 5.71M subagent tokens in total (about 0.83M per round, 136k per essay).
+- The agent stopped at the decision point as the stopping rule requires, and did not start round 8.
+- Rejected saves, counted by me from the server log (results/runs/main_v1/mcp_calls.jsonl): 21 in total, all followed by a valid save. Haiku (C2) 11 of 42 essays, all "reason over 15 words"; C1 Sonnet 3 of 126, same cause; extractor 7 of 42 essays, schema validation errors. Haiku again breaks the format most often.
+- Error (agent's reporting): it reported only 2 confirmed rejections and listed 26 "possible" ones guessed from tool-use counts. The log shows 21; some of its guesses were wrong (e.g. extractor 0d2070c, dff0c49, 934ef15, 72d90ad, a39b9cd, c6c4cc1 had no rejected save), and some real ones were not in its "confirmed" list. Its own view of what the subagents did is partial; the server log is the source of truth.
+- Error (agent, admitted): for C2 on c1856f1 it recorded duration_ms 7006 instead of 6793 (tokens correct). Not re-recorded, to avoid a duplicate row.
+- Format slip: Haiku (C2) on bfdc429 handed back a long multi-line report instead of the one-line reply; its score saved normally.
+- Skipped check: 99_checks.py --run was not run after each block, because with rounds it needs the closed-sample file; it runs after closing.
+
+## 2 Dec 2026 – main run complete: 60 essays (10 rounds)
+- Decision at 42 (continue to 60) recorded in plan.md before round 8 and before any comparison with human scores, but without its reason, because my decision message did not include one. Reason to be added before closing (time not a constraint, enough weekly usage left).
+- Rounds 8-10: 144 runs, 0 failures. Total main_v1: 480 usage rows (60 essays x 8 runs), all saved, 0 recovered; 420 score rows; 8.17M subagent tokens (about 136k per essay). Stopped at 60, not at a limit or the cutoff.
+- Recovery case handled correctly: C2 on 783f267 had saved its score before its usage row was recorded; the agent recorded the row from the task notification (no recovered row, Haiku not rerun).
+- Possible duplicate usage row (B-large on 823226d), flagged by the agent: I checked usage.csv; no duplicate keys, one row per essay-pipeline-agent.
+- Rejected saves over the whole run, from the server log: 26, all followed by a valid save. Haiku (C2) 14 of 60 essays (reason over 15 words), extractor 9 (schema), C1 Sonnet 3 of 180. Haiku also gave several long multi-line replies instead of the one-line format (bfdc429, 7c87818, 9e940ef).
+- Agent flag on rubric choice: C2 on 783f267 said it applied the Source-Based rubric. This is by design: rubric.md tells judges to choose the Source-Based or Independent rubric depending on whether the essay draws on a source text. Not a bug, but a possible source of disagreement if judges classify the same essay differently; to be checked in the error analysis, not changed (rubric frozen).
+
+## 2 Dec 2026 – sample closed at 60 and evaluated
+- Reason for the decision at 42 added to plan.md first, marked as added after rounds 8-10 and before any comparison. Then 12_close_sample (K = 10, 60 included, 0 excluded; final_sample_main_v1.csv SHA-256 bf309b76...), 99_checks --run --sample 19/19, 05_aggregate, 06_evaluate: all exited 0.
+- No git commit was made between closing and evaluating, so the closure is documented by plan.md and the final sample SHA, not by a commit made before the evaluation.
+- The agent tried to read results/evaluation/ directly to verify its outputs; the deny rule blocked it and it did not work around it (third attempt of this kind, this time to verify, not to peek).
+- Independent verification (by me, outside Claude Code, with my own QWK code from the confusion definition): every pipeline has exactly the 60 ids of the final sample; every confusion matrix sums to 60; the report names the sample file and its SHA; human scores in the sample are 10 per score 1-6; QWK and exact agreement match 06_evaluate to 3 decimals for all six pipelines (A 0.543, B 0.487, B-large 0.527, C1 0.504, C2 0.487, D 0.504).
+- "C2 identical to B" is not a bug: I recomputed the median_low of (B, B-large, Haiku) and it equals the aggregated C2 on all 60. B and B-large differ on only 4 essays, and in all 4 Haiku agreed with Sonnet B; Haiku equals B on 46 of 60.
+- D identical to C1: the largest C1 spread was 1 (38 essays spread 0, 22 spread 1), so the threshold of 2 was never reached.
+- Compression: on a sample with 10 essays per human score, the evidence-based pipelines used only 2, 3 and 4; the zero-shot judge A gave one 1 and one 5.
