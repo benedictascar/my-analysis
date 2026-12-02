@@ -1,0 +1,61 @@
+{
+  "essay_id": "demo_01",
+  "context": "Holistic 0-4 rubric; three criteria weighed together. Short three-paragraph essay (introduction with reasons, a paragraph answering an opposing view, a conclusion) on banning cars from city centres.",
+  "criteria": {
+    "thesis": {
+      "summary": "States the position in the first sentence (cars should be banned from city centres) and restates it in the conclusion with the same wording. No change of position or drift.",
+      "quotes": [
+        {
+          "text": "I think cars should be banned from city centres because cars are bad.",
+          "note": "opening position"
+        },
+        {
+          "text": "Thats why I think cars should be banned from city centres.",
+          "note": "final sentence restates position"
+        }
+      ]
+    },
+    "reasoning_evidence": {
+      "summary": "Reasons given: traffic, parking difficulty, noise, walking is healthy, buses carry many people. One personal example (family and parking). Mostly short assertions with little explanation or external facts. One opposing view (shops losing customers) is raised and answered briefly with walking and buses.",
+      "quotes": [
+        {
+          "text": "When I go to the city centre with my family there is always traffic and we can never find parking.",
+          "note": "personal example"
+        },
+        {
+          "text": "Cars also make a lot of noise and noise is bad for people.",
+          "note": "asserted reason"
+        },
+        {
+          "text": "Some people say that shops will lose customers if cars are banned.",
+          "note": "opposing view raised"
+        },
+        {
+          "text": "But I dont think so because people can walk.",
+          "note": "response to opposing view"
+        },
+        {
+          "text": "Buses are also good because many people can go on one bus.",
+          "note": "brief explanation"
+        }
+      ]
+    },
+    "clarity_conventions": {
+      "summary": "Three paragraphs with clear order: position and reasons, opposing view, conclusion. Sentences are short and simple, with some repetition of wording. Two missing apostrophes (dont, Thats). Vague wording such as 'cars are bad'. Few other errors; meaning is clear throughout.",
+      "quotes": [
+        {
+          "text": "But I dont think so because people can walk.",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "Thats why I think cars should be banned from city centres.",
+          "note": "missing apostrophe"
+        },
+        {
+          "text": "There is a lot of traffic and it is very annoying.",
+          "note": "simple, informal wording"
+        }
+      ]
+    }
+  }
+}

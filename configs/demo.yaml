@@ -1,0 +1,46 @@
+# Grading-system config: out-of-dataset demo, all pipelines (A, B, B-large, C1, C2, D in mode run).
+# Demo essays (model-written, see data/demo/SOURCE.md), demo rubric. No reference scores, no rounds.
+# Copy to config.yaml (the only config the MCP server reads) to activate.
+run_id: demo
+
+essays:
+  file: data/demo/essays.csv
+  id_column: essay_id
+  text_column: full_text
+
+rubric_file: data/demo/rubric.md
+
+score_scale: {min: 0, max: 4}
+
+criteria:                      # becomes the extractor's evidence sections
+  - id: thesis
+    label: Thesis
+    description: a clear position on the question, kept throughout
+  - id: reasoning_evidence
+    label: Reasoning and evidence
+    description: relevant reasons, examples or facts, explained; other views answered
+  - id: clarity_conventions
+    label: Clarity and conventions
+    description: organisation, clear sentences, spelling, grammar and punctuation
+
+focus_groups:                  # one C1 judge per group (one group per criterion)
+  thesis: [thesis]
+  reasoning: [reasoning_evidence]
+  clarity: [clarity_conventions]
+
+judges:                        # agent name -> model; must match .claude/agents/*.md (checked by src/99_checks.py)
+  extractor: sonnet
+  judge-a-sonnet: sonnet
+  judge-b-sonnet: sonnet
+  judge-b-opus: opus
+  judge-c1-sonnet: sonnet
+  judge-c2-haiku: haiku
+
+pipelines:                     # read by src/05_aggregate.py, 99_checks.py; ignored by the MCP server
+  A:       {type: single, judge: judge-a-sonnet}
+  B:       {type: single, judge: judge-b-sonnet}
+  B-large: {type: single, judge: judge-b-opus}
+  C1:      {type: panel, judge: judge-c1-sonnet, members: focus_groups, aggregate: median}
+  C2:      {type: panel, members: [[B, judge-b-sonnet], [B-large, judge-b-opus], [C2, judge-c2-haiku]], aggregate: median}
+  # Escalation decided live: 10_decide_escalation.py after the C1 panel; on yes a new Opus judge runs as D.
+  D:       {type: escalate, base: C1, if_spread_at_least: 2, judge: judge-b-opus, mode: run}

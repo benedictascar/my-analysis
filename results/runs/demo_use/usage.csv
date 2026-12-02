@@ -1,0 +1,4 @@
+essay_id,pipeline,agent,outcome,recovered,total_tokens,duration_ms,tool_uses,timestamp,config_sha
+demo_01,A,judge-a-sonnet,saved,,9090,7958,4,2026-12-02T20:20:59+00:00,94e01faadbe1fd87f413e1e9c0a05b55814a5b633adf44a2e3aaaef12fb264d4
+demo_02,A,judge-a-sonnet,saved,,9269,8142,4,2026-12-02T20:21:00+00:00,94e01faadbe1fd87f413e1e9c0a05b55814a5b633adf44a2e3aaaef12fb264d4
+demo_03,A,judge-a-sonnet,saved,,9326,8497,4,2026-12-02T20:21:03+00:00,94e01faadbe1fd87f413e1e9c0a05b55814a5b633adf44a2e3aaaef12fb264d4

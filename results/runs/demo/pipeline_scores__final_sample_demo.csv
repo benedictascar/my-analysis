@@ -1,0 +1,19 @@
+essay_id,pipeline,score,spread,escalated,members
+demo_01,A,2,,,judge-a-sonnet@A=2
+demo_02,A,3,,,judge-a-sonnet@A=3
+demo_03,A,4,,,judge-a-sonnet@A=4
+demo_01,B,2,,,judge-b-sonnet@B=2
+demo_02,B,3,,,judge-b-sonnet@B=3
+demo_03,B,3,,,judge-b-sonnet@B=3
+demo_01,B-large,3,,,judge-b-opus@B-large=3
+demo_02,B-large,3,,,judge-b-opus@B-large=3
+demo_03,B-large,4,,,judge-b-opus@B-large=4
+demo_01,C1,3,1,,judge-c1-sonnet@C1-thesis=3; judge-c1-sonnet@C1-reasoning=2; judge-c1-sonnet@C1-clarity=3
+demo_02,C1,3,0,,judge-c1-sonnet@C1-thesis=3; judge-c1-sonnet@C1-reasoning=3; judge-c1-sonnet@C1-clarity=3
+demo_03,C1,3,1,,judge-c1-sonnet@C1-thesis=3; judge-c1-sonnet@C1-reasoning=3; judge-c1-sonnet@C1-clarity=4
+demo_01,C2,3,1,,judge-b-sonnet@B=2; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+demo_02,C2,3,0,,judge-b-sonnet@B=3; judge-b-opus@B-large=3; judge-c2-haiku@C2=3
+demo_03,C2,3,1,,judge-b-sonnet@B=3; judge-b-opus@B-large=4; judge-c2-haiku@C2=3
+demo_01,D,3,1,0,judge-c1-sonnet@C1-thesis=3; judge-c1-sonnet@C1-reasoning=2; judge-c1-sonnet@C1-clarity=3
+demo_02,D,3,0,0,judge-c1-sonnet@C1-thesis=3; judge-c1-sonnet@C1-reasoning=3; judge-c1-sonnet@C1-clarity=3
+demo_03,D,3,1,0,judge-c1-sonnet@C1-thesis=3; judge-c1-sonnet@C1-reasoning=3; judge-c1-sonnet@C1-clarity=4

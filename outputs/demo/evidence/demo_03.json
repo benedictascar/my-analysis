@@ -1,0 +1,57 @@
+{
+  "essay_id": "demo_03",
+  "context": "Holistic 0-4 rubric; no parts or counts. Essay is a short argumentative piece on banning private cars from historic city centres. Essay has an introduction, two reasons, a counterargument paragraph, a proposal paragraph and a conclusion.",
+  "criteria": {
+    "thesis": {
+      "summary": "The opening sentence states a position in favour of the ban with a condition (gradual, with exceptions). The conclusion restates the same conditional position. The position is consistent across the essay.",
+      "quotes": [
+        {
+          "text": "Banning private cars from historic city centres is a good idea, provided that the ban is introduced gradually and with clear exceptions.",
+          "note": "opening thesis"
+        },
+        {
+          "text": "In conclusion, a car-free historic centre can make cities healthier and more attractive, but only if the change is planned carefully and the needs of those affected are taken into account.",
+          "note": "conclusion restates position"
+        }
+      ]
+    },
+    "reasoning_evidence": {
+      "summary": "Two reasons are given (quality of space, health), each with a brief explanation but no specific data or named examples. A counterargument paragraph names shop owners' and residents' concerns and is answered with a phased approach and permits. Concrete measures are proposed.",
+      "quotes": [
+        {
+          "text": "Historic centres have narrow streets and small squares that were built long before cars existed.",
+          "note": "explanation for first reason"
+        },
+        {
+          "text": "Traffic is a major source of noise and air pollution in dense urban areas, and the people who live in the centre are exposed to it every day.",
+          "note": "health reason, general claim"
+        },
+        {
+          "text": "Shop owners worry that customers who arrive by car will go elsewhere, and some residents depend on their cars for work or because of limited mobility.",
+          "note": "other view acknowledged"
+        },
+        {
+          "text": "A city could begin by closing the centre on weekends, improve public transport and parking at the edge of the centre, and give permits to residents, delivery vehicles and people with disabilities.",
+          "note": "response to concerns"
+        }
+      ]
+    },
+    "clarity_conventions": {
+      "summary": "Clear paragraph structure with ordinal signposting (first reason, second reason, however, for this reason, in conclusion). Sentences are clear and grammatical. No spelling, grammar or punctuation errors noticed.",
+      "quotes": [
+        {
+          "text": "The first reason is the quality of the space itself.",
+          "note": "signposting"
+        },
+        {
+          "text": "However, a ban also has costs.",
+          "note": "transition to counterargument"
+        },
+        {
+          "text": "For this reason, the best approach is a step-by-step one.",
+          "note": "transition to proposal"
+        }
+      ]
+    }
+  }
+}

@@ -165,3 +165,12 @@
 - So the live orchestration works; in the main run D never escalated only because the real panels never disagreed by 2.
 - Also done: src/15_rejected_saves.py, configs/demo_use.yaml (pipeline A only) and data/demo/rubric.md (0-4, three criteria).
 - Side effect to keep in mind: every 99_checks.py --static run rewrites results/runs/static_check/, so those committed files show as modified in git after each check.
+
+## 2 Dec 2026 – out-of-dataset demo (new Claude Code session)
+- Run in a fresh Claude Code session that knew nothing of the earlier chats: it worked from README.md and the grade-essays skill alone, which is the reproducibility test.
+- demo (all pipelines, D in run mode, 3 model-written essays, new 0-4 rubric): 24 subagent runs, 0 failed, 1 rejected save (C1 reason over 15 words, fixed), 241,908 tokens; 99_checks --run 20/20; all 30 quotes found. D decided live: C1 spreads 1, 0, 1, so 0 escalations.
+- demo_use (pipeline A only): 3 runs, 27,685 tokens (about 9 times fewer); 99_checks --run 18/18. Confirms the README claim that use mode runs only judge A and no extractor.
+- Same judge, different score: A gave demo_03 a 4 in demo and a 3 in demo_use (identical setup).
+- Compression again, on a different rubric and scale: no pipeline used 0 or 1; C1, C2 and D gave 3 to all three essays. Only A separated the three essays (2, 3, 4 in demo).
+- demo_02 (strong argument, very poor conventions) did not split the C1 judges. Their reasons show why: the "focused" judges still judge holistically (the clarity judge wrote "strong reasoning and counterargument"; the thesis judge mentioned "frequent errors"), so the focus instruction did not make them specialise.
+- The agent asked to read the last line of results/runs/demo/mcp_calls.jsonl with a one-off command; permission was refused and it used 99_checks instead.

@@ -1,0 +1,65 @@
+{
+  "essay_id": "demo_02",
+  "context": "Short argumentative essay, five paragraphs. Holistic rubric, three criteria, none decisive alone. Essay answers a question about closing historic city centres to private cars; question text itself not provided.",
+  "criteria": {
+    "thesis": {
+      "summary": "States a position in the opening sentence: cities should close historic centres to private cars. Gives a reason (what the centre is for). Restates the position in the closing paragraph with an allowance for exceptions. Position stays consistent throughout.",
+      "quotes": [
+        {
+          "text": "cities should close there historic centre to private cars, and the reason is not only polution but what the centre is actualy for.",
+          "note": "opening position"
+        },
+        {
+          "text": "if it is for the people that walk in it then the cars should go out, with exceptions for who really need them",
+          "note": "closing restatement"
+        }
+      ]
+    },
+    "reasoning_evidence": {
+      "summary": "Offers three reasons: historic centres were built for walkers; a named example (Pontevedra, 1999) where shops survived; costs fall unequally on non-drivers, elderly, children and disabled people. Acknowledges objections (shops, delivery vans, residents, emergency vehicles) and answers them with permits and delivery hours. Example given without figures or source.",
+      "quotes": [
+        {
+          "text": "pontevedra in spain close most of the centre to cars in 1999 and the local shops did not dissapear like many people was predicting",
+          "note": "specific example"
+        },
+        {
+          "text": "so if the shops survive the strongest objection become weak.",
+          "note": "explains link to opposing view"
+        },
+        {
+          "text": "but this are reasons to design exceptions not reasons to keep the cars, you give permits to residents and delivery hours in the morning like many cities already do.",
+          "note": "answer to counterargument"
+        },
+        {
+          "text": "a ban give the space back to them and not to who just pass through.",
+          "note": "reason about unequal costs"
+        }
+      ]
+    },
+    "clarity_conventions": {
+      "summary": "Organised in clear paragraphs with signposts (first, second, ofcourse, so). Meaning is generally clear. Frequent errors: spelling, subject-verb agreement, tense, missing capitalisation at start and for place names, missing final full stop, comma splices.",
+      "quotes": [
+        {
+          "text": "cities should close there historic centre",
+          "note": "lowercase start, there for their"
+        },
+        {
+          "text": "polution",
+          "note": "spelling"
+        },
+        {
+          "text": "the squares was markets",
+          "note": "agreement"
+        },
+        {
+          "text": "both the cars and the people loose",
+          "note": "loose for lose"
+        },
+        {
+          "text": "pontevedra in spain close most of the centre to cars in 1999",
+          "note": "no capitals, tense"
+        }
+      ]
+    }
+  }
+}

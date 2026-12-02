@@ -1,0 +1,4 @@
+essay_id,pipeline,judge,model,score,reason,tokens,time_s,timestamp,config_sha
+demo_02,A,judge-a-sonnet,sonnet,3,"Clear consistent thesis, Pontevedra evidence, objections answered; frequent errors but meaning clear",,4.0,2026-12-02T20:20:52+00:00,94e01faadbe1fd87f413e1e9c0a05b55814a5b633adf44a2e3aaaef12fb264d4
+demo_01,A,judge-a-sonnet,sonnet,2,"Clear thesis, answers one view, but reasons thin and asserted; minor errors.",,4.2,2026-12-02T20:20:52+00:00,94e01faadbe1fd87f413e1e9c0a05b55814a5b633adf44a2e3aaaef12fb264d4
+demo_03,A,judge-a-sonnet,sonnet,3,"Clear consistent thesis, explained reasons, counterview answered; evidence generic, no concrete examples; clean prose.",,4.2,2026-12-02T20:20:52+00:00,94e01faadbe1fd87f413e1e9c0a05b55814a5b633adf44a2e3aaaef12fb264d4

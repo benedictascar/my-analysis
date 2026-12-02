@@ -83,7 +83,7 @@ uv run python src/05_aggregate.py my_essays --sample data/derived/final_sample_m
 
 Evidence and progress are saved under `outputs/my_essays/`, and scores and usage under `results/runs/my_essays/`. If you configured human scores, run `uv run python src/06_evaluate.py my_essays --sample data/derived/final_sample_my_essays.csv` after aggregation.
 
-The out-of-dataset demo is pending validation.
+**Out-of-dataset demo.** `configs/demo.yaml` runs all pipelines (with D deciding live) on three short model-written essays ([`data/demo/`](data/demo/), origin in `SOURCE.md`) with a different rubric on a 0–4 scale; `configs/demo_use.yaml` runs pipeline A only. Both were run on 2 Dec 2026 in a fresh Claude Code session using only this README and the skill: all essays completed, every run check passed (20/20 and 18/18), and the A-only run used about 9 times fewer tokens. There are no reference scores for these essays, so the demo shows that the system runs on new essays and a new rubric, not how accurately it grades them. It needs no Kaggle data, so it is the quickest way to try the system.
 
 ## Requirements
 
