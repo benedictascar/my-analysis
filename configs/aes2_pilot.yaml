@@ -1,0 +1,47 @@
+# Grading-system config: AES 2.0 pilot (12 essays).
+# Copy to config.yaml (the only config the MCP server reads) to activate.
+run_id: pilot_v1
+
+essays:
+  file: data/derived/pilot_essays.csv
+  id_column: essay_id
+  text_column: full_text
+
+rubric_file: rubric.md
+
+score_scale: {min: 1, max: 6}
+
+criteria:                      # becomes the extractor's evidence sections
+  - id: position
+    label: Position and critical thinking
+    description: the point of view on the issue and the quality of reasoning
+  - id: evidence_sources
+    label: Evidence and use of sources
+    description: examples, reasons and other evidence; whether and how source texts are used
+  - id: organisation
+    label: Organisation
+    description: focus, coherence and progression of ideas
+    parts: [introduction, claims, counterclaims, conclusion]
+  - id: language
+    label: Language
+    description: vocabulary and sentence structure
+    parts: [vocabulary, sentence_variety]
+  - id: mechanics
+    label: Mechanics
+    description: errors in grammar, usage and mechanics
+    count: true                # adds an error count plus examples
+
+focus_groups:                  # used by C1 later
+  argument: [position, evidence_sources]
+  organisation: [organisation]
+  language: [language, mechanics]
+
+judges:                        # agent name -> model; must match .claude/agents/*.md (checked by src/99_checks.py)
+  extractor: sonnet
+  judge-a-sonnet: sonnet
+  judge-b-sonnet: sonnet
+
+evaluation:                    # read ONLY by evaluation scripts; the MCP server deletes this section on load
+  reference_scores: data/derived/human_scores.csv
+  reference_id_column: essay_id
+  reference_score_column: score

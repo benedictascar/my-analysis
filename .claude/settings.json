@@ -1,0 +1,11 @@
+{
+  "enabledMcpjsonServers": ["grader"],
+  "permissions": {
+    "allow": ["mcp__grader"],
+    "deny": [
+      "Read(./data/derived/human_scores.csv)",
+      "Read(./data/derived/sample_order.csv)",
+      "Read(./results/**)"
+    ]
+  }
+}

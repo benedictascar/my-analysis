@@ -1,0 +1,10 @@
+# Public per-million-token list prices (USD), used only for the approximate cost estimate
+# in src/06_evaluate.py. Actual cost to the project is zero (Claude Pro).
+source: "claude-api skill model table (cached 2026-11-03), Anthropic first-party API list prices"
+assumption: >-
+  Claude Code's subagent model aliases haiku / sonnet / opus are assumed to be
+  Claude Haiku 5.5 / Sonnet 5.5 / Opus 5.5. Not verified.
+usd_per_mtok:
+  haiku:  {input: 0.10, output: 0.50}
+  sonnet: {input: 2.00, output: 10.00}
+  opus:   {input: 4.00, output: 20.00}

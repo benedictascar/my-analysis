@@ -1,0 +1,63 @@
+# TEST CONFIG (SYNTHETIC_TEST_DATA) written by src/14_test_sample_path.py
+run_id: test_sample_path
+essays:
+  file: outputs/test_sample_path/essays.csv
+  id_column: essay_id
+  text_column: text
+rubric_file: outputs/test_sample_path/rubric.md
+score_scale:
+  min: 1
+  max: 6
+criteria:
+- id: content
+  label: Content
+  description: synthetic
+- id: form
+  label: Form
+  description: synthetic
+focus_groups:
+  g1:
+  - content
+  g2:
+  - form
+judges:
+  extractor: sonnet
+  judge-a-sonnet: sonnet
+  judge-b-sonnet: sonnet
+  judge-c1-sonnet: sonnet
+  judge-b-opus: opus
+pipelines:
+  A:
+    type: single
+    judge: judge-a-sonnet
+  B:
+    type: single
+    judge: judge-b-sonnet
+  C1:
+    type: panel
+    judge: judge-c1-sonnet
+    members: focus_groups
+  D:
+    type: escalate
+    base: C1
+    if_spread_at_least: 2
+    judge: judge-b-opus
+    mode: run
+evaluation:
+  reference_scores: outputs/test_sample_path/reference.csv
+  reference_id_column: essay_id
+  reference_score_column: score
+  rounds:
+    file: outputs/test_sample_path/rounds.csv
+    id_column: essay_id
+    round_column: round
+  comparisons:
+  - - B
+    - A
+  - - C1
+    - B
+  - - D
+    - C1
+  bootstrap:
+    n: 200
+    seed: 42

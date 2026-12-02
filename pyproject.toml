@@ -1,0 +1,21 @@
+[project]
+name = "my-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "jsonschema>=4.26.0",
+    "matplotlib>=3.11.2",
+    "mcp>=2.3.0",
+    "pandas>=3.1.1",
+    "pyyaml>=6.0.4",
+    "statsmodels>=0.15.0",
+]
+
+[project.scripts]
+my-analysis = "my_analysis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

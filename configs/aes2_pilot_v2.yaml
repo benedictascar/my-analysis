@@ -1,0 +1,61 @@
+# Grading-system config: AES 2.0 pilot, all pipelines (12 essays).
+# Copy to config.yaml (the only config the MCP server reads) to activate.
+run_id: pilot_v2
+
+essays:
+  file: data/derived/pilot_essays.csv
+  id_column: essay_id
+  text_column: full_text
+
+rubric_file: rubric.md
+
+score_scale: {min: 1, max: 6}
+
+criteria:                      # becomes the extractor's evidence sections
+  - id: position
+    label: Position and critical thinking
+    description: the point of view on the issue and the quality of reasoning
+  - id: evidence_sources
+    label: Evidence and use of sources
+    description: examples, reasons and other evidence; whether and how source texts are used
+  - id: organisation
+    label: Organisation
+    description: focus, coherence and progression of ideas
+    parts: [introduction, claims, counterclaims, conclusion]
+  - id: language
+    label: Language
+    description: vocabulary and sentence structure
+    parts: [vocabulary, sentence_variety]
+  - id: mechanics
+    label: Mechanics
+    description: errors in grammar, usage and mechanics
+    count: true                # adds an error count plus examples
+
+focus_groups:                  # one C1 judge per group
+  argument: [position, evidence_sources]
+  organisation: [organisation]
+  language: [language, mechanics]
+
+judges:                        # agent name -> model; must match .claude/agents/*.md (checked by src/99_checks.py)
+  extractor: sonnet
+  judge-a-sonnet: sonnet
+  judge-b-sonnet: sonnet
+  judge-b-opus: opus
+  judge-c1-sonnet: sonnet
+  judge-c2-haiku: haiku
+
+pipelines:                     # read by src/05_aggregate.py, 06_evaluate.py, 99_checks.py; ignored by the MCP server
+  A:       {type: single, judge: judge-a-sonnet}
+  B:       {type: single, judge: judge-b-sonnet}
+  B-large: {type: single, judge: judge-b-opus}
+  C1:      {type: panel, judge: judge-c1-sonnet, members: focus_groups, aggregate: median}
+  C2:      {type: panel, members: [[B, judge-b-sonnet], [B-large, judge-b-opus], [C2, judge-c2-haiku]], aggregate: median}
+  # Experiment: escalation policy applied to existing scores (B-large score reused, no new Opus call).
+  D:       {type: escalate, base: C1, if_spread_at_least: 2, judge: judge-b-opus, mode: reuse, reuse_pipeline: B-large}
+
+evaluation:                    # read ONLY by evaluation scripts; the MCP server deletes this section on load
+  reference_scores: data/derived/human_scores.csv
+  reference_id_column: essay_id
+  reference_score_column: score
+  comparisons: [[B, A], [C1, B], [C2, B], [C2, C1], [D, C1], [B-large, C2]]   # paired differences (first minus second)
+  bootstrap: {n: 2000, seed: 42}
