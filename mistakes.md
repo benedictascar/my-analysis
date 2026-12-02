@@ -174,3 +174,9 @@
 - Compression again, on a different rubric and scale: no pipeline used 0 or 1; C1, C2 and D gave 3 to all three essays. Only A separated the three essays (2, 3, 4 in demo).
 - demo_02 (strong argument, very poor conventions) did not split the C1 judges. Their reasons show why: the "focused" judges still judge holistically (the clarity judge wrote "strong reasoning and counterargument"; the thesis judge mentioned "frequent errors"), so the focus instruction did not make them specialise.
 - The agent asked to read the last line of results/runs/demo/mcp_calls.jsonl with a one-off command; permission was refused and it used 99_checks instead.
+
+## 2 Dec 2026 – exploratory sensitivity analysis (reweighting to the dataset score distribution)
+- Added after seeing the main results, so it is labelled exploratory in RESULTS.md. The first version of the table was computed outside the repository (with another AI assistant), and no script or results file produced it.
+- I asked Claude Code to write src/16_reweight.py reproducing it from the written description. All 6 reweighted QWKs and the B-large - A difference (0.143) matched; none of the 7 bootstrap intervals did (all off by less than 0.011), because the description allowed more than one resampling order.
+- Positive: the agent did not try other resampling orders until one matched ("that would be fitting the method to the target numbers") and did not edit RESULTS.md; it reported the mismatch and its likely cause. Two direct reads of results/ were refused by the deny rule and it did not work around them.
+- Decision: RESULTS.md now reports the script's intervals (results/sensitivity/reweighted_qwk.csv) and describes the resampling order exactly. Lesson: a number computed outside the repository, even correctly, is not verifiable until a script reproduces it.

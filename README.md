@@ -6,7 +6,7 @@ This Claude Code system grades essays against a configurable rubric with a singl
 
 ## Main result
 
-On 60 essays with human scores (10 per score from 1 to 6), no pipeline was clearly better than a single Sonnet judge reading the full essay (pipeline A). A had the highest observed QWK (0.543, 95% CI 0.428–0.641) and the lowest cost; B-large (Opus reading the evidence) had the highest share of exact scores (33.3%); all differences between pipelines were inconclusive except one comparison out of 18, which may be chance. The final scores of the evidence-based pipelines stayed between 2 and 4, individual judges left it only four times in 420 scores (twice judge A, twice C1 panel members), and no essay that humans scored 5 or 6 got that score. Because the judges tended to make the same errors, panels and escalation could not correct them, and the panels cost about 4.6 times as much as A. Details: [results](docs/RESULTS.md), [error analysis](docs/ERROR_ANALYSIS.md).
+On 60 essays with human scores (10 per score from 1 to 6), no pipeline was clearly better than a single Sonnet judge reading the full essay (pipeline A). A had the highest observed QWK (0.543, 95% CI 0.428–0.641) and the lowest cost; B-large (Opus reading the evidence) had the highest share of exact scores (33.3%); all differences between pipelines were inconclusive except one comparison out of 18, which may be chance. An exploratory reweighting to the dataset's real score distribution, where mid-range essays dominate, reverses the ranking (B-large 0.615, A 0.472), so which pipeline is "best" depends on the score distribution it will face. The final scores of the evidence-based pipelines stayed between 2 and 4, individual judges left it only four times in 420 scores (twice judge A, twice C1 panel members), and no essay that humans scored 5 or 6 got that score. Because the judges tended to make the same errors, panels and escalation could not correct them, and the panels cost about 4.6 times as much as A. Details: [results](docs/RESULTS.md), [error analysis](docs/ERROR_ANALYSIS.md).
 
 ## Where to find each part
 
@@ -74,7 +74,12 @@ On 2 Dec 2026, both demo configurations completed grading for all three new essa
 
 ## Which pipeline to use on new essays
 
-The experiment runs every pipeline so that they can be compared; grading new essays does not need that. Based on the evaluation, the recommended setup is **pipeline A only**: in your config, keep only `A` in the `pipelines` section (as in [`configs/demo_use.yaml`](configs/demo_use.yaml)) and only `judge-a-sonnet` is run, with no extractor, at about 15,000 tokens per essay instead of about 136,000 for all pipelines. Because the judges underrate strong essays, grade a handful of essays that already have trusted scores first and compare, especially at the top of the scale, before relying on the scores. The other pipelines stay available in the same code for anyone who wants to repeat the comparison on a different dataset or rubric.
+The experiment runs every pipeline so that they can be compared; grading new essays does not need that. Keep only the pipeline you want in the `pipelines` section of your config (as in [`configs/demo_use.yaml`](configs/demo_use.yaml), which keeps only A), and the skill runs only the subagents that pipeline needs.
+
+- **On a budget, start with A** (one Sonnet judge reading the essay, no extractor): about 15,000 tokens per essay instead of about 136,000 for all pipelines, and the highest observed QWK on the balanced sample.
+- **If most essays will be mid-range**, as in the Kaggle dataset, **test B-large** (extractor + Opus judge, about 35,000 tokens) alongside A: it had the highest exact agreement and, after reweighting to the dataset's score distribution, the highest QWK.
+
+Either way, the judges underrate strong essays, so grade a handful of essays that already have trusted scores first and compare, especially at the top of the scale, before relying on the scores. The other pipelines stay available in the same code for anyone who wants to repeat the comparison on a different dataset or rubric.
 
 ## Grade your own essays with a different rubric
 
