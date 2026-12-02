@@ -147,4 +147,4 @@ Python 3.14 and [`uv`](https://docs.astral.sh/uv/) for the scripts and the analy
 
 ## Use of AI
 
-The code, agents and scripts were written by Claude Code under my direction: I set the rules (`AGENTS.md`), reviewed and approved every plan, and decided the design, the sampling, the stopping rule and every change. Other AI assistants (in chat, outside the project) helped me review plans and code, wrote the three demo essays, and helped draft the documentation, which I reviewed and edited. The reflection started from a draft prepared with an AI assistant, which I rewrote with my own decisions and conclusions.
+The code, agents and scripts were written by Claude Code under my direction: I set the rules (`AGENTS.md`), reviewed and approved every plan, and decided the design, the sampling, the stopping rule and every change. Other AI assistants (Claude in chat, outside the project, and ChatGPT) helped me review plans and code, wrote the three demo essays, and helped draft the documentation, which I reviewed and edited. 
