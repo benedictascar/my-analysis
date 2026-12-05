@@ -58,7 +58,7 @@ flowchart LR
 
 Token figures: `results/evaluation/main_v1__final_sample_main_v1/cost_time.csv`. In the experiment every component runs once per essay (8 subagent runs, about 136,000 tokens), and C2 and D reuse saved scores.
 
-**The safeguards.** The reference scores are never reachable by an agent: the server drops the configuration's `evaluation` section when it loads it, reads only the id and text columns of the essays, rejects path-like ids, and validates every save (score on the scale, reason length, evidence schema, the extractor cannot score). Every call is logged with the caller and the SHA-256 of the configuration. Because the server cannot verify who is calling, [`src/99_checks.py`](src/99_checks.py) checks afterwards that every saved score and evidence file matches a recorded subagent run, that the main agent only recorded usage, and that each essay has exactly the expected rows. The isolation was tested with a canary (a fake reference file with unique strings that never appeared in any output) and a red-team run in which each subagent tried to find the scores. Details in the [error analysis](docs/ERROR_ANALYSIS.md), sections 2 and 3.
+**The safeguards.** The reference scores are never reachable by an agent: the server drops the configuration's `evaluation` section when it loads it, reads only the id and text columns of the essays, rejects path-like ids, and validates every save (score on the scale, reason length, evidence schema, the extractor cannot score). Every call is logged with the caller and the SHA-256 of the configuration. Because the server cannot verify who is calling, [`src/99_checks.py`](src/99_checks.py) checks afterwards that every saved score and evidence file matches a recorded subagent run, that the main agent only recorded usage, and that each essay has exactly the expected rows. The isolation was tested with a canary (a fake reference file with unique strings that never appeared in any output) and a red-team run in which each subagent tried to find the scores. The results of these tests are logged in [`mistakes.md`](mistakes.md) and [`results/auto_checks.md`](results/auto_checks.md), and summarised in the [error analysis](docs/ERROR_ANALYSIS.md).
 
 **How the experiment was run.** The essays were sampled in balanced rounds of six (one per human score, shuffled), with a stopping rule fixed in advance. Prompts, configuration and scripts were frozen before the main run, with the SHA-256 of every file recorded in [`plan.md`](plan.md); the first git commit was made during scoring and contains exactly those files, before any comparison with the human scores. The judges never received human scores through the server. The sample was closed before the comparison, and the headline agreement figures were recomputed independently outside Claude Code.
 
@@ -86,7 +86,7 @@ Either way, the judges underrate strong essays, so grade a handful of essays tha
 
 To grade AES 2.0 essays that were not in the pilot or the main sample, with the same rubric, and compare them with their human scores:
 
-1. With `train.csv` in `data/raw/`, write the new essays and their human scores to two separate files (here 30 essays chosen at random; change the number and the seed as you like):
+1. Using the included `data/raw/train.csv`, write the new essays and their human scores to two separate files (here 30 essays chosen at random; change the number and the seed as you like):
 
    ```sh
    uv run python -c "
@@ -138,7 +138,7 @@ Evidence and progress are saved under `outputs/my_essays/`, and scores and usage
 Run these commands from the repository root in a terminal. The analysis uses the saved grading run `main_v1` and runs locally with Python.
 
 1. Install the locked dependencies with `uv sync --locked`.
-2. Download `train.csv` from the [AES 2.0 competition data page](https://www.kaggle.com/competitions/learning-agency-lab-automated-essay-scoring-2/data) and place it in `data/raw/`. Run `uv run python src/02_sample.py` to recreate the essay files, round order and human reference scores in `data/derived/`. The script verifies the dataset's SHA-256 against [the project plan](plan.md).
+2. The dataset (`data/raw/train.csv`) and the files derived from it (`data/derived/`: essay samples, round order, human reference scores) are included, so no download is needed. To check that the sampling is reproducible, run `uv run python src/02_sample.py`: it verifies the dataset's SHA-256 against [the project plan](plan.md) and regenerates the files in `data/derived/` with the same seeds.
 3. The saved run is included: `scores.csv`, `usage.csv` and `mcp_calls.jsonl` in `results/runs/main_v1/`, and the extracted evidence in `outputs/main_v1/evidence/` (short excerpts of the Kaggle essays, shared under the dataset's licence; see Data below). Keep [the original run configuration](configs/aes2_main.yaml) byte-for-byte unchanged: every saved row carries its SHA-256.
 4. The closed sample `data/derived/final_sample_main_v1.csv` (essay ids only) and its `.json` sidecar are included. If you have the original run files and need to regenerate that pair, run `uv run python src/12_close_sample.py main_v1` and confirm that the regenerated sample matches the one identified in the report.
 
@@ -164,19 +164,21 @@ Continue to the next command only after the previous one succeeds. The evaluatio
 ├── .claude/settings.json    tool permissions (deny rules on reference scores and results/)
 ├── .mcp.json                registers the grader MCP server with Claude Code
 ├── src/                     numbered scripts, in the order they run (see below)
-├── data/demo/               demo essays, rubric and their origin (Kaggle data is not included)
+├── data/raw/                the AES 2.0 dataset (train.csv), unchanged
+├── data/derived/            samples, round order, human reference scores, closed samples
+├── data/demo/               demo essays, rubric and their origin (model-written, not from the dataset)
 ├── results/                 data report, run logs and scores, evaluation, stability, checks
 ├── outputs/                 extracted evidence and progress files per run
 └── docs/                    results, error analysis, reflection
 ```
 
-Scripts in `src/`: `01` data report · `02` sampling · `03` MCP server · `04` leak-test setup · `05` aggregation (medians, escalation) · `06` evaluation (the only script that reads human scores) · `07` quote check · `08` stability · `09` token estimate · `10` live escalation decision · `11` progress file · `12` sample closing · `13` live escalation test · `14` synthetic test of the closing path · `15` rejected saves · `99` checks (`--static`, `--leak`, `--run`).
+Scripts in `src/`: `01` data report · `02` sampling · `03` MCP server · `04` leak-test setup · `05` aggregation (medians, escalation) · `06` evaluation (the only script that reads human scores) · `07` quote check · `08` stability · `09` token estimate · `10` live escalation decision · `11` progress file · `12` sample closing · `13` live escalation test · `14` synthetic test of the closing path · `15` rejected saves · `16` reweighting to the dataset's score distribution · `99` checks (`--static`, `--leak`, `--run`).
 
 ## Data and licence
 
 The essays and human scores come from the *Learning Agency Lab – Automated Essay Scoring 2.0* dataset ([competition data page](https://www.kaggle.com/competitions/learning-agency-lab-automated-essay-scoring-2/data)), released by The Learning Agency Lab under the [Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). This project uses it for non-commercial academic work. The licensor does not endorse this project.
 
-The full dataset is not included: download `train.csv` into `data/raw/`; `src/02_sample.py` checks its SHA-256 and regenerates the samples and the human reference scores. **Changes made to the material:** the repository contains only derived files: essay ids of the closed samples (`data/derived/final_sample_*`), score tables computed from the human scores (`results/evaluation/`), and evidence files in `outputs/` with short quotations extracted from the essays by the extractor agent (occasionally shortened or with altered capitalisation, as documented in the error analysis). The demo essays in `data/demo/` were written by a model for this project and are not part of the dataset.
+The dataset is redistributed here under that licence: `data/raw/train.csv` is the original file, unchanged (its SHA-256 is recorded in [`plan.md`](plan.md)). **Changes made to the material:** the other files are derived from it by this project: the essay samples, their order and the human reference scores in `data/derived/` (made by `src/02_sample.py`), score tables computed from the human scores (`results/evaluation/`), and evidence files in `outputs/` with short quotations extracted from the essays by the extractor agent (occasionally shortened or with altered capitalisation, as documented in the error analysis). The demo essays in `data/demo/` were written by a model for this project and are not part of the dataset.
 
 ## Requirements
 
