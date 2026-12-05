@@ -17,6 +17,7 @@ On 60 essays with human scores (10 per score from 1 to 6), no pipeline was clear
 | Error analysis | [`docs/ERROR_ANALYSIS.md`](docs/ERROR_ANALYSIS.md), with the raw dated log in [`mistakes.md`](mistakes.md) |
 | Reflection | [`docs/REFLECTION.md`](docs/REFLECTION.md) |
 | Results | [`docs/RESULTS.md`](docs/RESULTS.md); every number comes from a file in [`results/`](results/) |
+| How to reuse the agent | sections *Try it in five minutes: the demo*, *Which pipeline to use on new essays*, *Grade more essays from the same dataset* and *Grade your own essays with a different rubric* below |
 | Plan and decisions | [`plan.md`](plan.md): question, design choices, stopping rule, freeze (SHA-256 of every file used in the main run) and a dated log |
 
 ## How the system works
@@ -80,6 +81,37 @@ The experiment runs every pipeline so that they can be compared; grading new ess
 - **If most essays will be mid-range**, as in the Kaggle dataset, **test B-large** (extractor + Opus judge, about 35,000 tokens) alongside A: it had the highest exact agreement and, after reweighting to the dataset's score distribution, the highest QWK.
 
 Either way, the judges underrate strong essays, so grade a handful of essays that already have trusted scores first and compare, especially at the top of the scale, before relying on the scores. The other pipelines stay available in the same code for anyone who wants to repeat the comparison on a different dataset or rubric.
+
+## Grade more essays from the same dataset
+
+To grade AES 2.0 essays that were not in the pilot or the main sample, with the same rubric, and compare them with their human scores:
+
+1. With `train.csv` in `data/raw/`, write the new essays and their human scores to two separate files (here 30 essays chosen at random; change the number and the seed as you like):
+
+   ```sh
+   uv run python -c "
+   import pandas as pd
+   df = pd.read_csv('data/raw/train.csv')
+   used = set(pd.read_csv('data/derived/main_essays.csv').essay_id) | set(pd.read_csv('data/derived/pilot_essays.csv').essay_id)
+   new = df[~df.essay_id.isin(used)].sample(30, random_state=7)
+   new[['essay_id', 'full_text']].to_csv('data/derived/new_essays.csv', index=False)
+   new[['essay_id', 'score']].to_csv('data/derived/new_human_scores.csv', index=False)
+   "
+   ```
+
+2. Copy [`configs/aes2_main.yaml`](configs/aes2_main.yaml) to `configs/aes2_new.yaml`. Set `run_id: aes2_new` and `essays.file: data/derived/new_essays.csv`. In `pipelines`, keep only the pipelines you want (see the previous section). In `evaluation`, set `reference_scores: data/derived/new_human_scores.csv` and delete `rounds` and `stop_rule`.
+3. Add `"Read(./data/derived/new_human_scores.csv)"` to the `deny` list in [`.claude/settings.json`](.claude/settings.json), so that the new human scores get the same protection as the original ones.
+4. Copy the config to `config.yaml`, run `uv run python src/99_checks.py --static`, reconnect `grader` with `/mcp` in Claude Code, and ask it to follow the [`grade-essays` skill](.claude/skills/grade-essays/SKILL.md) for run `aes2_new`.
+5. When grading is done, close the sample and evaluate:
+
+   ```sh
+   uv run python src/12_close_sample.py aes2_new
+   uv run python src/99_checks.py --run aes2_new --sample data/derived/final_sample_aes2_new.csv
+   uv run python src/05_aggregate.py aes2_new --sample data/derived/final_sample_aes2_new.csv
+   uv run python src/06_evaluate.py aes2_new --sample data/derived/final_sample_aes2_new.csv
+   ```
+
+This uses exactly the same code, agents and rubric as the main run; only the essays and the run id change.
 
 ## Grade your own essays with a different rubric
 

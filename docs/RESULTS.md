@@ -53,7 +53,7 @@ All six pipelines have QWK values around 0.5 (`metrics.csv`). Pipeline A (Sonnet
 Source: `differences.csv` (paired bootstrap, 2,000 resamples, seed 42). Exact and within-one differences are all inconclusive. Only one of the 18 comparisons (6 comparisons × 3 metrics) is "clear", and with 18 tests at the 95% level about one would be expected by chance, so I do not treat it as a real difference.
 
 Two differences are exactly zero, and both have a mechanical explanation:
-- **C2 equals B on all 60 essays.** C2 is the median of the Sonnet (B), Opus (B-large) and Haiku judges. Sonnet and Opus gave different scores on only 4 of 60 essays, and on all 4 Haiku sided with Sonnet, so the median was always Sonnet's score (my independent recomputation, [dated log](../mistakes.md)).
+- **C2 equals B on all 60 essays.** C2 is the median of the Sonnet (B), Opus (B-large) and Haiku judges. Sonnet and Opus gave different scores on only 4 of 60 essays, and on all 4 Haiku sided with Sonnet, so the median was always Sonnet's score (independent recomputation outside Claude Code, [dated log](../mistakes.md)).
 - **D equals C1.** No C1 panel ever disagreed by 2 or more points, so D never escalated (see below).
 
 **On the balanced sample, the primary analysis found no clear agreement advantage over the full-essay Sonnet baseline.**
@@ -73,7 +73,7 @@ I multiplied each human-score column of the confusion matrix by the dataset coun
 | C2 | 0.487 | 0.542 (0.443–0.640) |
 | D | 0.504 | 0.528 (0.422–0.627) |
 
-A has the highest observed QWK on the balanced sample. B-large ranks first by reweighted QWK, with an exploratory paired difference of 0.143 over A (95% CI 0.022–0.271, without adjustment for multiple comparisons). This ranking depends on the target score distribution. The estimate assumes the 10 sampled essays per score represent the broader dataset at that score. The full dataset would need to be graded to measure agreement directly.
+A has the highest observed QWK on the balanced sample. B-large ranks first by reweighted QWK, with an exploratory paired difference of 0.143 over A (95% CI 0.022–0.271, without adjustment for multiple comparisons). The reason is visible in the table by human score below: the evidence-based judges are more often exactly right on essays scored 2 and 3, which make up most of the real dataset, while A does slightly better at the extremes, which the balanced sample over-represents. This ranking therefore depends on the target score distribution. The estimate assumes the 10 sampled essays per score represent the broader dataset at that score. The full dataset would need to be graded to measure agreement directly.
 
 ## Where the judges go wrong
 
@@ -94,7 +94,7 @@ Computed from `confusion_*.csv` (rows: AI score, columns: human score). The judg
 
 **The judges rarely disagree.** C1's three focused judges gave identical scores on 38 of 60 essays and differed by one point on the other 22; C2's members agreed on 42 and differed by one on 18 (`spread.csv`). No panel reached the escalation threshold of 2, so D escalated 0 of 60 essays. All judges come from the same model family and read the same evidence, and they tend to make the same error together.
 
-**Evidence quality.** 5 of 1,768 extracted quotes could not be found in their essays (0.3%), (`results/auto_checks.md`). The server rejected 26 saves during the run (14 Haiku and 3 C1 reasons over 15 words, 9 extractor evidence files), and every one was followed by a valid save (`src/15_rejected_saves.py`).
+**Evidence quality.** 5 of 1,768 extracted quotes could not be found in their essays (0.3%, `results/auto_checks.md`). The server rejected 26 saves during the run (14 Haiku and 3 C1 reasons over 15 words, 9 extractor evidence files), and every one was followed by a valid save (`src/15_rejected_saves.py`).
 
 ## Cost
 
@@ -134,6 +134,6 @@ Because D never escalated on real scores, its live orchestration was tested sepa
 ## Conclusions
 
 1. On the 60-essay sample, pipeline A had the highest observed QWK (0.543) and the lowest estimated cost per essay. B-large had the highest exact agreement (33.3%). The prespecified QWK comparison between A and B was inconclusive.
-2. The main source of error is shared by every pipeline: the final scores are compressed into 2–4 and strong essays are underrated. Because the judges make this error together, medians and escalation cannot correct it; this is the course point that pooling similar closed models does not cancel their bias.
+2. The main source of error is shared by every pipeline: the final scores are compressed into 2–4 and strong essays are underrated. Because the judges make this error together, medians and escalation cannot correct it: pooling judges this similar repeats their shared bias instead of cancelling it.
 3. For grading on a budget, start with A. For a setting with a similar score distribution and a stronger emphasis on agreement, the reweighted result makes B-large worth testing alongside A. Compare both against a human-scored sample from the new setting and include essays near the top of the scale.
 4. The next improvement to test is calibration (anchor essays in the rubric, or a mapping from AI to human scores learned on held-out essays), not more judges.
